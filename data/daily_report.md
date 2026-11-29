@@ -1,26 +1,27 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 16:45
+⏱ Thời gian: 01:25 - 30/11/2026
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Áp lực từ chính sách thuế quan Mỹ:** Quan điểm cứng rắn của ông Trump về thuế quan tạo rủi ro trực tiếp cho nhóm xuất khẩu (dệt may, đồ gỗ) -> **Tiêu cực** -> Dòng tiền có xu hướng rút khỏi nhóm ngành xuất khẩu chủ lực sang Mỹ (TNG, VGT, PTB).
-- **Cạnh tranh lãi suất cho vay:** Ngân hàng nội buộc phải tối ưu hóa NIM trước áp lực lãi suất thấp từ khối ngoại -> **Tích cực (có chọn lọc)** -> Dòng tiền tập trung vào nhóm ngân hàng đầu ngành có lợi thế CASA (VCB, TCB, MBB).
-- **Thúc đẩy FDI tại Hải Phòng:** Đẩy mạnh hạ tầng khu công nghiệp xanh -> **Tích cực** -> Dòng tiền ưu tiên nhóm Bất động sản khu công nghiệp (KBC).
-- **Suy thoái mảng bán lẻ điện máy:** Chi phí đầu vào tăng kết hợp sức mua yếu -> **Tiêu cực** -> Dòng tiền thận trọng/thoát ra khỏi nhóm bán lẻ (MWG, DGW).
+- **Chính sách thuế quan của Mỹ (dưới thời Trump):** Tăng rủi ro áp thuế lên hàng xuất khẩu Việt Nam -> **Tiêu cực** -> Dòng tiền có xu hướng rút khỏi nhóm Xuất khẩu (Thủy sản, Dệt may).
+- **Phát triển hạ tầng năng lượng (Thủy điện):** Cho phép mở rộng 4.250 MW -> **Tích cực** -> Dòng tiền hướng vào nhóm Tiện ích & Năng lượng.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
+- **Mã:** VHC, TNG
+  - **Động lực (FA):** Rủi ro hàng rào thuế quan từ Mỹ tăng cao, gây áp lực lên biên lợi nhuận xuất khẩu.
+  - **Nhận định dòng tiền:** Áp lực bán ngắn hạn dự kiến gia tăng do tâm lý lo ngại rủi ro vĩ mô ngoại lai.
+  - **Hành động:** Rủi ro vi phạm kịch bản, ưu tiên hạ tỷ trọng để quản trị danh mục.
+
+- **Mã:** REE
+  - **Động lực (FA):** Hưởng lợi từ chủ trương mở rộng công suất tại 24 nhà máy thủy điện.
+  - **Nhận định dòng tiền:** Thông tin bổ trợ tích cực cho tăng trưởng dài hạn, kỳ vọng thu hút dòng tiền ổn định.
+  - **Hành động:** Chú ý giải ngân khi có nhịp chỉnh kỹ thuật.
+
+- **Mã:** VRE, MWG, PNJ
+  - **Động lực (FA):** TP.HCM vào Top 10 điểm đến mua sắm thế giới, thúc đẩy lưu lượng tiêu dùng.
+  - **Nhận định dòng tiền:** Động lực tích cực cho nhóm Bán lẻ và Dịch vụ thương mại trong ngắn hạn.
+  - **Hành động:** Tiếp tục quan sát phản ứng dòng tiền tại vùng hỗ trợ cứng.
+
 - **Mã:** KBC
-  - **Động lực (FA):** Hải Phòng đẩy mạnh xây dựng "nhà xưởng xanh" để thu hút FDI.
-  - **Nhận định dòng tiền:** Hưởng lợi trực tiếp từ kỳ vọng mở rộng quỹ đất và hạ tầng khu công nghiệp, có khả năng hút dòng tiền đầu cơ nhóm BĐS KCN.
-  - **Hành động:** Chú ý giải ngân nếu dòng tiền xác nhận vượt vùng kháng cự ngắn hạn.
-- **Mã:** VCB, TCB, MBB
-  - **Động lực (FA):** Khả năng tối ưu hóa biên lãi thuần (NIM) tốt hơn các đối thủ trong bối cảnh cạnh tranh lãi suất cho vay gay gắt.
-  - **Nhận định dòng tiền:** Hỗ trợ bởi tin tức về vùng định giá "hiếm thấy", dự kiến thu hút dòng tiền bắt đáy của khối tổ chức.
-  - **Hành động:** Tiếp tục quan sát điểm vào kỹ thuật tại vùng hỗ trợ cứng.
-- **Mã:** MWG, DGW
-  - **Động lực (FA):** Áp lực chi phí đầu vào và cạnh tranh thương mại điện tử làm thu hẹp biên lợi nhuận.
-  - **Nhận định dòng tiền:** Áp lực bán ngắn hạn gia tăng do tâm lý tiêu cực về kết quả kinh doanh mùa cao điểm.
-  - **Hành động:** Rủi ro vi phạm kịch bản, hạn chế giải ngân mới.
-- **Mã:** TNG, VGT, PTB
-  - **Động lực (FA):** Rủi ro hàng rào thuế quan từ chính sách bảo hộ của Mỹ.
-  - **Nhận định dòng tiền:** Dòng tiền ngắn hạn suy yếu do áp lực từ yếu tố vĩ mô bất lợi.
-  - **Hành động:** Hạ tỷ trọng hoặc quan sát chặt chẽ quản trị rủi ro.
+  - **Động lực (FA):** Hưởng lợi từ chiến lược "nhà xưởng xanh" tại Hải Phòng để đón dòng vốn FDI chất lượng.
+  - **Nhận định dòng tiền:** Củng cố kỳ vọng tăng trưởng từ quỹ đất công nghiệp.
+  - **Hành động:** Tiếp tục quan sát, ưu tiên giữ vị thế nếu cấu trúc kỹ thuật chưa gãy.
