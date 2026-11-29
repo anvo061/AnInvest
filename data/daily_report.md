@@ -1,20 +1,26 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 08:55 - 29/11/2026
+⏱ Thời gian: 16:45
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Việc làm Mỹ ổn định (Fed giữ lãi suất cao lâu hơn):** Tiêu cực -> Gây áp lực tỷ giá, hạn chế dư địa nới lỏng tiền tệ của NHNN -> Dòng tiền có xu hướng thận trọng với nhóm vốn hóa lớn và các nhóm nhạy cảm với lãi suất.
-- **Giá xăng dầu trong nước giảm mạnh:** Tích cực -> Cải thiện trực tiếp biên lợi nhuận gộp cho nhóm Logistics, vận tải và chuyển phát nhanh.
+- **Áp lực từ chính sách thuế quan Mỹ:** Quan điểm cứng rắn của ông Trump về thuế quan tạo rủi ro trực tiếp cho nhóm xuất khẩu (dệt may, đồ gỗ) -> **Tiêu cực** -> Dòng tiền có xu hướng rút khỏi nhóm ngành xuất khẩu chủ lực sang Mỹ (TNG, VGT, PTB).
+- **Cạnh tranh lãi suất cho vay:** Ngân hàng nội buộc phải tối ưu hóa NIM trước áp lực lãi suất thấp từ khối ngoại -> **Tích cực (có chọn lọc)** -> Dòng tiền tập trung vào nhóm ngân hàng đầu ngành có lợi thế CASA (VCB, TCB, MBB).
+- **Thúc đẩy FDI tại Hải Phòng:** Đẩy mạnh hạ tầng khu công nghiệp xanh -> **Tích cực** -> Dòng tiền ưu tiên nhóm Bất động sản khu công nghiệp (KBC).
+- **Suy thoái mảng bán lẻ điện máy:** Chi phí đầu vào tăng kết hợp sức mua yếu -> **Tiêu cực** -> Dòng tiền thận trọng/thoát ra khỏi nhóm bán lẻ (MWG, DGW).
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã: PNJ**
-  - Động lực (FA): Khởi tố nhân sự cấp cao; 3 thành viên HĐQT độc lập từ nhiệm.
-  - Nhận định dòng tiền: Rủi ro quản trị cực lớn, tâm lý nhà đầu tư hoảng loạn sẽ kích hoạt lực bán tháo trong phiên hôm nay.
-  - Hành động: **Rủi ro vi phạm kịch bản**. Ưu tiên quản trị rủi ro, cân nhắc hạ tỷ trọng ngay khi có nhịp hồi kỹ thuật ngắn hạn.
-- **Mã: HAH, VTP**
-  - Động lực (FA): Giá xăng dầu giảm mạnh giúp tối ưu hóa chi phí vận hành (chi phí biến đổi giảm trực tiếp).
-  - Nhận định dòng tiền: Hỗ trợ tích cực cho xu hướng giá trong ngắn hạn, kỳ vọng dòng tiền thông minh sẽ chuyển dịch sang nhóm có câu chuyện cải thiện biên lợi nhuận rõ ràng.
-  - Hành động: **Chú ý giải ngân** nếu xuất hiện điểm nén nền giá.
-- **Mã: NKG, HSG**
-  - Động lực (FA): Mexico siết chặt quy định lẩn tránh thuế quan, gia tăng nguy cơ phòng vệ thương mại.
-  - Nhận định dòng tiền: Rủi ro ngoại biên lớn, gây áp lực lên triển vọng xuất khẩu sang thị trường Bắc Mỹ.
-  - Hành động: **Tiếp tục quan sát**, tạm dừng các lệnh mua mới cho đến khi có thông tin định lượng rõ ràng về ảnh hưởng đối với doanh nghiệp.
+- **Mã:** KBC
+  - **Động lực (FA):** Hải Phòng đẩy mạnh xây dựng "nhà xưởng xanh" để thu hút FDI.
+  - **Nhận định dòng tiền:** Hưởng lợi trực tiếp từ kỳ vọng mở rộng quỹ đất và hạ tầng khu công nghiệp, có khả năng hút dòng tiền đầu cơ nhóm BĐS KCN.
+  - **Hành động:** Chú ý giải ngân nếu dòng tiền xác nhận vượt vùng kháng cự ngắn hạn.
+- **Mã:** VCB, TCB, MBB
+  - **Động lực (FA):** Khả năng tối ưu hóa biên lãi thuần (NIM) tốt hơn các đối thủ trong bối cảnh cạnh tranh lãi suất cho vay gay gắt.
+  - **Nhận định dòng tiền:** Hỗ trợ bởi tin tức về vùng định giá "hiếm thấy", dự kiến thu hút dòng tiền bắt đáy của khối tổ chức.
+  - **Hành động:** Tiếp tục quan sát điểm vào kỹ thuật tại vùng hỗ trợ cứng.
+- **Mã:** MWG, DGW
+  - **Động lực (FA):** Áp lực chi phí đầu vào và cạnh tranh thương mại điện tử làm thu hẹp biên lợi nhuận.
+  - **Nhận định dòng tiền:** Áp lực bán ngắn hạn gia tăng do tâm lý tiêu cực về kết quả kinh doanh mùa cao điểm.
+  - **Hành động:** Rủi ro vi phạm kịch bản, hạn chế giải ngân mới.
+- **Mã:** TNG, VGT, PTB
+  - **Động lực (FA):** Rủi ro hàng rào thuế quan từ chính sách bảo hộ của Mỹ.
+  - **Nhận định dòng tiền:** Dòng tiền ngắn hạn suy yếu do áp lực từ yếu tố vĩ mô bất lợi.
+  - **Hành động:** Hạ tỷ trọng hoặc quan sát chặt chẽ quản trị rủi ro.
