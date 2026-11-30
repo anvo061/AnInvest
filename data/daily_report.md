@@ -1,22 +1,23 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 07:20 - 30/11/2026
+⏱ Thời gian: 15:15
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Tăng trưởng GDP thấp kỷ lục (từ 1999) do tắc nghẽn tín dụng & rủi ro thuế quan Mỹ (35%)** -> [Tác động: Tiêu cực] -> [Dòng tiền rút khỏi nhóm Ngân hàng, BĐS và các doanh nghiệp xuất khẩu chủ lực sang Mỹ (Dệt may, Thủy sản, Gỗ)].
-- **Sức mua nội địa hồi phục mạnh trong mùa mua sắm cuối năm (Black Friday & Tết sớm)** -> [Tác động: Tích cực] -> [Dòng tiền ngắn hạn chuyển dịch sang nhóm Bán lẻ và Tiêu dùng thiết yếu].
+- NHNN nới lỏng tỷ lệ LDR giúp 26 ngân hàng có thêm 183.000 tỷ đồng dư địa cho vay -> Tích cực -> Dòng tiền sẽ hướng vào nhóm Ngân hàng (đặc biệt các ngân hàng có hệ số CAR khỏe và dư địa tăng trưởng tín dụng lớn).
+- Rủi ro thuế quan từ Mỹ và tốc độ tăng trưởng kinh tế chậm lại -> Tiêu cực -> Gây áp lực lên nhóm xuất khẩu (VHC, TNG) và nhóm Bất động sản vốn hóa lớn (VHM).
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã: TNG, VHC, PTB**
-  - Động lực (FA): Áp lực thuế quan 35% từ thị trường Mỹ và rủi ro đứt gãy chuỗi cung ứng.
-  - Nhận định dòng tiền: Áp lực bán kỹ thuật sẽ gia tăng do tâm lý lo ngại về biên lợi nhuận bị bào mòn.
-  - Hành động: Rủi ro vi phạm kịch bản, cần thắt chặt quản trị rủi ro, ưu tiên hạ tỷ trọng nếu mất các vùng hỗ trợ cứng.
+- Mã: TCB, MBB, VPB
+  - Động lực (FA): Hưởng lợi trực tiếp từ quyết định nới lỏng tỷ lệ LDR, giải phóng dư địa tín dụng.
+  - Nhận định dòng tiền: Kỳ vọng dòng tiền ngắn hạn sẽ tập trung vào nhóm này để bù đắp áp lực NIM từ chi phí vốn đầu vào cao.
+  - Hành động: Chú ý giải ngân nếu dòng tiền xác nhận vượt cản kỹ thuật.
+- Mã: QNS
+  - Động lực (FA): Nutifood liên tục gom cổ phiếu, tiến sát ngưỡng 9% sở hữu.
+  - Nhận định dòng tiền: Lực cầu chủ động từ cổ đông chiến lược tạo nền tảng hỗ trợ mạnh, giảm rủi ro điều chỉnh theo thị trường chung.
+  - Hành động: Tiếp tục quan sát (Canh nhịp rung lắc để tích lũy).
+- Mã: SSI
+  - Động lực (FA): Các thay đổi lớn về hạ tầng giao dịch/hệ thống KRX sắp triển khai trong 28 ngày tới.
+  - Nhận định dòng tiền: Tin tức mang tính định hướng cho sóng thanh khoản cuối năm, SSI là đầu tàu hưởng lợi phí môi giới.
+  - Hành động: Chú ý giải ngân vị thế ngắn hạn.
 
-- **Mã: MWG, PNJ, MSN**
-  - Động lực (FA): Lưu lượng tiêu dùng tăng đột biến dịp cuối năm/Black Friday thúc đẩy doanh thu Q4.
-  - Nhận định dòng tiền: Dòng tiền phòng thủ và đầu cơ ngắn hạn có xu hướng tập trung tại đây để tìm kiếm lợi nhuận ngoài nhóm xuất khẩu/tài chính.
-  - Hành động: Chú ý giải ngân theo nhịp chỉnh của thị trường chung.
-
-- **Mã: VCB, VHM**
-  - Động lực (FA): Tăng trưởng tín dụng thấp và khó khăn thanh khoản thị trường BĐS.
-  - Nhận định dòng tiền: Áp lực bán từ khối ngoại và nhà đầu tư tổ chức sẽ duy trì, cản trở xu hướng phục hồi ngắn hạn.
-  - Hành động: Tiếp tục quan sát, chưa nên giải ngân bắt đáy.
+🔄 3. Cảnh báo Tái cơ cấu:
+- Hiện tại chưa có dữ liệu mới đột biến liên quan đến EIB, BSR trong 15 phút qua. Giữ nguyên vị thế quan sát theo kế hoạch quản trị rủi ro.
