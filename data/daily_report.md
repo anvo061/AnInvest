@@ -1,23 +1,24 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 15:15
+⏱ Thời gian: 04:30
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- NHNN nới lỏng tỷ lệ LDR giúp 26 ngân hàng có thêm 183.000 tỷ đồng dư địa cho vay -> Tích cực -> Dòng tiền sẽ hướng vào nhóm Ngân hàng (đặc biệt các ngân hàng có hệ số CAR khỏe và dư địa tăng trưởng tín dụng lớn).
-- Rủi ro thuế quan từ Mỹ và tốc độ tăng trưởng kinh tế chậm lại -> Tiêu cực -> Gây áp lực lên nhóm xuất khẩu (VHC, TNG) và nhóm Bất động sản vốn hóa lớn (VHM).
+- **Chính sách thuế quan của Mỹ (Trump's Tariffs):** Làm suy yếu triển vọng FDI và dịch chuyển sản xuất vào Việt Nam -> **Tiêu cực** đối với nhóm Bất động sản khu công nghiệp (KBC, SZC).
+- **Trì hoãn điện hạt nhân:** Củng cố nhu cầu cho các dự án điện khí LNG và tái tạo -> **Tích cực** cho nhóm ngành năng lượng điện (POW).
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- Mã: TCB, MBB, VPB
-  - Động lực (FA): Hưởng lợi trực tiếp từ quyết định nới lỏng tỷ lệ LDR, giải phóng dư địa tín dụng.
-  - Nhận định dòng tiền: Kỳ vọng dòng tiền ngắn hạn sẽ tập trung vào nhóm này để bù đắp áp lực NIM từ chi phí vốn đầu vào cao.
-  - Hành động: Chú ý giải ngân nếu dòng tiền xác nhận vượt cản kỹ thuật.
-- Mã: QNS
-  - Động lực (FA): Nutifood liên tục gom cổ phiếu, tiến sát ngưỡng 9% sở hữu.
-  - Nhận định dòng tiền: Lực cầu chủ động từ cổ đông chiến lược tạo nền tảng hỗ trợ mạnh, giảm rủi ro điều chỉnh theo thị trường chung.
-  - Hành động: Tiếp tục quan sát (Canh nhịp rung lắc để tích lũy).
-- Mã: SSI
-  - Động lực (FA): Các thay đổi lớn về hạ tầng giao dịch/hệ thống KRX sắp triển khai trong 28 ngày tới.
-  - Nhận định dòng tiền: Tin tức mang tính định hướng cho sóng thanh khoản cuối năm, SSI là đầu tàu hưởng lợi phí môi giới.
-  - Hành động: Chú ý giải ngân vị thế ngắn hạn.
-
-🔄 3. Cảnh báo Tái cơ cấu:
-- Hiện tại chưa có dữ liệu mới đột biến liên quan đến EIB, BSR trong 15 phút qua. Giữ nguyên vị thế quan sát theo kế hoạch quản trị rủi ro.
+- **Mã:** KBC, SZC
+  - **Động lực (FA):** Rủi ro từ chính sách thuế quan mới của Mỹ ảnh hưởng trực tiếp đến dòng vốn FDI vào các KCN.
+  - **Nhận định dòng tiền:** Áp lực bán tiềm ẩn do lo ngại thay đổi chuỗi cung ứng toàn cầu.
+  - **Hành động:** Rủi ro vi phạm kịch bản, cần theo dõi sát vùng hỗ trợ kỹ thuật gần nhất.
+- **Mã:** POW
+  - **Động lực (FA):** Hưởng lợi từ sự thiếu hụt điện nền khi quy hoạch điện hạt nhân bị đẩy lùi.
+  - **Nhận định dòng tiền:** Có thể thu hút dòng tiền đầu cơ nhóm điện trong ngắn hạn.
+  - **Hành động:** Chú ý giải ngân nếu có sự đồng thuận từ khối lượng giao dịch.
+- **Mã:** PNJ
+  - **Động lực (FA):** Tin thay đổi toàn bộ thành viên HĐQT độc lập.
+  - **Nhận định dòng tiền:** Rủi ro quản trị cực lớn, khả năng cao xuất hiện áp lực bán tháo mạnh.
+  - **Hành động:** Cảnh báo rủi ro cao, ưu tiên quản trị danh mục/thoát vị thế để tránh biến động mạnh.
+- **Mã:** VHM, HPG
+  - **Động lực (FA):** Lực bán ròng mạnh từ khối ngoại (650 tỷ đồng phiên 30/11).
+  - **Nhận định dòng tiền:** Dòng tiền ngắn hạn đang bị chi phối bởi áp lực xả của khối ngoại, cản trở đà hồi phục.
+  - **Hành động:** Tiếp tục quan sát, chưa nên giải ngân bắt đáy cho đến khi lực bán khối ngoại suy giảm.
