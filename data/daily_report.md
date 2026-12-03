@@ -1,16 +1,26 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 14:50
+⏱ Thời gian: 16:45
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Tín dụng & Xếp hạng tín nhiệm:** Moody's nâng hạng tín nhiệm nhóm Ngân hàng (SSB, Big4) kết hợp với động thái đẩy mạnh bơm vốn cuối năm -> **Tích cực** -> Dòng tiền sẽ tập trung mạnh vào nhóm **Ngân hàng (VCB, BID, CTG, TCB, MBB, SSB)** nhờ kỳ vọng cải thiện NIM và chi phí vốn.
-- **Chính sách Thuế:** Miễn thuế nhập khẩu hàng hóa < 1 triệu đồng qua TMĐT -> **Tiêu cực** -> Áp lực cạnh tranh đè nặng lên nhóm **Bán lẻ & Phân phối (MWG, DGW)**.
+- **Xuất khẩu tăng trưởng và lạm phát hạ nhiệt**: Dư địa chính sách tiền tệ nới lỏng gia tăng, hỗ trợ nhóm cổ phiếu có đòn bẩy tài chính và xuất khẩu -> **Tích cực** -> Nhóm Cảng biển (GMD), Dệt may (TNG), Thủy sản (VHC).
+- **Lượng khách quốc tế kỷ lục (21,6 triệu lượt)**: Cải thiện biên lợi nhuận ngành dịch vụ du lịch & hàng không -> **Tích cực** -> Nhóm Hàng không (HVN, VJC, SAS).
+- **Áp lực bán ròng khối ngoại (1.500 tỷ đồng/phiên)**: Gây tâm lý thận trọng lên nhóm vốn hóa lớn -> **Tiêu cực** -> Nhóm Bluechips (VHM, HPG, VCB).
+- **Tăng tốc huy động vốn quốc tế của ngân hàng**: Giúp cải thiện thanh khoản và đa dạng hóa nguồn vốn -> **Tích cực** -> Nhóm Ngân hàng (SHB, HDB, VPB).
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã: DGC**
-  - Động lực (FA): Cổ phiếu được đưa ra khỏi diện hạn chế giao dịch và ghi nhận lực cầu mạnh ("cháy hàng").
-  - Nhận định dòng tiền: Phục hồi trạng thái giao dịch bình thường giúp khơi thông thanh khoản, xóa bỏ rào cản tâm lý, tạo đà thu hút dòng tiền đầu cơ quay trở lại.
-  - Hành động: **Chú ý giải ngân** nếu giá test lại vùng nền tích lũy cũ thành công sau thông báo gỡ bỏ hạn chế.
-- **Mã: TLG**
-  - Động lực (FA): Kokuyo nắm quyền quản trị, đẩy mạnh chuyển giao công nghệ và mạng lưới phân phối quốc tế.
-  - Nhận định dòng tiền: Thay đổi cơ cấu quản trị tạo kỳ vọng đột phá về biên lợi nhuận dài hạn, có thể kích hoạt dòng tiền đầu tư giá trị gia nhập.
-  - Hành động: **Tiếp tục quan sát** phản ứng giá tại vùng kháng cự kỹ thuật để xác nhận sự đồng thuận của dòng tiền lớn với tin tức cấu trúc mới.
+- **Mã: GMD**
+    - Động lực (FA): Xuất khẩu tăng, rút ngắn thời gian thông quan cửa khẩu.
+    - Nhận định dòng tiền: Hưởng lợi kép từ thông tin vĩ mô, kỳ vọng dòng tiền ngắn hạn gia tăng.
+    - Hành động: Chú ý giải ngân.
+- **Mã: VHM, HPG**
+    - Động lực (FA): Áp lực bán ròng mạnh từ khối ngoại.
+    - Nhận định dòng tiền: Rủi ro điều chỉnh kỹ thuật do tâm lý yếu, lực cầu đỡ giá có thể bị kiểm chứng.
+    - Hành động: Tiếp tục quan sát, chưa vội bắt đáy.
+- **Mã: HVN**
+    - Động lực (FA): Lượng khách quốc tế kỷ lục 11 tháng.
+    - Nhận định dòng tiền: Tin tức hỗ trợ trực tiếp vào nền tảng tăng trưởng doanh thu.
+    - Hành động: Chú ý giải ngân.
+- **Mã: PAN**
+    - Động lực (FA): Sai phạm thuế, rủi ro truy thu và phạt hành chính.
+    - Nhận định dòng tiền: Áp lực bán tháo ngắn hạn do lo ngại rủi ro pháp lý.
+    - Hành động: Rủi ro vi phạm kịch bản, thận trọng quản trị danh mục.
