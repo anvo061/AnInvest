@@ -1,25 +1,21 @@
-﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 23:15
+﻿🚨 **FLASH NOTE - CẬP NHẬT 15 PHÚT**
+⏱ **Thời gian:** 06:05 - 05/12/2026
 
-⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Thanh khoản thị trường chứng khoán suy giảm diện rộng (chỉ số thanh khoản chia 3 so với cùng kỳ):** -> [Tiêu cực] -> [Nhóm ngành Chứng khoán (SSI, VND, HCM) đối mặt áp lực giảm doanh thu phí và margin].
-- **Sự phân hóa dòng tiền vào nhóm vốn hóa lớn (Blue-chip):** -> [Tích cực] -> [Dòng tiền tập trung vào các mã trụ có tính dẫn dắt như VCB, HPG, FPT, TCB để neo chỉ số].
-- **Giá Robusta tăng do cung cầu thắt chặt:** -> [Tích cực] -> [Nhóm ngành Nông nghiệp xuất khẩu].
-- **Áp lực từ hệ sinh thái Vingroup (VinFast thua lỗ):** -> [Tiêu cực] -> [Áp lực tâm lý bán lên VIC, VHM].
+⚡ **1. Xung lực Vĩ mô & Ngành:**
+- **SpaceX cân nhắc Việt Nam làm trung tâm sản xuất thiết bị Starlink:** -> **Tích cực** -> Dòng tiền sẽ tập trung mạnh vào nhóm **Bất động sản Khu công nghiệp (KBC, SZC, GVR)** nhờ kỳ vọng làn sóng FDI công nghệ cao.
+- **Quốc hội phê duyệt chủ trương xây dựng 3 tuyến cao tốc mới:** -> **Tích cực** -> Dòng tiền sẽ luân chuyển sang nhóm **Xây lắp hạ tầng & Vật liệu xây dựng (VCG, HHV, LCG)**.
+- **TP.HCM tung gói kích cầu 270 tỷ đồng và tín dụng 13.000 tỷ đồng:** -> **Tích cực** -> Dòng tiền hướng vào nhóm **Bán lẻ (MWG, PNJ, MSN)** do hưởng lợi trực tiếp từ sức mua mùa cuối năm.
 
-🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã: DGC**
-  - Động lực (FA): HoSE gỡ bỏ hạn chế giao dịch.
-  - Nhận định dòng tiền: Dư mua trần lớn (>1.5 triệu đơn vị) cho thấy dòng tiền đầu cơ nhập cuộc mạnh mẽ ngay sau khi rào cản kỹ thuật được tháo gỡ.
-  - Hành động: Chú ý giải ngân ngắn hạn theo đà hưng phấn, theo dõi chặt chẽ vùng kháng cự kế tiếp.
-- **Mã: SSI, VND, HCM**
-  - Động lực (FA): Dữ liệu cho thấy thanh khoản thị trường sụt giảm mạnh trong 1 năm qua.
-  - Nhận định dòng tiền: Dòng tiền suy yếu gây áp lực trực tiếp lên biên lợi nhuận cốt lõi. 
-  - Hành động: Rủi ro vi phạm kịch bản nắm giữ, cần ưu tiên quản trị rủi ro, chờ tín hiệu thanh khoản cải thiện thực tế trước khi gia tăng tỷ trọng.
+🎯 **2. Hợp lưu Tín hiệu Cổ phiếu:**
+- **Mã: KBC, SZC**
+    - **Động lực (FA):** SpaceX chọn Việt Nam làm trung tâm sản xuất Starlink.
+    - **Nhận định dòng tiền:** Gia tăng kỳ vọng vào quỹ đất sạch và hạ tầng logistics; dự kiến thu hút dòng vốn ngoại ngắn hạn.
+    - **Hành động:** Chú ý giải ngân (tận dụng nhịp rung lắc nếu có).
+- **Mã: VCG, HHV**
+    - **Động lực (FA):** Chính thức thông qua chủ trương đầu tư 3 tuyến cao tốc mới.
+    - **Nhận định dòng tiền:** Tạo "Game" kỳ vọng cho nhóm xây lắp hạ tầng, dòng tiền đầu cơ sẽ sớm phản ứng với tin tức này.
+    - **Hành động:** Chú ý giải ngân (theo dõi sát giá trúng thầu và khối lượng lệnh mua chủ động).
 - **Mã: VIC, VHM**
-  - Động lực (FA): Kết quả kinh doanh Q3 của VinFast thua lỗ gia tăng.
-  - Nhận định dòng tiền: Áp lực từ công ty mẹ gây rủi ro điều chỉnh cho hệ sinh thái.
-  - Hành động: Tiếp tục quan sát, tạm dừng giải ngân mới.
-
-🔄 3. Cảnh báo Tái cơ cấu:
-- (Không có dữ liệu mới liên quan đến EIB, BSR trong chu kỳ này).
+    - **Động lực (FA):** VinFast gia tăng lỗ quý 3, áp lực chi phí quốc tế.
+    - **Nhận định dòng tiền:** Tiêu cực; gây rủi ro điều tiết chỉ số chung lên toàn bộ hệ sinh thái Vingroup.
+    - **Hành động:** Rủi ro vi phạm kịch bản, cần quan sát lực đỡ tại các vùng hỗ trợ cứng.
