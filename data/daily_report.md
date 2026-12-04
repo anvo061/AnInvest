@@ -1,26 +1,28 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 16:45
+⏱ Thời gian: 14:15
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Xuất khẩu tăng trưởng và lạm phát hạ nhiệt**: Dư địa chính sách tiền tệ nới lỏng gia tăng, hỗ trợ nhóm cổ phiếu có đòn bẩy tài chính và xuất khẩu -> **Tích cực** -> Nhóm Cảng biển (GMD), Dệt may (TNG), Thủy sản (VHC).
-- **Lượng khách quốc tế kỷ lục (21,6 triệu lượt)**: Cải thiện biên lợi nhuận ngành dịch vụ du lịch & hàng không -> **Tích cực** -> Nhóm Hàng không (HVN, VJC, SAS).
-- **Áp lực bán ròng khối ngoại (1.500 tỷ đồng/phiên)**: Gây tâm lý thận trọng lên nhóm vốn hóa lớn -> **Tiêu cực** -> Nhóm Bluechips (VHM, HPG, VCB).
-- **Tăng tốc huy động vốn quốc tế của ngân hàng**: Giúp cải thiện thanh khoản và đa dạng hóa nguồn vốn -> **Tích cực** -> Nhóm Ngân hàng (SHB, HDB, VPB).
+- ACB huy động thành công 500 triệu USD quốc tế vượt kỳ vọng -> **Tích cực** -> Dòng tiền tập trung nhóm Ngân hàng (ACB, BID, VCB) nhờ cải thiện thanh khoản và biên lãi thuần (NIM).
+- Ấn Độ tìm kiếm nguồn cung đất hiếm từ Việt Nam -> **Tích cực** -> Dòng tiền hướng vào nhóm Khai khoáng chiến lược (MSR).
+- Áp lực đáo hạn trái phiếu doanh nghiệp BĐS năm 2027 gia tăng -> **Tiêu cực** -> Dòng tiền thận trọng/rút khỏi nhóm BĐS có đòn bẩy cao (NVL, DIG, DXG).
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã: GMD**
-    - Động lực (FA): Xuất khẩu tăng, rút ngắn thời gian thông quan cửa khẩu.
-    - Nhận định dòng tiền: Hưởng lợi kép từ thông tin vĩ mô, kỳ vọng dòng tiền ngắn hạn gia tăng.
-    - Hành động: Chú ý giải ngân.
-- **Mã: VHM, HPG**
-    - Động lực (FA): Áp lực bán ròng mạnh từ khối ngoại.
-    - Nhận định dòng tiền: Rủi ro điều chỉnh kỹ thuật do tâm lý yếu, lực cầu đỡ giá có thể bị kiểm chứng.
-    - Hành động: Tiếp tục quan sát, chưa vội bắt đáy.
-- **Mã: HVN**
-    - Động lực (FA): Lượng khách quốc tế kỷ lục 11 tháng.
-    - Nhận định dòng tiền: Tin tức hỗ trợ trực tiếp vào nền tảng tăng trưởng doanh thu.
-    - Hành động: Chú ý giải ngân.
-- **Mã: PAN**
-    - Động lực (FA): Sai phạm thuế, rủi ro truy thu và phạt hành chính.
-    - Nhận định dòng tiền: Áp lực bán tháo ngắn hạn do lo ngại rủi ro pháp lý.
-    - Hành động: Rủi ro vi phạm kịch bản, thận trọng quản trị danh mục.
+- Mã: **ACB**
+  - Động lực (FA): Huy động vốn quốc tế thành công 500 triệu USD, quy mô vượt dự kiến.
+  - Nhận định dòng tiền: Tạo tín hiệu tích cực mạnh mẽ về uy tín và khả năng tiếp cận vốn ngoại, giúp cổ phiếu củng cố xu hướng tăng.
+  - Hành động: Chú ý giải ngân khi có nhịp rung lắc.
+- Mã: **MSR**
+  - Động lực (FA): Nhu cầu đất hiếm từ thị trường Ấn Độ.
+  - Nhận định dòng tiền: Hưởng lợi trực tiếp từ câu chuyện vĩ mô xuất khẩu khoáng sản, kích thích dòng tiền đầu cơ nhóm nguyên liệu chiến lược.
+  - Hành động: Tiếp tục quan sát tín hiệu bứt phá từ nền giá.
+- Mã: **NVL, DIG, DXG**
+  - Động lực (FA): Cảnh báo rủi ro thanh khoản và áp lực trái phiếu năm 2027.
+  - Nhận định dòng tiền: Gia tăng áp lực bán giải chấp/cơ cấu danh mục khi thông tin tiêu cực về nợ xuất hiện dồn dập.
+  - Hành động: Rủi ro vi phạm kịch bản, ưu tiên quản trị rủi ro/hạ tỷ trọng.
+- Mã: **PNJ**
+  - Động lực (FA): Giá bạc thế giới giảm, tối ưu hóa chi phí đầu vào.
+  - Nhận định dòng tiền: Phản ứng tích cực nhẹ trong ngắn hạn nhờ cải thiện biên lợi nhuận.
+  - Hành động: Tiếp tục quan sát.
+
+🔄 3. Cảnh báo Tái cơ cấu:
+- (Không có dữ liệu mới liên quan đến EIB, BSR trong chu kỳ này).
