@@ -1,22 +1,22 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 10:52:59 (05/12/2026)
+⏱ Thời gian: 19:55 - 05/12/2026
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Hạ tầng & Logistics:** Xác lập lộ trình vận hành sân bay Long Thành và xu hướng giá xăng dầu hạ nhiệt -> [Đánh giá tác động: Tích cực] -> Dòng tiền kỳ vọng hướng vào nhóm **Hạ tầng (ACV)**, **Vận tải & Logistics (HAH, GMD, VTP)** và **Hàng không (HVN, VJC)**.
-- **Tài chính & Năng lượng:** Cảnh báo hiện tượng El Niño ảnh hưởng thủy điện; tâm lý thận trọng về thanh khoản thị trường chứng khoán (nhận định từ Dragon Capital) -> [Đánh giá tác động: Tiêu cực] -> Nhóm **Tiện ích điện (POW, REE)** và **Chứng khoán (SSI, VND)** chịu áp lực điều chỉnh.
+- **Giá vàng thế giới áp sát 3.800 USD/ounce, SJC vọt 138 triệu/lượng:** -> [Tiêu cực] -> Áp lực lên tỷ giá và dòng tiền trú ẩn sẽ rút khỏi nhóm cổ phiếu rủi ro cao, ưu tiên các mã có nền tảng tiền mặt mạnh.
+- **Trung Quốc tăng mạnh nhập khẩu nông sản:** -> [Tích cực] -> Dòng tiền ngắn hạn sẽ tập trung vào nhóm Thủy sản (VHC) và Nông nghiệp (HAG).
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã:** VHM
-- **Động lực (FA):** Huy động thành công 3.000 tỷ đồng trái phiếu, củng cố nguồn lực tài chính.
-- **Nhận định dòng tiền:** Giảm áp lực thanh khoản ngắn hạn, tín hiệu tích cực cho dòng tiền vào nhóm BĐS vốn hóa lớn.
-- **Hành động:** Chú ý giải ngân (Canh điểm mua kỹ thuật).
+- **Mã: PC1**
+    - Động lực (FA): CII nâng sở hữu lên hơn 15% vốn, cho thấy tín hiệu chiến lược hoặc tái cấu trúc danh mục.
+    - Nhận định dòng tiền: Kỳ vọng lực cầu từ tổ chức sẽ nâng đỡ giá cổ phiếu trong ngắn hạn, giảm bớt tác động tiêu cực từ yếu tố thị trường chung.
+    - Hành động: Chú ý giải ngân nếu có nhịp rung lắc kỹ thuật, theo dõi chặt chẽ phản ứng giá quanh ngưỡng hỗ trợ gần nhất.
 
-- **Mã:** POW, REE
-- **Động lực (FA):** El Niño gây hạn hán, ảnh hưởng tiêu cực đến sản lượng thủy điện.
-- **Nhận định dòng tiền:** Áp lực bán tiềm ẩn do lo ngại giảm doanh thu và biên lợi nhuận.
-- **Hành động:** Tiếp tục quan sát (Rủi ro vi phạm kịch bản hỗ trợ).
+- **Mã: VHC, HAG**
+    - Động lực (FA): Nhu cầu xuất khẩu sang thị trường Trung Quốc cải thiện đột biến.
+    - Nhận định dòng tiền: Dòng tiền đầu cơ nhóm xuất khẩu sẽ có sự phân hóa tích cực dựa trên thông tin này.
+    - Hành động: Tiếp tục quan sát điểm vào lệnh theo mô hình tích lũy.
 
-- **Mã:** HAH, GMD
-- **Động lực (FA):** Chi phí nhiên liệu (xăng dầu) giảm hỗ trợ trực tiếp biên lợi nhuận.
-- **Nhận định dòng tiền:** Hỗ trợ xu hướng tăng nhờ cải thiện cơ bản từ chi phí đầu vào.
-- **Hành động:** Chú ý giải ngân.
+- **Mã: VHM**
+    - Động lực (FA): Huy động thành công 3.000 tỷ đồng trái phiếu.
+    - Nhận định dòng tiền: Củng cố niềm tin về thanh khoản doanh nghiệp, hỗ trợ tâm lý nhà đầu tư trong bối cảnh thị trường chung đang chịu áp lực từ giá vàng.
+    - Hành động: Tiếp tục quan sát giữ vị thế.
