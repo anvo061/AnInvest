@@ -1,21 +1,22 @@
-﻿🚨 **FLASH NOTE - CẬP NHẬT 15 PHÚT**
-⏱ **Thời gian:** 06:05 - 05/12/2026
+﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
+⏱ Thời gian: 10:52:59 (05/12/2026)
 
-⚡ **1. Xung lực Vĩ mô & Ngành:**
-- **SpaceX cân nhắc Việt Nam làm trung tâm sản xuất thiết bị Starlink:** -> **Tích cực** -> Dòng tiền sẽ tập trung mạnh vào nhóm **Bất động sản Khu công nghiệp (KBC, SZC, GVR)** nhờ kỳ vọng làn sóng FDI công nghệ cao.
-- **Quốc hội phê duyệt chủ trương xây dựng 3 tuyến cao tốc mới:** -> **Tích cực** -> Dòng tiền sẽ luân chuyển sang nhóm **Xây lắp hạ tầng & Vật liệu xây dựng (VCG, HHV, LCG)**.
-- **TP.HCM tung gói kích cầu 270 tỷ đồng và tín dụng 13.000 tỷ đồng:** -> **Tích cực** -> Dòng tiền hướng vào nhóm **Bán lẻ (MWG, PNJ, MSN)** do hưởng lợi trực tiếp từ sức mua mùa cuối năm.
+⚡ 1. Xung lực Vĩ mô & Ngành:
+- **Hạ tầng & Logistics:** Xác lập lộ trình vận hành sân bay Long Thành và xu hướng giá xăng dầu hạ nhiệt -> [Đánh giá tác động: Tích cực] -> Dòng tiền kỳ vọng hướng vào nhóm **Hạ tầng (ACV)**, **Vận tải & Logistics (HAH, GMD, VTP)** và **Hàng không (HVN, VJC)**.
+- **Tài chính & Năng lượng:** Cảnh báo hiện tượng El Niño ảnh hưởng thủy điện; tâm lý thận trọng về thanh khoản thị trường chứng khoán (nhận định từ Dragon Capital) -> [Đánh giá tác động: Tiêu cực] -> Nhóm **Tiện ích điện (POW, REE)** và **Chứng khoán (SSI, VND)** chịu áp lực điều chỉnh.
 
-🎯 **2. Hợp lưu Tín hiệu Cổ phiếu:**
-- **Mã: KBC, SZC**
-    - **Động lực (FA):** SpaceX chọn Việt Nam làm trung tâm sản xuất Starlink.
-    - **Nhận định dòng tiền:** Gia tăng kỳ vọng vào quỹ đất sạch và hạ tầng logistics; dự kiến thu hút dòng vốn ngoại ngắn hạn.
-    - **Hành động:** Chú ý giải ngân (tận dụng nhịp rung lắc nếu có).
-- **Mã: VCG, HHV**
-    - **Động lực (FA):** Chính thức thông qua chủ trương đầu tư 3 tuyến cao tốc mới.
-    - **Nhận định dòng tiền:** Tạo "Game" kỳ vọng cho nhóm xây lắp hạ tầng, dòng tiền đầu cơ sẽ sớm phản ứng với tin tức này.
-    - **Hành động:** Chú ý giải ngân (theo dõi sát giá trúng thầu và khối lượng lệnh mua chủ động).
-- **Mã: VIC, VHM**
-    - **Động lực (FA):** VinFast gia tăng lỗ quý 3, áp lực chi phí quốc tế.
-    - **Nhận định dòng tiền:** Tiêu cực; gây rủi ro điều tiết chỉ số chung lên toàn bộ hệ sinh thái Vingroup.
-    - **Hành động:** Rủi ro vi phạm kịch bản, cần quan sát lực đỡ tại các vùng hỗ trợ cứng.
+🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
+- **Mã:** VHM
+- **Động lực (FA):** Huy động thành công 3.000 tỷ đồng trái phiếu, củng cố nguồn lực tài chính.
+- **Nhận định dòng tiền:** Giảm áp lực thanh khoản ngắn hạn, tín hiệu tích cực cho dòng tiền vào nhóm BĐS vốn hóa lớn.
+- **Hành động:** Chú ý giải ngân (Canh điểm mua kỹ thuật).
+
+- **Mã:** POW, REE
+- **Động lực (FA):** El Niño gây hạn hán, ảnh hưởng tiêu cực đến sản lượng thủy điện.
+- **Nhận định dòng tiền:** Áp lực bán tiềm ẩn do lo ngại giảm doanh thu và biên lợi nhuận.
+- **Hành động:** Tiếp tục quan sát (Rủi ro vi phạm kịch bản hỗ trợ).
+
+- **Mã:** HAH, GMD
+- **Động lực (FA):** Chi phí nhiên liệu (xăng dầu) giảm hỗ trợ trực tiếp biên lợi nhuận.
+- **Nhận định dòng tiền:** Hỗ trợ xu hướng tăng nhờ cải thiện cơ bản từ chi phí đầu vào.
+- **Hành động:** Chú ý giải ngân.
