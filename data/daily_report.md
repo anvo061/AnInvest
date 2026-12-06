@@ -1,18 +1,30 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 04:15 - 06/12/2026
+⏱ Thời gian: 09:15 ngày 06/12/2026
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Dòng vốn nội địa:** Chủ tịch Dragon Capital chỉ ra tiềm năng gần 100 tỷ USD vốn nội có thể khơi thông vào thị trường chứng khoán -> **Tích cực** -> Dòng tiền dự kiến tập trung vào nhóm Chứng khoán (SSI, VND) và vốn hóa lớn (VHM).
-- **Xuất khẩu Nông thủy sản:** Nhu cầu nhập khẩu tăng mạnh từ Trung Quốc -> **Tích cực** -> Dòng tiền hướng vào nhóm Nông nghiệp, Thủy sản (HAG, VHC).
-- **Rủi ro vĩ mô:** Giá vàng thế giới áp sát 3.800 USD/ounce, SJC vượt 138 triệu đồng/lượng -> **Tiêu cực** -> Gây áp lực tỷ giá và tâm lý trú ẩn, có thể làm phân hóa dòng tiền, giảm hưng phấn ở nhóm vốn hóa vừa và nhỏ.
+- **Dòng vốn nội & ngoại đồng thuận:** Sự kết hợp giữa động thái mua ròng trở lại của khối ngoại và tiềm năng khơi thông 100 tỷ USD vốn nội địa tạo lực đẩy mạnh mẽ lên thanh khoản toàn thị trường. -> **Tích cực** -> Dòng tiền sẽ tập trung vào nhóm **Chứng khoán (SSI, VND)** và **Bluechips/Vốn hóa lớn (VCB, HPG, VHM)**.
+- **Tối ưu hóa chi phí vận tải & phụ phẩm:** Việc nâng cấp hạ tầng đường sắt vận chuyển nông sản và công nghệ chế biến phụ phẩm thủy sản đang cải thiện biên lợi nhuận trực tiếp cho nhóm xuất khẩu. -> **Tích cực** -> Dòng tiền sẽ chú ý nhóm **Nông nghiệp (HAG)** và **Thủy sản (VHC, ANV)**.
+- **Biến phí logistics hạ nhiệt:** Giá xăng dầu trong nước giảm tiếp tục là chất xúc tác giảm áp lực chi phí cho các doanh nghiệp vận tải. -> **Tích cực** -> Dòng tiền sẽ hướng vào nhóm **Logistics (HAH)**.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã:** **PC1**
-- **Động lực (FA):** CII chính thức nâng sở hữu tại PC1 lên hơn 15%.
-- **Nhận định dòng tiền:** Hành động thâu tóm/gia tăng tỷ trọng từ tổ chức có tiềm lực như CII tạo kỳ vọng về thay đổi cấu trúc quản trị hoặc hợp tác chiến lược trong mảng năng lượng, thúc đẩy dòng tiền đầu cơ và đầu tư giá trị cùng tham gia.
-- **Hành động:** Chú ý giải ngân nếu xuất hiện nhịp tích lũy tại vùng giá hỗ trợ, theo dõi sát diễn biến cung - cầu trong 2 phiên tới.
+- **Mã: HAG**
+  - Động lực (FA): Hạ tầng logistics đường sắt mới giúp giảm thời gian và chi phí vận chuyển sầu riêng sang Trung Quốc, trực tiếp gia tăng biên lợi nhuận.
+  - Nhận định dòng tiền: Hưởng lợi từ sự thay đổi cấu trúc logistics, dòng tiền có xu hướng gia tăng tại các mã hưởng lợi trực tiếp từ xuất khẩu nông sản.
+  - Hành động: Chú ý giải ngân nếu dòng tiền xác nhận vượt vùng kháng cự ngắn hạn.
 
-- **Mã:** **SSI, VND**
-- **Động lực (FA):** Kỳ vọng khơi thông nguồn vốn nội địa quy mô lớn (theo thông tin từ Dragon Capital).
-- **Nhận định dòng tiền:** Đây là nhóm hưởng lợi trực tiếp từ thanh khoản (phí giao dịch và margin). Tin tức này tạo động lực "đón đầu" cho dòng tiền thông minh, tăng khả năng bứt phá nền giá hiện tại.
-- **Hành động:** Tiếp tục quan sát phản ứng tại các vùng cản kỹ thuật; ưu tiên nắm giữ cho mục tiêu nâng hạng thị trường.
+- **Mã: VHC, ANV**
+  - Động lực (FA): Phát triển thành công các sản phẩm giá trị gia tăng (collagen, gelatin) từ phụ phẩm cá tra giúp cải thiện biên lợi nhuận gộp đáng kể.
+  - Nhận định dòng tiền: Nhóm thủy sản đang thu hút dòng tiền nhờ sự cải thiện hiệu quả vận hành nội tại.
+  - Hành động: Tiếp tục quan sát điểm mua kỹ thuật trong nhịp rung lắc.
+
+- **Mã: HAH**
+  - Động lực (FA): Chi phí xăng dầu giảm trực tiếp làm tăng lợi nhuận sau thuế cho doanh nghiệp vận tải biển/logistics.
+  - Nhận định dòng tiền: Tích cực, kỳ vọng cải thiện biên lợi nhuận trong báo cáo quý tới.
+  - Hành động: Tiếp tục quan sát/canh mua.
+
+- **Mã: SSI, VND, VCB, HPG, VHM**
+  - Động lực (FA): Hưởng lợi trực tiếp từ sự cộng hưởng của dòng vốn ngoại và kỳ vọng khơi thông vốn nội địa, tạo thanh khoản cho nhóm Chứng khoán và điểm tựa cho nhóm trụ.
+  - Nhận định dòng tiền: Dòng tiền thông minh đang quay trở lại nhóm cổ phiếu dẫn dắt.
+  - Hành động: Chú ý giải ngân theo xu hướng hồi phục.
+
+⚠️ **Lưu ý đặc biệt:** Cổ phiếu **NDF** bị đưa vào diện cảnh báo, rủi ro thanh khoản cao. Nhà đầu tư cần tránh xa các mã có biến động tiêu cực về tuân thủ/tài chính.
