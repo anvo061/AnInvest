@@ -1,30 +1,25 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 09:15 ngày 06/12/2026
+⏱ Thời gian: 17:05 - 06/12/2026
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Dòng vốn nội & ngoại đồng thuận:** Sự kết hợp giữa động thái mua ròng trở lại của khối ngoại và tiềm năng khơi thông 100 tỷ USD vốn nội địa tạo lực đẩy mạnh mẽ lên thanh khoản toàn thị trường. -> **Tích cực** -> Dòng tiền sẽ tập trung vào nhóm **Chứng khoán (SSI, VND)** và **Bluechips/Vốn hóa lớn (VCB, HPG, VHM)**.
-- **Tối ưu hóa chi phí vận tải & phụ phẩm:** Việc nâng cấp hạ tầng đường sắt vận chuyển nông sản và công nghệ chế biến phụ phẩm thủy sản đang cải thiện biên lợi nhuận trực tiếp cho nhóm xuất khẩu. -> **Tích cực** -> Dòng tiền sẽ chú ý nhóm **Nông nghiệp (HAG)** và **Thủy sản (VHC, ANV)**.
-- **Biến phí logistics hạ nhiệt:** Giá xăng dầu trong nước giảm tiếp tục là chất xúc tác giảm áp lực chi phí cho các doanh nghiệp vận tải. -> **Tích cực** -> Dòng tiền sẽ hướng vào nhóm **Logistics (HAH)**.
+- **Chính sách thuế quan của Mỹ (Trump Team):** Gia tăng rào cản thương mại đối với hàng xuất khẩu -> [Tiêu cực] -> Nhóm Dệt may (TNG, VGT) và Thủy sản (VHC) chịu áp lực điều chỉnh dòng tiền do rủi ro biên lợi nhuận.
+- **Lãi suất huy động neo cao:** MBS dự báo lãi suất khó giảm sâu -> [Tiêu cực] -> Nhóm Bất động sản (VHM, PDR) và Chứng khoán (SSI, VND) chịu áp lực về chi phí vốn và thanh khoản margin.
+- **Giá thép xây dựng tăng:** Phi 10 liên tục tăng giá -> [Tích cực] -> Nhóm Thép (HPG) có dư địa cải thiện biên lợi nhuận ngắn hạn.
+- **Tối ưu hóa logistics/phụ phẩm nông nghiệp:** Rút ngắn thời gian vận chuyển sầu riêng và tận dụng phụ phẩm cá tra -> [Tích cực] -> Nhóm Nông nghiệp (HAG) và Thủy sản (VHC, ANV) có điểm tựa cơ bản hỗ trợ.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã: HAG**
-  - Động lực (FA): Hạ tầng logistics đường sắt mới giúp giảm thời gian và chi phí vận chuyển sầu riêng sang Trung Quốc, trực tiếp gia tăng biên lợi nhuận.
-  - Nhận định dòng tiền: Hưởng lợi từ sự thay đổi cấu trúc logistics, dòng tiền có xu hướng gia tăng tại các mã hưởng lợi trực tiếp từ xuất khẩu nông sản.
-  - Hành động: Chú ý giải ngân nếu dòng tiền xác nhận vượt vùng kháng cự ngắn hạn.
+- Mã: **HPG**
+  - Động lực (FA): Giá thép phi 10 tăng, phản ánh nhu cầu dân dụng hồi phục.
+  - Nhận định dòng tiền: Kỳ vọng dòng tiền ngắn hạn sẽ phân hóa vào nhóm thép do hưởng lợi trực tiếp từ giá bán.
+  - Hành động: Theo dõi sát vùng hỗ trợ kỹ thuật, chú ý giải ngân nếu dòng tiền xác nhận vượt cản.
+- Mã: **TNG, VGT, VHC**
+  - Động lực (FA): Rủi ro thuế quan từ Mỹ.
+  - Nhận định dòng tiền: Cẩn trọng áp lực bán kỹ thuật theo tin tức vĩ mô; dòng tiền có thể tạm thời rút lui để tránh rủi ro chính sách.
+  - Hành động: Rủi ro vi phạm kịch bản, ưu tiên quản trị rủi ro, chưa vội bắt đáy.
+- Mã: **HAG**
+  - Động lực (FA): Logistics sầu riêng sang Trung Quốc được cải thiện.
+  - Nhận định dòng tiền: Tích cực, kỳ vọng cải thiện biên lợi nhuận tạo lực đẩy cho thị giá.
+  - Hành động: Tiếp tục quan sát tín hiệu dòng tiền dẫn dắt.
 
-- **Mã: VHC, ANV**
-  - Động lực (FA): Phát triển thành công các sản phẩm giá trị gia tăng (collagen, gelatin) từ phụ phẩm cá tra giúp cải thiện biên lợi nhuận gộp đáng kể.
-  - Nhận định dòng tiền: Nhóm thủy sản đang thu hút dòng tiền nhờ sự cải thiện hiệu quả vận hành nội tại.
-  - Hành động: Tiếp tục quan sát điểm mua kỹ thuật trong nhịp rung lắc.
-
-- **Mã: HAH**
-  - Động lực (FA): Chi phí xăng dầu giảm trực tiếp làm tăng lợi nhuận sau thuế cho doanh nghiệp vận tải biển/logistics.
-  - Nhận định dòng tiền: Tích cực, kỳ vọng cải thiện biên lợi nhuận trong báo cáo quý tới.
-  - Hành động: Tiếp tục quan sát/canh mua.
-
-- **Mã: SSI, VND, VCB, HPG, VHM**
-  - Động lực (FA): Hưởng lợi trực tiếp từ sự cộng hưởng của dòng vốn ngoại và kỳ vọng khơi thông vốn nội địa, tạo thanh khoản cho nhóm Chứng khoán và điểm tựa cho nhóm trụ.
-  - Nhận định dòng tiền: Dòng tiền thông minh đang quay trở lại nhóm cổ phiếu dẫn dắt.
-  - Hành động: Chú ý giải ngân theo xu hướng hồi phục.
-
-⚠️ **Lưu ý đặc biệt:** Cổ phiếu **NDF** bị đưa vào diện cảnh báo, rủi ro thanh khoản cao. Nhà đầu tư cần tránh xa các mã có biến động tiêu cực về tuân thủ/tài chính.
+🔄 3. Cảnh báo Tái cơ cấu (EIB, BSR):
+- *Hiện tại không có tin tức mới đột biến liên quan đến EIB và BSR trong dữ liệu đầu vào. Duy trì chiến lược hiện tại, không thay đổi vị thế.*
