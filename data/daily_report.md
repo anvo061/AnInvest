@@ -1,28 +1,21 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 05:20
+⏱ Thời gian: 14:45
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Tỷ giá hạ nhiệt:** Ngân hàng Nhà nước duy trì ổn định tỷ giá thông qua các đợt hoán đổi ngoại tệ -> [Tác động: Tích cực] -> [Dòng tiền hướng vào: Các doanh nghiệp vay nợ USD lớn hoặc nhập khẩu nguyên liệu (HVN, MSN, HPG)].
-- **Dự án Trump Tower tại Hà Nội:** Công bố dự án 919 triệu USD -> [Tác động: Tích cực] -> [Dòng tiền hướng vào: Nhóm Bất động sản dân dụng và Xây dựng hạ tầng (VHM, VCG, DIG)].
-- **Tăng trưởng TMĐT:** Quy mô dự kiến đạt 37 tỷ USD -> [Tác động: Tích cực] -> [Dòng tiền hướng vào: Nhóm Logistics và Cảng biển (GMD)].
+- **Ngân hàng:** Xuất hiện tín hiệu trái chiều; trong khi việc đẩy mạnh tái cơ cấu (chuyển giao bắt buộc) củng cố nền tảng hệ thống, thì áp lực giảm biên lãi ròng (NIM) do cắt giảm lãi suất cho vay và xu hướng sụt giảm CASA đang trực tiếp bào mòn kỳ vọng lợi nhuận ngắn hạn của nhóm ngân hàng lớn. -> **Đánh giá: Tiêu cực** -> **Dòng tiền:** Thận trọng, có xu hướng rút khỏi nhóm Bank vốn hóa lớn.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã:** VHM
-- **Động lực (FA):** Thông tin dự án Trump Tower tại Hà Nội (919 triệu USD).
-- **Nhận định dòng tiền:** Gia tăng kỳ vọng vào phân khúc BĐS cao cấp, hỗ trợ tâm lý nhà đầu tư trong bối cảnh thị trường cần cú hích.
-- **Hành động:** Chú ý giải ngân nếu giá vượt kháng cự gần nhất với thanh khoản đột biến.
+- **Mã:** VCB, MBB, TCB, VPB
+- **Động lực (FA):** Hạ chỉ tiêu lợi nhuận do áp lực giảm lãi suất cho vay; sụt giảm CASA gây áp lực chi phí vốn.
+- **Nhận định dòng tiền:** Áp lực cung ngắn hạn gia tăng do kỳ vọng tăng trưởng bị điều chỉnh giảm.
+- **Hành động:** Rủi ro vi phạm kịch bản tăng trưởng. Cần quan sát chặt chẽ ngưỡng hỗ trợ kỹ thuật, hạn chế giải ngân mới cho đến khi có số liệu NIM quý mới xác nhận mức đáy.
 
-- **Mã:** VCG
-- **Động lực (FA):** Hưởng lợi kép từ dự án đầu tư FDI lớn tại Hà Nội và vị thế nhà thầu hạ tầng.
-- **Nhận định dòng tiền:** Tin tức giúp trung hòa áp lực từ khoản đầu tư vào GTD trước đó.
-- **Hành động:** Tiếp tục quan sát phản ứng tại vùng hỗ trợ kỹ thuật.
+- **Mã:** VHM, VIC
+- **Động lực (FA):** VHM giảm 33% từ đỉnh, vốn hóa bốc hơi lớn tạo tâm lý hoảng loạn lan tỏa toàn nhóm BĐS.
+- **Nhận định dòng tiền:** Dòng tiền đầu cơ rời bỏ nhóm BĐS vốn hóa lớn, nguy cơ kích hoạt lệnh bán giải chấp (margin call) tại các tài khoản sử dụng đòn bẩy cao.
+- **Hành động:** Tránh bắt đáy. Ưu tiên quản trị rủi ro, quan sát phản ứng của chỉ số tại các mốc tâm lý quan trọng.
 
-- **Mã:** KLB
-- **Động lực (FA):** Sức mạnh giá độc lập (relative strength) bất chấp thị trường chung đỏ lửa.
-- **Nhận định dòng tiền:** Dòng tiền đầu cơ đang tập trung mạnh, khả năng có game riêng hoặc kỳ vọng thông tin nội bộ.
-- **Hành động:** Chú ý giải ngân theo đà (momentum) với tỷ trọng nhỏ, tuân thủ nghiêm ngặt mức cắt lỗ nếu đảo chiều.
-
-- **Mã:** VIC
-- **Động lực (FA):** Gỡ vướng pháp lý hệ thống Vinmec.
-- **Nhận định dòng tiền:** Cải thiện tâm lý đối với các vấn đề pháp lý của hệ sinh thái Vingroup.
-- **Hành động:** Tiếp tục quan sát.
+- **Mã:** ACV
+- **Động lực (FA):** Tạm hoãn 2.400 tỷ đồng khấu hao trong năm 2027.
+- **Nhận định dòng tiền:** Thông tin hỗ trợ tích cực cho báo cáo tài chính ngắn hạn, có thể thu hút dòng tiền đầu tư theo sóng kỳ vọng lợi nhuận.
+- **Hành động:** Chú ý giải ngân nếu dòng tiền duy trì trên vùng hỗ trợ cứng.
