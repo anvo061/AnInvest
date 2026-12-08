@@ -1,21 +1,28 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 14:45
+⏱ Thời gian: 02:55
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Ngân hàng:** Xuất hiện tín hiệu trái chiều; trong khi việc đẩy mạnh tái cơ cấu (chuyển giao bắt buộc) củng cố nền tảng hệ thống, thì áp lực giảm biên lãi ròng (NIM) do cắt giảm lãi suất cho vay và xu hướng sụt giảm CASA đang trực tiếp bào mòn kỳ vọng lợi nhuận ngắn hạn của nhóm ngân hàng lớn. -> **Đánh giá: Tiêu cực** -> **Dòng tiền:** Thận trọng, có xu hướng rút khỏi nhóm Bank vốn hóa lớn.
+- Việt Nam xúc tiến đàm phán thương mại cấp cao với đại diện phía Mỹ -> [Đánh giá: Tích cực] -> Dòng tiền kỳ vọng xoay trục vào nhóm Bất động sản Khu công nghiệp (FDI).
+- Áp lực bán ròng quy mô lớn từ khối ngoại đối với cổ phiếu vốn hóa lớn (VHM) và rủi ro bán tháo từ các quỹ ngoại (400 triệu USD) -> [Đánh giá: Tiêu cực] -> Gây áp lực điều chỉnh lên chỉ số chung và thanh khoản thị trường.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã:** VCB, MBB, TCB, VPB
-- **Động lực (FA):** Hạ chỉ tiêu lợi nhuận do áp lực giảm lãi suất cho vay; sụt giảm CASA gây áp lực chi phí vốn.
-- **Nhận định dòng tiền:** Áp lực cung ngắn hạn gia tăng do kỳ vọng tăng trưởng bị điều chỉnh giảm.
-- **Hành động:** Rủi ro vi phạm kịch bản tăng trưởng. Cần quan sát chặt chẽ ngưỡng hỗ trợ kỹ thuật, hạn chế giải ngân mới cho đến khi có số liệu NIM quý mới xác nhận mức đáy.
-
-- **Mã:** VHM, VIC
-- **Động lực (FA):** VHM giảm 33% từ đỉnh, vốn hóa bốc hơi lớn tạo tâm lý hoảng loạn lan tỏa toàn nhóm BĐS.
-- **Nhận định dòng tiền:** Dòng tiền đầu cơ rời bỏ nhóm BĐS vốn hóa lớn, nguy cơ kích hoạt lệnh bán giải chấp (margin call) tại các tài khoản sử dụng đòn bẩy cao.
-- **Hành động:** Tránh bắt đáy. Ưu tiên quản trị rủi ro, quan sát phản ứng của chỉ số tại các mốc tâm lý quan trọng.
-
-- **Mã:** ACV
-- **Động lực (FA):** Tạm hoãn 2.400 tỷ đồng khấu hao trong năm 2027.
-- **Nhận định dòng tiền:** Thông tin hỗ trợ tích cực cho báo cáo tài chính ngắn hạn, có thể thu hút dòng tiền đầu tư theo sóng kỳ vọng lợi nhuận.
-- **Hành động:** Chú ý giải ngân nếu dòng tiền duy trì trên vùng hỗ trợ cứng.
+- Mã: **KBC, SZC**
+  - Động lực (FA): Hưởng lợi trực tiếp từ làn sóng dịch chuyển FDI và kỳ vọng nới lỏng rào cản thương mại Việt-Mỹ.
+  - Nhận định dòng tiền: Dòng tiền có thể phân hóa mạnh, ưu tiên nhóm khu công nghiệp có quỹ đất sạch lớn để đón sóng.
+  - Hành động: Chú ý giải ngân nếu có nhịp rung lắc theo chỉ số chung.
+- Mã: **VHM**
+  - Động lực (FA): Bị khối ngoại xả ròng mạnh 1.900 tỷ đồng, vốn hóa suy giảm.
+  - Nhận định dòng tiền: Áp lực cung ngắn hạn rất lớn, tâm lý nhà đầu tư cá nhân đang bị tổn thương nghiêm trọng.
+  - Hành động: Rủi ro vi phạm kịch bản, đứng ngoài quan sát cho đến khi lực bán từ khối ngoại dừng lại.
+- Mã: **HAG**
+  - Động lực (FA): Giá sầu riêng đạt 150.000 đồng/kg.
+  - Nhận định dòng tiền: Hưởng lợi trực tiếp vào biên lợi nhuận, kỳ vọng dòng tiền đầu cơ sẽ chú ý đến nhóm nông nghiệp xuất khẩu.
+  - Hành động: Tiếp tục quan sát phản ứng giá tại vùng kháng cự ngắn hạn.
+- Mã: **PDR**
+  - Động lực (FA): Thoái vốn tài sản không cốt lõi để tập trung thâu tóm dự án chiến lược (Edenia Resort).
+  - Nhận định dòng tiền: Tích cực cho kế hoạch dài hạn, củng cố niềm tin vào quản trị dòng tiền doanh nghiệp.
+  - Hành động: Tiếp tục quan sát, ưu tiên tích lũy nếu có tín hiệu hồi phục kỹ thuật.
+- Mã: **PNJ**
+  - Động lực (FA): Tối ưu hóa biên lợi nhuận thông qua điều chỉnh giá mua vàng.
+  - Nhận định dòng tiền: Ổn định, giảm thiểu biến động tiêu cực khi giá vàng hạ nhiệt.
+  - Hành động: Tiếp tục quan sát.
