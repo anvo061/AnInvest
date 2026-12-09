@@ -1,28 +1,29 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 02:55
+⏱ Thời gian: 11:45
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- Việt Nam xúc tiến đàm phán thương mại cấp cao với đại diện phía Mỹ -> [Đánh giá: Tích cực] -> Dòng tiền kỳ vọng xoay trục vào nhóm Bất động sản Khu công nghiệp (FDI).
-- Áp lực bán ròng quy mô lớn từ khối ngoại đối với cổ phiếu vốn hóa lớn (VHM) và rủi ro bán tháo từ các quỹ ngoại (400 triệu USD) -> [Đánh giá: Tiêu cực] -> Gây áp lực điều chỉnh lên chỉ số chung và thanh khoản thị trường.
+- Nguồn cung gạo toàn cầu khan hiếm đẩy giá xuất khẩu tăng cao -> Tích cực -> Hướng dòng tiền vào nhóm Nông nghiệp/Xuất khẩu gạo.
+- Tình trạng thanh khoản thị trường thấp và tâm lý nhà đầu tư thận trọng -> Tiêu cực -> Gây áp lực điều chỉnh ngắn hạn lên nhóm Tài chính/Chứng khoán.
+- Gia tăng rủi ro an ninh mạng toàn cầu -> Tích cực -> Dòng tiền tìm kiếm cơ hội ở nhóm Công nghệ/An ninh mạng.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
+- Mã: **LTG**
+  - Động lực (FA): Nguồn cung gạo toàn cầu bị thắt chặt do El Niño, thúc đẩy giá trị đơn hàng và cải thiện biên lợi nhuận.
+  - Nhận định dòng tiền: Kỳ vọng dòng tiền ngắn hạn sẽ tập trung vào nhóm lương thực để trú ẩn và tìm kiếm lợi nhuận từ tăng giá xuất khẩu.
+  - Hành động: Chú ý giải ngân nếu dòng tiền xác nhận vượt ngưỡng kháng cự gần.
+- Mã: **SSI, VND**
+  - Động lực (FA): Thanh khoản thị trường sụt giảm làm thu hẹp nguồn thu từ phí môi giới và margin.
+  - Nhận định dòng tiền: Áp lực bán tiềm ẩn do tâm lý nhà đầu tư chán nản.
+  - Hành động: Rủi ro vi phạm kịch bản, ưu tiên quản trị rủi ro, chưa vội bắt đáy.
+- Mã: **FPT, CMG**
+  - Động lực (FA): Nhu cầu về hạ tầng bảo mật và an ninh mạng gia tăng trước các nguy cơ tấn công mạng.
+  - Nhận định dòng tiền: Dòng tiền có tính chất phòng thủ và tăng trưởng bền vững, phù hợp tích sản trong phiên rung lắc.
+  - Hành động: Tiếp tục quan sát điểm vào lệnh kỹ thuật.
+- Mã: **VEA**
+  - Động lực (FA): Nguồn thu ổn định từ liên doanh Honda đảm bảo dòng tiền mặt và cổ tức bền vững.
+  - Nhận định dòng tiền: Điểm tựa an toàn trong bối cảnh thị trường thiếu xung lực rõ ràng.
+  - Hành động: Tiếp tục quan sát, ưu tiên nắm giữ cho mục tiêu dài hạn.
 - Mã: **KBC, SZC**
-  - Động lực (FA): Hưởng lợi trực tiếp từ làn sóng dịch chuyển FDI và kỳ vọng nới lỏng rào cản thương mại Việt-Mỹ.
-  - Nhận định dòng tiền: Dòng tiền có thể phân hóa mạnh, ưu tiên nhóm khu công nghiệp có quỹ đất sạch lớn để đón sóng.
-  - Hành động: Chú ý giải ngân nếu có nhịp rung lắc theo chỉ số chung.
-- Mã: **VHM**
-  - Động lực (FA): Bị khối ngoại xả ròng mạnh 1.900 tỷ đồng, vốn hóa suy giảm.
-  - Nhận định dòng tiền: Áp lực cung ngắn hạn rất lớn, tâm lý nhà đầu tư cá nhân đang bị tổn thương nghiêm trọng.
-  - Hành động: Rủi ro vi phạm kịch bản, đứng ngoài quan sát cho đến khi lực bán từ khối ngoại dừng lại.
-- Mã: **HAG**
-  - Động lực (FA): Giá sầu riêng đạt 150.000 đồng/kg.
-  - Nhận định dòng tiền: Hưởng lợi trực tiếp vào biên lợi nhuận, kỳ vọng dòng tiền đầu cơ sẽ chú ý đến nhóm nông nghiệp xuất khẩu.
-  - Hành động: Tiếp tục quan sát phản ứng giá tại vùng kháng cự ngắn hạn.
-- Mã: **PDR**
-  - Động lực (FA): Thoái vốn tài sản không cốt lõi để tập trung thâu tóm dự án chiến lược (Edenia Resort).
-  - Nhận định dòng tiền: Tích cực cho kế hoạch dài hạn, củng cố niềm tin vào quản trị dòng tiền doanh nghiệp.
-  - Hành động: Tiếp tục quan sát, ưu tiên tích lũy nếu có tín hiệu hồi phục kỹ thuật.
-- Mã: **PNJ**
-  - Động lực (FA): Tối ưu hóa biên lợi nhuận thông qua điều chỉnh giá mua vàng.
-  - Nhận định dòng tiền: Ổn định, giảm thiểu biến động tiêu cực khi giá vàng hạ nhiệt.
-  - Hành động: Tiếp tục quan sát.
+  - Động lực (FA): Kỳ vọng thúc đẩy quan hệ thương mại Việt - Mỹ và thu hút vốn FDI.
+  - Nhận định dòng tiền: Phản ứng tích cực với tin tức vĩ mô, có khả năng hút dòng tiền khối ngoại.
+  - Hành động: Chú ý giải ngân khi có nhịp điều chỉnh trong phiên.
