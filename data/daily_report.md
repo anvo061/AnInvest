@@ -1,26 +1,26 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 07:55 - 11/12/2026
+⏱ Thời gian: 22:55
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- Fed tăng lãi suất gây áp lực lên tỷ giá USD/VND và chi phí vốn của các doanh nghiệp vay nợ ngoại tệ lớn -> **Tác động: Tiêu cực ngắn hạn** -> Dòng tiền dự kiến dịch chuyển từ các doanh nghiệp thâm dụng vốn vay (BĐS, Thép) sang các doanh nghiệp có doanh thu xuất khẩu bằng USD (Dệt may, Thủy sản) hoặc các doanh nghiệp hưởng lợi từ cơ chế chính sách đặc thù (Năng lượng tái tạo).
+- Áp lực đáo hạn trái phiếu (229.000 tỷ đồng) kết hợp với khối ngoại bán ròng mạnh cổ phiếu vốn hóa lớn đang tạo sức ép thanh khoản cục bộ -> **Tiêu cực** -> Dòng tiền tạm thời rút khỏi nhóm Ngân hàng và Dầu khí, trú ẩn vào các nhóm có tính ổn định cao hoặc đang được hưởng lợi từ chính sách tái cơ cấu biên lợi nhuận.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- Mã: **REE, GEG**
-  - Động lực (FA): Dự án xanh sắp được hưởng ưu đãi hỗ trợ lãi suất 2%.
-  - Nhận định dòng tiền: Kỳ vọng dòng tiền thông minh tìm đến nhóm năng lượng tái tạo như một "hầm trú ẩn" có câu chuyện tăng trưởng lợi nhuận rõ ràng trong môi trường lãi suất biến động.
-  - Hành động: Chú ý giải ngân nếu biên độ giá tích lũy vùng hỗ trợ được giữ vững.
+- Mã: **VCB**
+  - Động lực (FA): Khối ngoại bán ròng hơn 500 tỷ đồng; chịu áp lực điều chỉnh chung của nhóm vốn hóa lớn.
+  - Nhận định dòng tiền: Áp lực cung lớn từ khối ngoại đang lấn át yếu tố tích cực từ tăng trưởng tiền gửi dân cư, tạo xu hướng giảm ngắn hạn.
+  - Hành động: **Rủi ro vi phạm kịch bản**, ưu tiên phòng thủ, hạn chế bắt đáy khi chưa có tín hiệu ngưng bán từ khối ngoại.
 
-- Mã: **VHM, NVL, POW, HPG**
-  - Động lực (FA): Tỷ giá USD/VND tăng mạnh và Fed tăng lãi suất làm tăng chi phí tài chính và áp lực nợ vay ngoại tệ.
-  - Nhận định dòng tiền: Áp lực bán kỹ thuật gia tăng do lo ngại rủi ro tỷ giá. Dòng tiền có xu hướng rút lui hoặc đứng ngoài quan sát nhóm này trong ngắn hạn.
-  - Hành động: Rủi ro vi phạm kịch bản, cần theo dõi sát mốc hỗ trợ cứng.
+- Mã: **PVD**
+  - Động lực (FA): Đồng loạt lao dốc cùng nhóm dầu khí.
+  - Nhận định dòng tiền: Dòng tiền ngắn hạn rút mạnh, kỹ thuật đang đối diện rủi ro gãy xu hướng (trend breakdown).
+  - Hành động: **Rủi ro vi phạm kịch bản**, cân nhắc hạ tỷ trọng để bảo toàn vốn.
 
-- Mã: **VHC, TNG, FPT**
-  - Động lực (FA): Hưởng lợi từ chênh lệch tỷ giá USD/VND do có nguồn thu ngoại tệ hoặc cấu trúc tài chính lành mạnh.
-  - Nhận định dòng tiền: Dòng tiền phòng thủ có xu hướng phân hóa mạnh vào nhóm xuất khẩu và công nghệ.
-  - Hành động: Tiếp tục quan sát để gia tăng tỷ trọng nếu duy trì xu hướng tích lũy.
+- Mã: **PNJ**
+  - Động lực (FA): Chính sách thu mua mới giúp cải thiện dòng tiền và biên lợi nhuận.
+  - Nhận định dòng tiền: Điểm sáng hiếm hoi thu hút dòng tiền đầu cơ khi thị trường điều chỉnh.
+  - Hành động: **Chú ý giải ngân** nếu giữ vững được vùng hỗ trợ sau phiên tăng trần.
 
-- Mã: **TDN**
-  - Động lực (FA): Thông tin cổ tức đột biến 254%.
-  - Nhận định dòng tiền: Tạo hiệu ứng tâm lý ngắn hạn ("cổ tức nóng"), có thể thu hút dòng tiền đầu cơ cục bộ.
-  - Hành động: Chỉ phù hợp với chiến lược lướt sóng ngắn, thận trọng với thanh khoản sau chốt quyền.
+- Mã: **ACB, HDB, LPB**
+  - Động lực (FA): Đối mặt áp lực đáo hạn trái phiếu lớn nhất hệ thống.
+  - Nhận định dòng tiền: Áp lực trả nợ trái phiếu làm dấy lên lo ngại về chi phí vốn và thanh khoản, cản trở đà tăng trưởng ngắn hạn.
+  - Hành động: **Tiếp tục quan sát**, chờ đợi báo cáo cân đối nguồn vốn cụ thể của từng ngân hàng trước khi mở vị thế mới.
