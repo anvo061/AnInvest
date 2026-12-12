@@ -1,26 +1,24 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 22:55
+⏱ Thời gian: 15:15
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- Áp lực đáo hạn trái phiếu (229.000 tỷ đồng) kết hợp với khối ngoại bán ròng mạnh cổ phiếu vốn hóa lớn đang tạo sức ép thanh khoản cục bộ -> **Tiêu cực** -> Dòng tiền tạm thời rút khỏi nhóm Ngân hàng và Dầu khí, trú ẩn vào các nhóm có tính ổn định cao hoặc đang được hưởng lợi từ chính sách tái cơ cấu biên lợi nhuận.
+- Nợ xấu toàn hệ thống ngân hàng dự báo chạm đỉnh vào giữa năm 2027 -> **Tiêu cực** -> Dòng tiền sẽ rút khỏi nhóm Ngân hàng (VPB, STB, MBB, TCB, BID) do áp lực trích lập dự phòng lớn.
+- Dòng vốn FDI vào Bắc Ninh đạt 20 tỷ USD trong 11 tháng -> **Tích cực** -> Dòng tiền tập trung nhóm Bất động sản khu công nghiệp (KBC).
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- Mã: **VCB**
-  - Động lực (FA): Khối ngoại bán ròng hơn 500 tỷ đồng; chịu áp lực điều chỉnh chung của nhóm vốn hóa lớn.
-  - Nhận định dòng tiền: Áp lực cung lớn từ khối ngoại đang lấn át yếu tố tích cực từ tăng trưởng tiền gửi dân cư, tạo xu hướng giảm ngắn hạn.
-  - Hành động: **Rủi ro vi phạm kịch bản**, ưu tiên phòng thủ, hạn chế bắt đáy khi chưa có tín hiệu ngưng bán từ khối ngoại.
-
-- Mã: **PVD**
-  - Động lực (FA): Đồng loạt lao dốc cùng nhóm dầu khí.
-  - Nhận định dòng tiền: Dòng tiền ngắn hạn rút mạnh, kỹ thuật đang đối diện rủi ro gãy xu hướng (trend breakdown).
-  - Hành động: **Rủi ro vi phạm kịch bản**, cân nhắc hạ tỷ trọng để bảo toàn vốn.
-
-- Mã: **PNJ**
-  - Động lực (FA): Chính sách thu mua mới giúp cải thiện dòng tiền và biên lợi nhuận.
-  - Nhận định dòng tiền: Điểm sáng hiếm hoi thu hút dòng tiền đầu cơ khi thị trường điều chỉnh.
-  - Hành động: **Chú ý giải ngân** nếu giữ vững được vùng hỗ trợ sau phiên tăng trần.
-
-- Mã: **ACB, HDB, LPB**
-  - Động lực (FA): Đối mặt áp lực đáo hạn trái phiếu lớn nhất hệ thống.
-  - Nhận định dòng tiền: Áp lực trả nợ trái phiếu làm dấy lên lo ngại về chi phí vốn và thanh khoản, cản trở đà tăng trưởng ngắn hạn.
-  - Hành động: **Tiếp tục quan sát**, chờ đợi báo cáo cân đối nguồn vốn cụ thể của từng ngân hàng trước khi mở vị thế mới.
+- Mã: **VHM**
+  - Động lực (FA): Áp lực bán ròng mạnh từ khối ngoại (-2.200 tỷ/tuần) đối trọng với kỳ vọng lực mua kỹ thuật từ quỹ ETF (11.000 tỷ).
+  - Nhận định dòng tiền: Biến động mạnh, rung lắc cao do các lệnh đối ứng giữa ETF và khối ngoại. 
+  - Hành động: **Tiếp tục quan sát**, không mở vị thế mới chờ tín hiệu cung cầu ổn định sau đợt tái cơ cấu.
+- Mã: **KBC**
+  - Động lực (FA): Hưởng lợi trực tiếp từ làn sóng FDI kỷ lục tại Bắc Ninh.
+  - Nhận định dòng tiền: Tích cực, kỳ vọng dòng tiền thông minh tìm đến các doanh nghiệp có quỹ đất sạch và hạ tầng sẵn sàng đón vốn FDI.
+  - Hành động: **Chú ý giải ngân** nếu thị trường chung chỉnh về vùng hỗ trợ.
+- Mã: **TRA**
+  - Động lực (FA): Thu hồi 1.347 lô thuốc do sai phạm phụ gia.
+  - Nhận định dòng tiền: Tiêu cực, rủi ro bán tháo ngắn hạn do mất niềm tin và chi phí xử lý sự cố.
+  - Hành động: **Rủi ro vi phạm kịch bản**, ưu tiên đóng vị thế.
+- Mã: **FRT**
+  - Động lực (FA): Mở rộng hệ sinh thái số cho Long Châu.
+  - Nhận định dòng tiền: Tích cực, giữ nhịp tăng trưởng ổn định nhờ mô hình bán lẻ thiết yếu.
+  - Hành động: **Chú ý giải ngân** tại các nhịp tích lũy.
