@@ -1,5 +1,214 @@
 ﻿[
   {
+    "Title": "Charting the Global Economy: Fed Signals More Rate Hikes in 2027 - Bloomberg",
+    "Source": "Reuters/Bloomberg Vĩ mô",
+    "Link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVdKTzNZME4wZWxGeVBKREh0WnJTN2R2bzdHajNVREZyUjJLb0ZOMVVWSG5WMG5fU3ZxUE5LSEhnV3Y4MTFJQlFIRUs4b2c5Q3E3TnRfS1pfdnBrOEtxcU5CRWJDcjZTSnh5R0lTS0xMVnYydEZTRWp6QWM1S1FvanZXdHpodXR1Mk8xMU5NWkl0aUNrLW5ES2FCa0tTU0lQXzdaWm5lT182dEstZHQwMWJEQ0oxZkJRenM3VElYNXRDREN3?oc=5",
+    "PubDate": "Sat, 12 Dec 2026 10:00:00 GMT",
+    "Sentiment": "Tiêu cực",
+    "ImpactScore": -6,
+    "MarketImpact": "Việc Fed duy trì lãi suất cao gây áp lực lên tỷ giá USD/VND, buộc NHNN thắt chặt tiền tệ, làm tăng chi phí vốn và gây áp lực lên định giá cổ phiếu, đặc biệt nhóm BĐS và Chứng khoán.",
+    "TapeReaderNote": "Tín hiệu: Tiêu cực. Fed duy trì lãi suất cao gây áp lực tỷ giá và chi phí vốn. Dòng tiền có xu hướng rút khỏi nhóm nhạy cảm lãi suất (BĐS, Chứng khoán) để trú ẩn.",
+    "Relevance": "Cao",
+    "AffectedTickers": [
+      {
+        "Ticker": "NVL",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Áp lực chi phí lãi vay tăng cao trong bối cảnh lãi suất neo ở mức cao."
+      },
+      {
+        "Ticker": "PDR",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Chi phí tài chính gia tăng ảnh hưởng trực tiếp đến biên lợi nhuận ròng."
+      },
+      {
+        "Ticker": "SSI",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Lãi suất cao làm giảm thanh khoản thị trường và nhu cầu sử dụng margin."
+      },
+      {
+        "Ticker": "VHM",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Lãi suất cao làm giảm nhu cầu mua nhà và tăng chi phí vốn cho các dự án lớn."
+      }
+    ],
+    "AnalyzedAt": "2026-12-13 06:30:45"
+  },
+  {
+    "Title": "Trump to sign trade deal with Vietnam during G20 summit, White House says - Reuters",
+    "Source": "Reuters/Bloomberg Vĩ mô",
+    "Link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
+    "PubDate": "Sat, 12 Dec 2026 20:00:32 GMT",
+    "Sentiment": "Tích cực",
+    "ImpactScore": 8,
+    "MarketImpact": "Hiệp định thương mại mới thúc đẩy dòng vốn FDI, mở rộng hạn ngạch xuất khẩu và tăng vị thế chuỗi cung ứng của Việt Nam, đặc biệt có lợi cho nhóm BĐS khu công nghiệp và xuất khẩu.",
+    "TapeReaderNote": "Tín hiệu: Tích cực. Hiệp định thương mại Mỹ-Việt thúc đẩy FDI và xuất khẩu. Dòng tiền ưu tiên nhóm BĐS KCN có sẵn quỹ đất và doanh nghiệp xuất khẩu chủ lực sang Mỹ.",
+    "Relevance": "Cao",
+    "AffectedTickers": [
+      {
+        "Ticker": "KBC",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Hưởng lợi trực tiếp từ làn sóng FDI mới nhờ quỹ đất khu công nghiệp lớn tại các vị trí trọng điểm."
+      },
+      {
+        "Ticker": "GVR",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Sở hữu quỹ đất khu công nghiệp lớn, hưởng lợi từ nhu cầu thuê đất tăng cao khi FDI đổ vào."
+      },
+      {
+        "Ticker": "GMD",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Nhu cầu xuất nhập khẩu tăng trưởng kéo theo lưu lượng hàng hóa qua cảng biển, thúc đẩy doanh thu."
+      },
+      {
+        "Ticker": "VHC",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Mở rộng cơ hội tiếp cận thị trường Mỹ với các ưu đãi thuế quan từ hiệp định thương mại mới."
+      },
+      {
+        "Ticker": "TNG",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Hưởng lợi từ việc giảm rào cản thương mại, tăng khả năng cạnh tranh cho hàng dệt may xuất khẩu."
+      }
+    ],
+    "AnalyzedAt": "2026-12-13 06:30:29"
+  },
+  {
+    "Title": "E1VFVN30: 11.12.2026, niêm yết bổ sung 200.000 ccq - CafeF",
+    "Source": "CafeF qua Google News",
+    "Link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZlRlMVFqUXBtYWlNZmpWbTE4TkE0d2RmcHRkQ3dyUGEwM0RVbnc3NlBDQWNKTFFBN2Rxd1AyQW1xVVhpRU5fa2E0Qk1LXzN2ZmQ0ZTZMc3ZRVzZYdm1rWWVqUFlMNGpOZzNZc0hCWkpZZ1ZZdnVBWHA4VkVMWklHMmJpYTRKaWctbzl2YTZqX2F1YW9vN2dmbE45VmhtUTI0VmdzejZlTkRlLWRrcmdz?oc=5",
+    "PubDate": "Thu, 10 Dec 2026 17:00:00 GMT",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Việc niêm yết bổ sung chứng chỉ quỹ ETF là hoạt động nghiệp vụ bình thường nhằm đáp ứng nhu cầu hoán đổi của nhà đầu tư, không tác động đến giá trị tài sản ròng hay xu hướng dòng tiền của các cổ phiếu thành phần trong rổ VN30.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - Nhóm VN30. Đây là hoạt động nghiệp vụ quỹ ETF thông thường, không làm thay đổi cung cầu thực tế của các mã cổ phiếu thành phần. Bỏ qua tác động ngắn hạn.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-13 06:30:18"
+  },
+  {
+    "Title": "Vietcap dự báo bất ngờ về VN-Index vào cuối năm 2027, hé lộ 4 cổ phiếu tiềm năng - CafeF",
+    "Source": "CafeF qua Google News",
+    "Link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTGFzUjl0dkdMdTNuM29zTk4yRXNSVTBQNjQ2RmpVUHpFeGYwSFA1NzJpY3kyUVNkMFJwYzdqUDJEbjAwX1BTbHFnQ0pqa3J1UllRT3lzcnhhTmx2RVJ2TS1VZm5yS29kNlBxOERFZExzRVlxMm52TmRxalgyX00tQ0k0N25zY1RRNk1RU0VjWmdqT2cxR1gzU21EV2k2OGpsNE9JMlNSWERKMVBmNGlTT2RQLTVETEhwV3BF?oc=5",
+    "PubDate": "Fri, 11 Dec 2026 17:02:00 GMT",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Đây là báo cáo phân tích mang tính chất dự báo dài hạn (2027), không tạo ra tác động tức thời đến dòng tiền hay hoạt động kinh doanh của các doanh nghiệp trong ngắn hạn.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - Nhóm cổ phiếu khuyến nghị. Báo cáo dự báo dài hạn không làm thay đổi xu hướng dòng tiền ngắn hạn. Nhà đầu tư nên thận trọng với các tin tức mang tính chất định hướng dài hạn.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-13 06:30:08"
+  },
+  {
+    "Title": "FUEVFVND: Báo cáo kết quả giao dịch chứng chỉ quỹ của tổ chức có liên quan đến người nội bộ CTCP Chứng khoán Thành phố Hồ Chí Minh - CafeF",
+    "Source": "CafeF qua Google News",
+    "Link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQb2l2RFYwTE9pX2ZiV0tjRmd3Ul9xVVl6cFA4aDloemhYQlRUYWMzVkdKYUVlR2ExTDF3b1o4MzdNTlB3cU15RkduOWczV0NoUkdSOWgzVHg4RmFITWFzMG94eHVKMXdrNmxEYjdfWVNHWFZtR0FFOU1IeW52cFZZbjZFS2RPWDNFSzBpTERidTg1X2pzZ0NyTHBpT0F3cnBwY1RsTHZoelFQSVZOejgzT3h1NEdoMHJ0clZGZHdfQzViZWotUEZoM2k3Qlg0eVRISTFiN1NuR1p6Y21HcTlCal9zaENOcUo1dUhoVVhHLTV1VVI1S2p4cEZieXVrZE5IRkQ4QmxR?oc=5",
+    "PubDate": "Tue, 08 Dec 2026 17:00:00 GMT",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Đây là báo cáo giao dịch định kỳ của tổ chức liên quan đến người nội bộ, không phản ánh thay đổi chiến lược kinh doanh hay biến động tài chính trọng yếu của doanh nghiệp.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - Nhóm Chứng khoán. Giao dịch của tổ chức liên quan là hoạt động quản trị thông thường, không tạo tín hiệu dòng tiền đột biến. Bỏ qua tác động ngắn hạn.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-13 06:29:58"
+  },
+  {
+    "Title": "Ông lớn ngành điều thế giới nhưng doanh nghiệp Việt vẫn lo với thị trường Mỹ, Trung Quốc",
+    "Source": "Tuổi Trẻ Kinh Doanh",
+    "Link": "https://tuoitre.vn/ong-lon-nganh-dieu-the-gioi-nhung-doanh-nghiep-viet-van-lo-voi-thi-truong-my-trung-quoc-100261212220815675.htm",
+    "PubDate": "12/12/2026 11:35:00 PM",
+    "Sentiment": "Trung lập",
+    "ImpactScore": -1,
+    "MarketImpact": "Rủi ro từ các thị trường xuất khẩu chủ lực (Mỹ, Trung Quốc) gây áp lực lên biên lợi nhuận và kế hoạch tiêu thụ của các doanh nghiệp chế biến hạt điều niêm yết.",
+    "TapeReaderNote": "Tín hiệu: Trung lập. Tin tức mang tính chất quan ngại vĩ mô chung, thiếu dữ liệu định lượng cụ thể về biên lợi nhuận. Dòng tiền chưa phản ứng tiêu cực rõ rệt.",
+    "Relevance": "Trung bình",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-13 06:29:40"
+  },
+  {
+    "Title": "Tin tức sáng 13-12: Nhà nước có cơ chế bù đắp chi phí hợp lý khi giá điện chưa kịp điều chỉnh",
+    "Source": "Tuổi Trẻ Kinh Doanh",
+    "Link": "https://tuoitre.vn/tin-tuc-sang-13-12-nha-nuoc-co-che-bu-dap-chi-phi-hop-ly-khi-gia-dien-chua-kip-dieu-chinh-100261212221203201.htm",
+    "PubDate": "12/13/2026 12:59:00 AM",
+    "Sentiment": "Tích cực",
+    "ImpactScore": 5,
+    "MarketImpact": "Cơ chế bù đắp chi phí giúp cải thiện dòng tiền và giảm rủi ro tài chính cho các doanh nghiệp sản xuất điện, đặc biệt trong bối cảnh chi phí đầu vào biến động.",
+    "TapeReaderNote": "Tín hiệu: Tích cực - Nhóm Điện. Cơ chế bù đắp chi phí giúp giảm áp lực dòng tiền, cải thiện biên lợi nhuận cho các doanh nghiệp sản xuất điện có chi phí đầu vào biến động.",
+    "Relevance": "Cao",
+    "AffectedTickers": [
+      {
+        "Ticker": "POW",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Giảm rủi ro tài chính từ biến động chi phí đầu vào, cải thiện dòng tiền hoạt động."
+      }
+    ],
+    "AnalyzedAt": "2026-12-13 06:29:23"
+  },
+  {
+    "Title": "Giá vàng hôm nay 13/12: SJC cao hơn thế giới 18 triệu đồng/lượng",
+    "Source": "VietnamNet Kinh Doanh",
+    "Link": "https://vietnamnet.vn/gia-vang-hom-nay-13-12-sjc-van-chiu-ap-luc-lon-2584595.html",
+    "PubDate": "Sun, 13 Dec 2026 05:30:00 +0700",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Chênh lệch giá vàng SJC và thế giới là vấn đề quản lý thị trường vàng, không tác động trực tiếp đến kết quả kinh doanh của các doanh nghiệp niêm yết trên sàn chứng khoán.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - Không ngành. Chênh lệch giá vàng nội-ngoại là vấn đề điều tiết vĩ mô, không ảnh hưởng đến dòng tiền doanh nghiệp niêm yết. Bỏ qua tác động.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-13 06:29:13"
+  },
+  {
+    "Title": "Cận cảnh loạt dự án trên ‘đất vàng’ ven biển Nha Trang hoang phế nhiều năm",
+    "Source": "VietnamNet Kinh Doanh",
+    "Link": "https://vietnamnet.vn/can-canh-loat-du-an-tren-dat-vang-ven-bien-nha-trang-hoang-phe-2584157.html",
+    "PubDate": "Sun, 13 Dec 2026 06:18:00 +0700",
+    "Sentiment": "Tiêu cực",
+    "ImpactScore": -2,
+    "MarketImpact": "Việc các dự án đất vàng bị bỏ hoang kéo dài phản ánh rủi ro pháp lý và thanh khoản của các doanh nghiệp bất động sản nghỉ dưỡng, gây áp lực lên tâm lý nhà đầu tư đối với nhóm cổ phiếu BĐS có quỹ đất tại khu vực này.",
+    "TapeReaderNote": "Tín hiệu: Tiêu cực - Nhóm BĐS nghỉ dưỡng. Dự án treo tại Nha Trang gây rủi ro pháp lý và chôn vốn. Cần rà soát danh mục các doanh nghiệp có dự án tại khu vực này.",
+    "Relevance": "Trung bình",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-13 06:28:53"
+  },
+  {
+    "Title": "'Áp lực trả nợ trái phiếu Chính phủ sẽ đột biến vào năm 2035'",
+    "Source": "VnExpress Kinh Doanh",
+    "Link": "https://vnexpress.net/ap-luc-tra-no-trai-phieu-chinh-phu-se-dot-bien-vao-nam-2035-5155472.html",
+    "PubDate": "Sun, 13 Dec 2026 00:01:00 +0700",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Đây là dự báo về nghĩa vụ nợ công trong dài hạn (năm 2035), không gây tác động trực tiếp đến thanh khoản, lãi suất hay hoạt động kinh doanh của các doanh nghiệp niêm yết trong ngắn hạn.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - Không ngành. Dự báo nợ công dài hạn không ảnh hưởng đến dòng tiền đầu cơ hoặc xu hướng thị trường hiện tại. Bỏ qua tác động ngắn hạn.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-13 06:28:43"
+  },
+  {
+    "Title": "SGI Capital: Nhà đầu tư bán cổ phiếu để trả nợ vay mua nhà",
+    "Source": "VnExpress Kinh Doanh",
+    "Link": "https://vnexpress.net/sgi-capital-nha-dau-tu-ban-co-phieu-de-tra-no-vay-mua-nha-5155387.html",
+    "PubDate": "Sun, 13 Dec 2026 00:03:00 +0700",
+    "Sentiment": "Tiêu cực",
+    "ImpactScore": -3,
+    "MarketImpact": "Áp lực bán giải chấp hoặc bán chủ động để cơ cấu nợ vay mua nhà gây áp lực lên thanh khoản thị trường, đặc biệt là các cổ phiếu có tỷ lệ sở hữu cá nhân cao.",
+    "TapeReaderNote": "Tín hiệu: Tiêu cực. Áp lực bán giải chấp từ nhà đầu tư cá nhân gây nhiễu cung cầu ngắn hạn. Dòng tiền thận trọng với các mã có tỷ lệ margin cao.",
+    "Relevance": "Cao",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-13 06:28:29"
+  },
+  {
+    "Title": "Đại gia bán lẻ Thái Lan thu 1 tỷ USD ở Việt Nam",
+    "Source": "VnExpress Kinh Doanh",
+    "Link": "https://vnexpress.net/dai-gia-ban-le-thai-lan-thu-1-ty-usd-o-viet-nam-5155537.html",
+    "PubDate": "Sun, 13 Dec 2026 05:07:01 +0700",
+    "Sentiment": "Trung lập",
+    "ImpactScore": -1,
+    "MarketImpact": "Sự thống trị của các nhà bán lẻ ngoại gia tăng áp lực cạnh tranh gay gắt lên các chuỗi bán lẻ nội địa, gây khó khăn cho việc mở rộng thị phần và biên lợi nhuận của các doanh nghiệp trong nước.",
+    "TapeReaderNote": "Tín hiệu: Trung lập. Tin tức phản ánh hoạt động kinh doanh bình thường của khối ngoại. Không tác động trực tiếp đến dòng tiền ngắn hạn của MWG, MSN. Cần theo dõi biên lợi nhuận quý tới.",
+    "Relevance": "Cao",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-13 06:28:14"
+  },
+  {
     "Title": "Korea’s LS to Supply Rare Earths to US as Defense Demand Surges - Bloomberg",
     "Source": "Reuters/Bloomberg Vĩ mô",
     "Link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMTFYemZfTXZLZGhubGNmZmJoV1Y1eHphWGtYejVTajZNakRsanMtSFZzS01vNWhZXzh3TmFId3BGT25uc0tPdi1QMWZoOW1TZ25taXh0cXFobVBOb2JlQmJ2ai1WamppWDYwTkRaeFZFaGZaeVhzbHcyYUtOU3BzdU5hZnFnb2htcmNxcktnWGdOTkVidkxfS1R1cFVQU05lZEZFZVVsbGl0a3ZMbFRhTnRUZVY?oc=5",
@@ -17928,211 +18137,5 @@
       }
     ],
     "AnalyzedAt": "2026-11-12 00:37:42"
-  },
-  {
-    "Title": "Những ai có tài khoản chứng khoán cần đặc biệt chú ý thông tin này trước ngày 31/12 - CafeF",
-    "Source": "CafeF qua Google News",
-    "Link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQam9HRE9OamZYakRMVG0tTlFoVF9INkFVQk9aWF9WQnhmWWhSY21YdlRHemppYzFfaURLVmRJUVNKY3NVUEFYNFZHNnp4QTRENS1HWWx5MWd3c2xITzUzX09zNDRxS1FPMVpvUXFsb2NrTDlhYWVDV1ZpdktpcDZWZUxZVGhwa1Jkc2l1ajRkdjhqTUdsTzN0aWcyTXV5UXBfcFZFbVp6ZmVOWEtPMG12aWktUTRqV3NCaHVuOUtIOVk?oc=5",
-    "PubDate": "Wed, 11 Nov 2026 04:36:00 GMT",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 0,
-    "MarketImpact": "Đây là thông tin mang tính chất nhắc nhở về thủ tục hành chính hoặc cập nhật dữ liệu định kỳ của nhà đầu tư, không tác động đến hoạt động kinh doanh hay biên lợi nhuận của các doanh nghiệp niêm yết.",
-    "TapeReaderNote": "Tín hiệu: Trung lập - Không tác động. Đây là thông tin thủ tục hành chính cá nhân, không ảnh hưởng đến dòng tiền hay xu hướng giá của bất kỳ mã cổ phiếu nào trên thị trường.",
-    "Relevance": "Thấp",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-11-12 00:37:13"
-  },
-  {
-    "Title": "Phiên 11/11: Khối ngoại \"săn sale\", rót hơn trăm tỷ gom một cổ phiếu \"hot\" - CafeF",
-    "Source": "CafeF qua Google News",
-    "Link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVR2LXhKVmxENndLZ3NtZzVXQkkwR05DcmdoUnQxYm5SU0t1NmNRMTZPN0NETmdBR0VLWVZUYUtERF9PYlIxaS1BSzJkajctQm1UZlZTSFl2eWpPb25IamF5aDZ2b2N6ekx1dklNU1VZWkJncmVPSFNnX215SVJUVTY2YTJMMjlCNWROcnNkS3Q1TXMxQllQU3I0Ylozekg4VVIwWlo1aTdZX2tv?oc=5",
-    "PubDate": "Wed, 11 Nov 2026 08:45:00 GMT",
-    "Sentiment": "Tích cực",
-    "ImpactScore": 3,
-    "MarketImpact": "Hoạt động mua ròng của khối ngoại tại các mã cổ phiếu vốn hóa lớn giúp cải thiện tâm lý nhà đầu tư và hỗ trợ thanh khoản cho các mã bluechip trong ngắn hạn.",
-    "TapeReaderNote": "Tín hiệu: Tích cực - Nhóm Bluechip. Dòng tiền khối ngoại quay lại 'săn sale' tạo lực đỡ kỹ thuật quan trọng. Nhà đầu tư nên theo dõi sát các mã có thanh khoản lớn đang được khối ngoại gom mạnh.",
-    "Relevance": "Trung bình",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-11-12 00:36:53"
-  },
-  {
-    "Title": "Hai cổ phiếu ngân hàng bị tự doanh CTCK bán ròng hàng trăm tỷ đồng phiên 11/11 - CafeF",
-    "Source": "CafeF qua Google News",
-    "Link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVkxia1Z1dGxJUmtRdkpoUDQ0NG1hWVZiVXY5YTB4WUJkZ3NIbTRzb25KdWZBVGJmZHQ4cDZFa3M1eF9mZ1Jxd2kzNjljcEdId3RXTmcwOVNtODZWbWlCYzNUeWRLeU9wWnMyZjRqMXVZYi01cE4yVzBkYVFVMU0tZ3J2NTRQUGtJNDVpMWg2VWNPZmQ1VGVQU214NXUtbVNjSmxlbWV1ZlhCTW5PLXhka0dtSDRjUkEySHc?oc=5",
-    "PubDate": "Wed, 11 Nov 2026 12:32:00 GMT",
-    "Sentiment": "Tiêu cực",
-    "ImpactScore": -4,
-    "MarketImpact": "Hoạt động bán ròng mạnh từ khối tự doanh tạo áp lực cung ngắn hạn, gây tâm lý thận trọng cho nhà đầu tư cá nhân đối với nhóm cổ phiếu ngân hàng.",
-    "TapeReaderNote": "Tín hiệu: Tiêu cực. Áp lực bán ròng từ tự doanh tạo rào cản tâm lý ngắn hạn, gây suy yếu cấu trúc cung cầu tại nhóm ngân hàng. Cần theo dõi sát vùng hỗ trợ kỹ thuật.",
-    "Relevance": "Trung bình",
-    "AffectedTickers": [
-      {
-        "Ticker": "VCB",
-        "ImpactType": "Tiêu cực",
-        "Reasoning": "Áp lực bán ròng từ khối tự doanh gây cản trở đà tăng giá ngắn hạn."
-      },
-      {
-        "Ticker": "TCB",
-        "ImpactType": "Tiêu cực",
-        "Reasoning": "Dòng tiền tự doanh rút ra tạo áp lực cung, làm suy yếu xu hướng tích lũy ngắn hạn."
-      }
-    ],
-    "AnalyzedAt": "2026-11-12 00:36:02"
-  },
-  {
-    "Title": "Thêm 5 dự án nhà ở tại TP.HCM mà người nước ngoài được phép sở hữu",
-    "Source": "Tuổi Trẻ Kinh Doanh",
-    "Link": "https://tuoitre.vn/them-5-du-an-nha-o-tai-tphcm-ma-nguoi-nuoc-ngoai-duoc-phep-so-huu-100261111202158076.htm",
-    "PubDate": "11/11/2026 8:48:00 PM",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 2,
-    "MarketImpact": "Việc mở rộng danh mục dự án cho phép người nước ngoài sở hữu giúp tăng thanh khoản cho phân khúc căn hộ cao cấp tại TP.HCM, cải thiện dòng tiền cho các chủ đầu tư có dự án trong danh sách.",
-    "TapeReaderNote": "Tín hiệu: Trung lập. Tin tức mang tính hành chính, tác động thanh khoản cục bộ tại dự án cụ thể, không tạo sóng ngành. Cần kiểm chứng danh mục dự án thực tế của từng mã.",
-    "Relevance": "Cao",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-11-12 00:35:21"
-  },
-  {
-    "Title": "TP.HCM tưng bừng khởi động chuỗi hoạt động khuyến mãi, kích cầu lớn trên toàn địa bàn",
-    "Source": "Tuổi Trẻ Kinh Doanh",
-    "Link": "https://tuoitre.vn/tphcm-tung-bung-khoi-dong-chuoi-hoat-dong-khuyen-mai-kich-cau-lon-tren-toan-dia-ban-10026111121401956.htm",
-    "PubDate": "11/11/2026 10:35:00 PM",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 2,
-    "MarketImpact": "Chương trình kích cầu tiêu dùng tại TP.HCM giúp tăng doanh thu bán lẻ, cải thiện biên lợi nhuận cho các doanh nghiệp phân phối và bán lẻ trong quý cuối năm.",
-    "TapeReaderNote": "Tín hiệu: Trung lập. Tin tức mang tính hành chính, tác động lan tỏa thấp. Cần theo dõi dữ liệu doanh thu thực tế thay vì kỳ vọng từ các chương trình khuyến mãi đại trà.",
-    "Relevance": "Cao",
-    "AffectedTickers": [
-      {
-        "Ticker": "MWG",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Hưởng lợi trực tiếp từ lưu lượng khách hàng tăng và các chương trình khuyến mãi thúc đẩy doanh số thiết bị điện tử, gia dụng."
-      },
-      {
-        "Ticker": "MSN",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Hệ thống WinMart/WinMart+ hưởng lợi từ nhu cầu tiêu dùng hàng thiết yếu tăng cao trong mùa khuyến mãi."
-      },
-      {
-        "Ticker": "PNJ",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Kích cầu tiêu dùng giúp tăng doanh số bán lẻ trang sức, đặc biệt trong các dịp lễ hội cuối năm."
-      }
-    ],
-    "AnalyzedAt": "2026-11-12 00:34:59"
-  },
-  {
-    "Title": "TP.HCM: Doanh nghiệp công nghệ, tài chính... tung chính sách 'khủng' cho đợt khuyến mãi, kích cầu",
-    "Source": "Tuổi Trẻ Kinh Doanh",
-    "Link": "https://tuoitre.vn/tphcm-doanh-nghiep-cong-nghe-tai-chinh-tung-chinh-sach-khung-cho-dot-khuyen-mai-kich-cau-100261111224450492.htm",
-    "PubDate": "11/11/2026 11:12:00 PM",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 2,
-    "MarketImpact": "Các chương trình khuyến mãi kích cầu tiêu dùng cuối năm giúp cải thiện doanh thu bán lẻ và thúc đẩy thanh toán số, hỗ trợ tăng trưởng cho nhóm bán lẻ và công nghệ.",
-    "TapeReaderNote": "Tín hiệu: Trung lập. Tin tức mang tính chất PR chung chung, thiếu số liệu định lượng. Tác động biên lợi nhuận không rõ ràng. Cần theo dõi sát dòng tiền thực tế thay vì kỳ vọng từ các chương trình khuyến mãi.",
-    "Relevance": "Cao",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-11-12 00:34:39"
-  },
-  {
-    "Title": "Cục trưởng Vũ Bá Phú: Vietnam Foodexpo 2026 thành điểm hội tụ tinh hoa công nghệ",
-    "Source": "VietnamNet Kinh Doanh",
-    "Link": "https://vietnamnet.vn/cuc-truong-vu-ba-phu-vietnam-foodexpo-2026-thanh-diem-hoi-tu-tinh-hoa-cong-nghe-2573850.html",
-    "PubDate": "Wed, 11 Nov 2026 15:52:02 +0700",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 1,
-    "MarketImpact": "Đây là thông tin về sự kiện xúc tiến thương mại, mang tính chất quảng bá và kết nối ngành thực phẩm, không tác động trực tiếp đến kết quả kinh doanh hay biên lợi nhuận của các doanh nghiệp niêm yết.",
-    "TapeReaderNote": "Tín hiệu: Trung lập - Ngành Thực phẩm. Sự kiện xúc tiến thương mại mang tính chất quảng bá, không tạo đột biến dòng tiền ngắn hạn cho các mã cổ phiếu ngành thực phẩm.",
-    "Relevance": "Thấp",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-11-12 00:34:20"
-  },
-  {
-    "Title": "Mua vé số qua VietinBank iPay Mobile, khách hàng trúng gần 200 tỷ đồng",
-    "Source": "VietnamNet Kinh Doanh",
-    "Link": "https://vietnamnet.vn/mua-ve-so-qua-vietinbank-ipay-mobile-khach-hang-trung-gan-200-ty-dong-2573866.html",
-    "PubDate": "Wed, 11 Nov 2026 17:15:00 +0700",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 0,
-    "MarketImpact": "Đây là thông tin về trải nghiệm người dùng và may mắn cá nhân, không tác động đến kết quả kinh doanh hay biên lợi nhuận của ngân hàng.",
-    "TapeReaderNote": "Tín hiệu: Trung lập - Ngành Ngân hàng. Tin tức mang tính chất sự kiện cá nhân, không ảnh hưởng đến dòng tiền hay hoạt động kinh doanh cốt lõi của VietinBank. Bỏ qua tác động.",
-    "Relevance": "Thấp",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-11-12 00:34:10"
-  },
-  {
-    "Title": "Khối ngoại gom mạnh VIC, tài sản tỷ phú Phạm Nhật Vượng tăng 1,5 tỷ USD",
-    "Source": "VietnamNet Kinh Doanh",
-    "Link": "https://vietnamnet.vn/tai-san-ty-phu-pham-nhat-vuong-tang-1-5-ty-usd-2573900.html",
-    "PubDate": "Wed, 11 Nov 2026 19:37:38 +0700",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 2,
-    "MarketImpact": "Việc khối ngoại mua ròng VIC cải thiện tâm lý nhà đầu tư đối với nhóm cổ phiếu họ Vin, tạo hiệu ứng lan tỏa tích cực lên thanh khoản và xu hướng giá của các mã vốn hóa lớn trong hệ sinh thái.",
-    "TapeReaderNote": "Tín hiệu: Trung lập. Khối ngoại mua ròng VIC mang tính chất kỹ thuật/cơ cấu danh mục. Chưa đủ dữ liệu xác nhận đảo chiều xu hướng cho nhóm Vingroup. Cần quan sát thêm thanh khoản thực tế.",
-    "Relevance": "Cao",
-    "AffectedTickers": [
-      {
-        "Ticker": "VIC",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Lực mua ròng từ khối ngoại trực tiếp hỗ trợ giá cổ phiếu và cải thiện tâm lý nhà đầu tư."
-      }
-    ],
-    "AnalyzedAt": "2026-11-12 00:33:19"
-  },
-  {
-    "Title": "Vừa đón thêm cổ đông ngoại, người nội bộ Masan có động thái gây chú ý",
-    "Source": "VnBusiness Chứng Khoán",
-    "Link": "https://vnbusiness.vn//vua-don-them-co-dong-ngoai-nguoi-noi-bo-masan-co-dong-thai-gay-chu-y.html",
-    "PubDate": "Wed, 11 Nov 2026 03:37:39 GMT",
-    "Sentiment": "Tiêu cực",
-    "ImpactScore": -4,
-    "MarketImpact": "Việc người nội bộ bán toàn bộ cổ phiếu tạo tâm lý bất an cho nhà đầu tư cá nhân, gây áp lực cung ngắn hạn lên cổ phiếu MSN bất chấp các thông tin tái cơ cấu tích cực.",
-    "TapeReaderNote": "Tín hiệu: Tiêu cực - MSN. Động thái thoái vốn của người nội bộ gây nhiễu tâm lý, tạo áp lực cung ngắn hạn. Dòng tiền thông minh sẽ thận trọng quan sát vùng hỗ trợ trước khi giải ngân trở lại.",
-    "Relevance": "Cao",
-    "AffectedTickers": [
-      {
-        "Ticker": "MSN",
-        "ImpactType": "Tiêu cực",
-        "Reasoning": "Áp lực bán từ người nội bộ làm suy yếu tâm lý nhà đầu tư, gây áp lực điều chỉnh giá trong ngắn hạn."
-      }
-    ],
-    "AnalyzedAt": "2026-11-12 00:32:39"
-  },
-  {
-    "Title": "Giá trần phát điện từ pin lưu trữ hơn 3.200 đồng một kWh",
-    "Source": "VnExpress Kinh Doanh",
-    "Link": "https://vnexpress.net/gia-tran-phat-dien-tu-pin-luu-tru-hon-3-200-dong-mot-kwh-5143560.html",
-    "PubDate": "Wed, 11 Nov 2026 20:00:00 +0700",
-    "Sentiment": "Tích cực",
-    "ImpactScore": 5,
-    "MarketImpact": "Việc ban hành giá trần cho pin lưu trữ (BESS) tạo hành lang pháp lý rõ ràng, thúc đẩy đầu tư vào năng lượng tái tạo và các giải pháp lưu trữ điện, hỗ trợ các doanh nghiệp năng lượng và thiết bị điện.",
-    "TapeReaderNote": "Tín hiệu: Tích cực - Nhóm Năng lượng. Giá trần BESS tạo khung pháp lý cho lưu trữ điện. Ưu tiên doanh nghiệp có dự án tái tạo quy mô lớn, sẵn sàng tích hợp công nghệ mới.",
-    "Relevance": "Cao",
-    "AffectedTickers": [
-      {
-        "Ticker": "REE",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Doanh nghiệp đầu ngành năng lượng tái tạo, có năng lực tài chính để đầu tư công nghệ lưu trữ điện mới."
-      },
-      {
-        "Ticker": "GEG",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Doanh nghiệp tập trung mạnh vào năng lượng tái tạo, hưởng lợi trực tiếp từ chính sách khuyến khích lưu trữ điện."
-      }
-    ],
-    "AnalyzedAt": "2026-11-12 00:29:24"
-  },
-  {
-    "Title": "Nông sản vùng cao lên sàn gặp khó từ chốt đơn đến giao hàng",
-    "Source": "VnExpress Kinh Doanh",
-    "Link": "https://vnexpress.net/nong-san-vung-cao-len-san-gap-kho-tu-chot-don-den-giao-hang-5143565.html",
-    "PubDate": "Wed, 11 Nov 2026 22:36:47 +0700",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 0,
-    "MarketImpact": "Đây là vấn đề về logistics và vận hành thương mại điện tử quy mô nhỏ, không tác động trọng yếu đến doanh thu hay biên lợi nhuận của các doanh nghiệp logistics hoặc bán lẻ niêm yết trên sàn.",
-    "TapeReaderNote": "Tín hiệu: Trung lập - Nhóm Logistics. Khó khăn trong vận hành nông sản vùng cao mang tính đặc thù, không ảnh hưởng đến dòng tiền của các doanh nghiệp logistics lớn như GMD hay HAH.",
-    "Relevance": "Thấp",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-11-12 00:27:35"
   }
 ]
