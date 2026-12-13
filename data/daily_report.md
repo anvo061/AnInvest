@@ -1,23 +1,16 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 06:45 ngày 13/12/2026
+⏱ Thời gian: 17:15 - 13/12/2026
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Fed dự báo tăng lãi suất 2027:** Gây áp lực tỷ giá và chi phí vốn, tạo tâm lý tiêu cực lên nhóm Bất động sản và Chứng khoán. -> **Tiêu cực** -> Dòng tiền có xu hướng rút khỏi nhóm nhạy cảm lãi suất.
-- **Ký kết hiệp định thương mại Việt - Mỹ (G20):** Thúc đẩy FDI và xuất khẩu. -> **Tích cực** -> Dòng tiền sẽ hướng vào nhóm Bất động sản Khu công nghiệp (KBC, GVR) và Xuất khẩu (VHC, TNG, GMD).
-- **Cơ chế bù đắp chi phí điện:** Giúp ổn định tài chính cho các đơn vị sản xuất điện. -> **Tích cực** -> Dòng tiền tập trung vào nhóm Điện (POW).
+- **Tin tức:** ECB phát tín hiệu tăng lãi suất vào ngày 17/12 và quý tới, kết hợp với lộ trình duy trì lãi suất cao của Fed trong năm 2027; đối trọng lại bằng thông tin tích cực về Hiệp định thương mại Việt - Mỹ sắp ký kết. -> **Đánh giá:** Trung lập/Phân hóa (Áp lực tài chính đối nghịch với kỳ vọng tăng trưởng xuất khẩu). -> **Dòng tiền:** Dịch chuyển từ nhóm nhạy cảm lãi suất (BĐS, Chứng khoán) sang nhóm hưởng lợi trực tiếp từ xuất khẩu và FDI (BĐS Khu công nghiệp, Logistics, Dệt may, Thủy sản).
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã:** KBC, GVR, VHC, TNG, GMD
-- **Động lực (FA):** Hưởng lợi trực tiếp từ hiệp định thương mại Việt - Mỹ, mở rộng hạn ngạch xuất khẩu và thu hút làn sóng FDI mới.
-- **Nhận định dòng tiền:** Kỳ vọng dòng tiền thông minh sẽ chuyển dịch từ nhóm cổ phiếu đầu cơ/tài chính sang nhóm sản xuất và khu công nghiệp để đón đầu sóng hưởng lợi từ hiệp định.
-- **Hành động:** Chú ý giải ngân tại các vùng hỗ trợ kỹ thuật đối với nhóm hưởng lợi từ thương mại.
+- **Mã:** KBC, GVR, GMD, VHC, TNG
+- **Động lực (FA):** Hưởng lợi kép từ làn sóng FDI (thông tin xuất khẩu kỷ lục tại Bắc Ninh) và kỳ vọng giảm rào cản thương mại từ Hiệp định Việt - Mỹ sắp ký kết.
+- **Nhận định dòng tiền:** Dòng tiền thông minh có xu hướng tìm đến nhóm sản xuất/xuất khẩu để trú ẩn trước áp lực tỷ giá và chi phí vốn.
+- **Hành động:** Chú ý giải ngân tại các vùng hỗ trợ kỹ thuật; theo dõi sát phản ứng giá khi hiệp định chính thức công bố.
 
-- **Mã:** POW
-- **Động lực (FA):** Chính sách bù đắp chi phí giá điện giúp giảm rủi ro tài chính.
-- **Nhận định dòng tiền:** Tác động tích cực tới dòng tiền vận hành, củng cố vị thế phòng thủ cho cổ phiếu trong giai đoạn thị trường biến động lãi suất.
-- **Hành động:** Tiếp tục quan sát phản ứng giá tại vùng tích lũy.
-
-- **Mã:** NVL, PDR, SSI, VHM
-- **Động lực (FA):** Áp lực từ định hướng lãi suất cao của Fed và áp lực bán ròng từ khối ngoại (đặc biệt VHM).
-- **Nhận định dòng tiền:** Áp lực cung sẽ tiếp tục duy trì cao, gây khó khăn cho việc phục hồi giá trong ngắn hạn.
-- **Hành động:** Rủi ro vi phạm kịch bản, ưu tiên quản trị rủi ro, tránh bắt đáy khi dòng tiền khối ngoại còn rút ròng.
+- **Mã:** ACV
+- **Động lực (FA):** Phát sinh vụ kiện đòi nợ 2.936 tỷ đồng với Bamboo Airways.
+- **Nhận định dòng tiền:** Tiêu cực; rủi ro trích lập dự phòng nợ xấu sẽ đè nặng lên kỳ vọng lợi nhuận ngắn hạn, dễ kích hoạt áp lực bán tháo kỹ thuật.
+- **Hành động:** Rủi ro vi phạm kịch bản; ưu tiên hạ tỷ trọng hoặc quan sát phản ứng tại các vùng hỗ trợ cứng.
