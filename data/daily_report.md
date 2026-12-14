@@ -1,26 +1,24 @@
 ﻿🚨 **FLASH NOTE - CẬP NHẬT 15 PHÚT**
-⏱ **Thời gian:** 08:55 - 14/12/2026
+⏱ **Thời gian:** 23:50 ngày 14/12/2026
 
 ⚡ **1. Xung lực Vĩ mô & Ngành:**
-- **Thương mại Việt - Mỹ:** Thuế quan hàng công nghiệp về 0% và thương vụ Boeing 19.5 tỷ USD tạo cú hích lớn cho hạ tầng sân bay, logistics và khu công nghiệp. -> **Tích cực** -> Dòng tiền sẽ hướng mạnh vào nhóm BĐS Khu công nghiệp (KBC, SZC, IDC) và nhóm Hàng không/Logistics (ACV, GMD).
-- **Áp lực thanh khoản BĐS:** Hiện tượng nhà đầu tư buộc bán chứng khoán để bù đắp dòng tiền cho BĐS cá nhân. -> **Tiêu cực** -> Tạo rủi ro cung treo lơ lửng ở nhóm vốn hóa lớn (VHM, NVL) bất chấp các tin tức vĩ mô tích cực.
+- **Thỏa thuận thương mại Mỹ - Việt:** Việt Nam đạt thỏa thuận tránh thuế 35% từ Mỹ -> **Tích cực** -> Dòng tiền sẽ hướng vào nhóm xuất khẩu (Gỗ, Dệt may, Thủy sản: **PTB, TNG, VHC**).
+- **Lãi suất vay mua nhà neo cao (12%):** Dự báo khó hạ nhiệt đến nửa đầu 2027 -> **Tiêu cực** -> Áp lực bán tiếp tục đè nặng lên nhóm BĐS dân dụng (**NVL, DXG, PDR, DIG**).
+- **Đề xuất tiếp cận vốn Kho bạc:** TPBank kiến nghị cho phép NH tư nhân tiếp cận vốn Kho bạc -> **Tích cực** -> Cải thiện NIM cho khối ngân hàng tư nhân top đầu (**TPB, TCB, ACB**).
 
 🎯 **2. Hợp lưu Tín hiệu Cổ phiếu:**
-- **Mã: KBC, SZC, IDC**
-  - **Động lực (FA):** Cắt giảm thuế quan Việt - Mỹ thúc đẩy làn sóng FDI sản xuất; quỹ đất khu công nghiệp trở thành tài sản đắt giá đón dòng vốn.
-  - **Nhận định dòng tiền:** Dòng tiền đầu cơ có thể luân chuyển nhanh vào nhóm này ngay đầu phiên.
-  - **Hành động:** Chú ý giải ngân nếu xuất hiện các nhịp điều chỉnh trong phiên (rũ bỏ cung ngắn hạn từ nhóm BĐS dân cư).
-
-- **Mã: PVD, BSR**
-  - **Động lực (FA):** Giá dầu thế giới hồi phục, củng cố biên lợi nhuận cho khối thượng nguồn và lọc hóa dầu.
-  - **Nhận định dòng tiền:** Hưởng lợi từ sự phân hóa khi thị trường thiếu tin tức tiêu cực ngành.
-  - **Hành động:** Tiếp tục quan sát để gia tăng tỷ trọng tại các vùng hỗ trợ kỹ thuật.
-
-- **Mã: ACV**
-  - **Động lực (FA):** Hợp đồng Boeing quy mô 19.5 tỷ USD đảm bảo lưu lượng vận tải dài hạn.
-  - **Nhận định dòng tiền:** Tích cực trong trung hạn.
-  - **Hành động:** Chú ý giải ngân.
+- **Mã:** **TNG, VHC, PTB**
+  - **Động lực (FA):** Thỏa thuận thương mại Việt - Mỹ giúp né tránh rào cản thuế quan 35%, đảm bảo ổn định chuỗi cung ứng.
+  - **Nhận định dòng tiền:** Dòng tiền sẽ phản ứng tích cực với thông tin này, giảm bớt lo ngại về rủi ro xuất khẩu.
+  - **Hành động:** Chú ý giải ngân khi có nhịp rung lắc kỹ thuật trong phiên.
+- **Mã:** **TPB, TCB, ACB**
+  - **Động lực (FA):** Tiềm năng tiếp cận nguồn vốn giá rẻ từ Kho bạc Nhà nước.
+  - **Nhận định dòng tiền:** Cải thiện kỳ vọng chi phí vốn (COF), tạo động lực tích lũy cho nhóm ngân hàng tư nhân.
+  - **Hành động:** Tiếp tục quan sát kịch bản dòng tiền ngoại rút ròng để tránh "bẫy" thanh khoản.
+- **Mã:** **NVL, DXG, PDR, DIG**
+  - **Động lực (FA):** Lãi suất vay mua nhà 12% duy trì kéo dài.
+  - **Nhận định dòng tiền:** Dòng tiền ngắn hạn sẽ suy yếu do áp lực chi phí vốn đè nặng lên khả năng hấp thụ dự án.
+  - **Hành động:** Rủi ro vi phạm kịch bản, ưu tiên quản trị tỷ trọng, không bắt đáy.
 
 🔄 **3. Cảnh báo Tái cơ cấu:**
-- **Mã: BSR**
-  - **Nhận định:** Dữ liệu giá dầu tăng nhẹ củng cố giá trị hàng tồn kho. Tuy nhiên, đã sát thời điểm tháng 6/2026, khuyến nghị nắm giữ để theo dõi báo cáo quý cuối năm, chưa cần hành động cắt lỗ lúc này do động lực từ giá dầu đang ủng hộ.
+- Hiện chưa có dữ liệu biến động mới từ EIB và BSR trong 15 phút qua. Giữ nguyên trạng thái quan sát theo kế hoạch tái cơ cấu đã đề ra.
