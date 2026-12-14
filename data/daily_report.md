@@ -1,16 +1,26 @@
-﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 17:15 - 13/12/2026
+﻿🚨 **FLASH NOTE - CẬP NHẬT 15 PHÚT**
+⏱ **Thời gian:** 08:55 - 14/12/2026
 
-⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Tin tức:** ECB phát tín hiệu tăng lãi suất vào ngày 17/12 và quý tới, kết hợp với lộ trình duy trì lãi suất cao của Fed trong năm 2027; đối trọng lại bằng thông tin tích cực về Hiệp định thương mại Việt - Mỹ sắp ký kết. -> **Đánh giá:** Trung lập/Phân hóa (Áp lực tài chính đối nghịch với kỳ vọng tăng trưởng xuất khẩu). -> **Dòng tiền:** Dịch chuyển từ nhóm nhạy cảm lãi suất (BĐS, Chứng khoán) sang nhóm hưởng lợi trực tiếp từ xuất khẩu và FDI (BĐS Khu công nghiệp, Logistics, Dệt may, Thủy sản).
+⚡ **1. Xung lực Vĩ mô & Ngành:**
+- **Thương mại Việt - Mỹ:** Thuế quan hàng công nghiệp về 0% và thương vụ Boeing 19.5 tỷ USD tạo cú hích lớn cho hạ tầng sân bay, logistics và khu công nghiệp. -> **Tích cực** -> Dòng tiền sẽ hướng mạnh vào nhóm BĐS Khu công nghiệp (KBC, SZC, IDC) và nhóm Hàng không/Logistics (ACV, GMD).
+- **Áp lực thanh khoản BĐS:** Hiện tượng nhà đầu tư buộc bán chứng khoán để bù đắp dòng tiền cho BĐS cá nhân. -> **Tiêu cực** -> Tạo rủi ro cung treo lơ lửng ở nhóm vốn hóa lớn (VHM, NVL) bất chấp các tin tức vĩ mô tích cực.
 
-🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã:** KBC, GVR, GMD, VHC, TNG
-- **Động lực (FA):** Hưởng lợi kép từ làn sóng FDI (thông tin xuất khẩu kỷ lục tại Bắc Ninh) và kỳ vọng giảm rào cản thương mại từ Hiệp định Việt - Mỹ sắp ký kết.
-- **Nhận định dòng tiền:** Dòng tiền thông minh có xu hướng tìm đến nhóm sản xuất/xuất khẩu để trú ẩn trước áp lực tỷ giá và chi phí vốn.
-- **Hành động:** Chú ý giải ngân tại các vùng hỗ trợ kỹ thuật; theo dõi sát phản ứng giá khi hiệp định chính thức công bố.
+🎯 **2. Hợp lưu Tín hiệu Cổ phiếu:**
+- **Mã: KBC, SZC, IDC**
+  - **Động lực (FA):** Cắt giảm thuế quan Việt - Mỹ thúc đẩy làn sóng FDI sản xuất; quỹ đất khu công nghiệp trở thành tài sản đắt giá đón dòng vốn.
+  - **Nhận định dòng tiền:** Dòng tiền đầu cơ có thể luân chuyển nhanh vào nhóm này ngay đầu phiên.
+  - **Hành động:** Chú ý giải ngân nếu xuất hiện các nhịp điều chỉnh trong phiên (rũ bỏ cung ngắn hạn từ nhóm BĐS dân cư).
 
-- **Mã:** ACV
-- **Động lực (FA):** Phát sinh vụ kiện đòi nợ 2.936 tỷ đồng với Bamboo Airways.
-- **Nhận định dòng tiền:** Tiêu cực; rủi ro trích lập dự phòng nợ xấu sẽ đè nặng lên kỳ vọng lợi nhuận ngắn hạn, dễ kích hoạt áp lực bán tháo kỹ thuật.
-- **Hành động:** Rủi ro vi phạm kịch bản; ưu tiên hạ tỷ trọng hoặc quan sát phản ứng tại các vùng hỗ trợ cứng.
+- **Mã: PVD, BSR**
+  - **Động lực (FA):** Giá dầu thế giới hồi phục, củng cố biên lợi nhuận cho khối thượng nguồn và lọc hóa dầu.
+  - **Nhận định dòng tiền:** Hưởng lợi từ sự phân hóa khi thị trường thiếu tin tức tiêu cực ngành.
+  - **Hành động:** Tiếp tục quan sát để gia tăng tỷ trọng tại các vùng hỗ trợ kỹ thuật.
+
+- **Mã: ACV**
+  - **Động lực (FA):** Hợp đồng Boeing quy mô 19.5 tỷ USD đảm bảo lưu lượng vận tải dài hạn.
+  - **Nhận định dòng tiền:** Tích cực trong trung hạn.
+  - **Hành động:** Chú ý giải ngân.
+
+🔄 **3. Cảnh báo Tái cơ cấu:**
+- **Mã: BSR**
+  - **Nhận định:** Dữ liệu giá dầu tăng nhẹ củng cố giá trị hàng tồn kho. Tuy nhiên, đã sát thời điểm tháng 6/2026, khuyến nghị nắm giữ để theo dõi báo cáo quý cuối năm, chưa cần hành động cắt lỗ lúc này do động lực từ giá dầu đang ủng hộ.
