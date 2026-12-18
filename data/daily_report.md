@@ -1,22 +1,20 @@
-﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 03:55 (18/12/2026)
+﻿🚨 **FLASH NOTE - CẬP NHẬT 15 PHÚT**
+⏱ **Thời gian:** 07:15 - 18/12/2026
 
-⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Giá điện giảm lần đầu sau 20 năm:** -> [Đánh giá: Tích cực] -> Giảm chi phí đầu vào trực tiếp cho các nhóm ngành thâm dụng năng lượng (Thép, Dệt may, Thủy sản), cải thiện biên lợi nhuận ròng.
-- **Duy trì quỹ đất lớn cho VRG:** -> [Đánh giá: Tích cực] -> Tạo tiền đề ổn định cho chu kỳ chuyển đổi sang BĐS khu công nghiệp, hỗ trợ nhóm ngành BĐS Khu công nghiệp (GVR).
+⚡ **1. Xung lực Vĩ mô & Ngành:**
+- **Tỷ giá & Lãi suất:** Indonesia tăng lãi suất lên 6.25% gây áp lực tâm lý lên tỷ giá VND/USD và rủi ro chi phí vốn. -> **Tiêu cực** -> Dòng tiền có xu hướng rút khỏi nhóm BĐS đòn bẩy cao (VHM, NVL) và nhóm tài chính ngân hàng vốn hóa lớn.
+- **Giá năng lượng & Chi phí đầu vào:** Giá dầu thế giới tăng kết hợp với tin giá điện trong nước giảm lần đầu sau 20 năm. -> **Tích cực (trung tính)** -> Hỗ trợ biên lợi nhuận cho nhóm sản xuất (HPG, TNG, VHC) và nhóm dầu khí thượng nguồn (PVS, PVD).
 
-🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- Mã: **GVR**
-- Động lực (FA): Hạn chế thu hồi đất của VRG để giao cho dự án tư nhân, bảo toàn quỹ đất chiến lược.
-- Nhận định dòng tiền: Tin tức củng cố vị thế tài sản dài hạn, giúp mã giảm bớt áp lực điều chỉnh so với mặt bằng chung thị trường đang mất mốc 1.650 điểm.
-- Hành động: Chú ý giải ngân (tích lũy nền thấp).
-
-- Mã: **HPG**
-- Động lực (FA): Giá điện giảm giúp tối ưu hóa chi phí sản xuất trực tiếp.
-- Nhận định dòng tiền: Dòng tiền có thể tìm đến các cổ phiếu Bluechip sản xuất có nền tảng cơ bản tốt để phòng thủ trước áp lực bán giải chấp của nhóm Ngân hàng.
-- Hành động: Quan sát phản ứng tại vùng hỗ trợ kỹ thuật.
-
-- Mã: **VHC**
-- Động lực (FA): Hưởng lợi kép từ giá điện giảm (giảm chi phí kho lạnh) và nhu cầu xuất khẩu nông sản sang Trung Đông/Châu Phi tăng cao.
-- Nhận định dòng tiền: Dòng tiền đầu cơ dự kiến phân hóa mạnh sang nhóm xuất khẩu khi nhóm tài chính (Ngân hàng/Chứng khoán) đang bị rút vốn.
-- Hành động: Chú ý giải ngân từng phần.
+🎯 **2. Hợp lưu Tín hiệu Cổ phiếu:**
+- **Mã:** **PVD, PVS**
+  - **Động lực (FA):** Hưởng lợi kép từ dự án Lô B (khối lượng việc lớn) và giá dầu thế giới tăng hỗ trợ giá thuê giàn/dịch vụ.
+  - **Nhận định dòng tiền:** Dòng tiền ngắn hạn có thể phân hóa, tìm đến các mã có câu chuyện tăng trưởng thực từ dự án trọng điểm để phòng thủ trước áp lực bán ròng khối ngoại.
+  - **Hành động:** Chú ý giải ngân (tỷ trọng vừa phải) nếu có nhịp điều chỉnh theo thị trường chung do áp lực bán ngân hàng.
+- **Mã:** **GVR**
+  - **Động lực (FA):** Chính phủ chỉ đạo hạn chế thu hồi đất của VRG, bảo toàn quỹ đất KCN chiến lược.
+  - **Nhận định dòng tiền:** Tin tức hỗ trợ định giá dài hạn, kỳ vọng dòng tiền khối nội nâng đỡ khi khối ngoại xả nhóm ngân hàng.
+  - **Hành động:** Tiếp tục quan sát phản ứng tại vùng hỗ trợ kỹ thuật.
+- **Mã:** **VCB, TCB, STB, MBB, VPB**
+  - **Động lực (FA):** Áp lực bán ròng mạnh từ khối ngoại (hơn 700 tỷ).
+  - **Nhận định dòng tiền:** Suy yếu ngắn hạn, dòng tiền ngoại gây áp lực cung lấn át cầu.
+  - **Hành động:** Rủi ro vi phạm kịch bản, hạn chế bắt đáy cho đến khi lực bán ngoại chững lại.
