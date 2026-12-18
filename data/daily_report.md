@@ -1,21 +1,20 @@
-﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 17:15
+﻿🚨 **FLASH NOTE - CẬP NHẬT 15 PHÚT**
+⏱ **Thời gian:** 23:30 - 18/12/2026
 
-⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Tín dụng tăng tốc dự báo vượt 16%**: -> [Tích cực] -> Dòng tiền hướng vào nhóm **Ngân hàng (VCB, TCB, MBB)** do cải thiện NIM và doanh thu lãi thuần cuối năm.
-- **Cước vận tải biển đi châu Âu tăng 1.000 USD**: -> [Tích cực cho nhóm Vận tải, Tiêu cực cho nhóm Xuất khẩu] -> Dòng tiền hướng vào nhóm **Vận tải biển (GMD, HAH, PVT, PVP)**; áp lực bán lên nhóm **Xuất khẩu (VHC, TNG)**.
-- **Thách thức thu hút vốn ngoại năm 2027**: -> [Tiêu cực] -> Áp lực bán ròng lên nhóm vốn hóa lớn (**VHM, VCB, HPG**).
+⚡ **1. Xung lực Vĩ mô & Ngành:**
+- **Địa chính trị & Năng lượng:** Căng thẳng vùng Vịnh leo thang đẩy giá dầu tăng, kết hợp với tín hiệu tích cực từ thượng đỉnh Mỹ-Trung (G20) -> **Tích cực** -> Dòng tiền hướng vào nhóm **Dầu khí (thượng nguồn/dịch vụ)** và các doanh nghiệp **Xuất khẩu/Logistics/KCN**.
+- **Chính sách Tín dụng:** NHNN đề xuất nâng hạn mức cho vay tiêu dùng lên 400 triệu đồng -> **Tích cực** -> Dòng tiền tập trung nhóm **Ngân hàng bán lẻ (VPB, TCB, MBB)**.
+- **Đầu tư công:** Lùi tiến độ sân bay Long Thành -> **Tiêu cực** -> Áp lực lên nhóm **Xây lắp hạ tầng (VCG)**.
 
-🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã: PVT, PVP**
-    - Động lực (FA): Hưởng lợi từ sự tăng giá cước vận tải biển quốc tế và sự lan tỏa dòng tiền nhóm vận tải dầu khí.
-    - Nhận định dòng tiền: Dòng tiền cực kỳ mạnh, xác nhận xu hướng tăng ngắn hạn bất chấp thị trường chung điều chỉnh.
-    - Hành động: **Chú ý giải ngân** theo đà tăng giá (Trend-following).
-- **Mã: HUT**
-    - Động lực (FA): Thông tin thâu tóm Cốc Cốc mở rộng hệ sinh thái công nghệ số.
-    - Nhận định dòng tiền: Tích cực do thay đổi cấu trúc doanh nghiệp, tạo kỳ vọng tăng trưởng dài hạn.
-    - Hành động: **Tiếp tục quan sát** phản ứng của dòng tiền tại các vùng kháng cự kỹ thuật.
-- **Mã: VCB, TCB, MBB**
-    - Động lực (FA): Tin tăng trưởng tín dụng vượt 16%.
-    - Nhận định dòng tiền: Hỗ trợ tích cực cho nhóm ngân hàng, cần theo dõi lực đối ứng từ khối ngoại (đang có tâm lý thận trọng).
-    - Hành động: **Chú ý giải ngân** từng phần nếu dòng tiền khối ngoại không bán tháo quá mức.
+🎯 **2. Hợp lưu Tín hiệu Cổ phiếu:**
+- **Mã:** **BSR**
+  - **Động lực (FA):** Giá dầu thế giới tăng (hàng tồn kho) + Tháo gỡ nút thắt quy hoạch mở rộng + Chiến lược giữ lại lợi nhuận để tái đầu tư.
+  - **Nhận định dòng tiền:** Động lực kép từ giá dầu và kỳ vọng mở rộng quy mô sản xuất tạo nền tảng hỗ trợ mạnh. Dòng tiền có xu hướng tìm đến các mã có câu chuyện "tự chủ tăng trưởng".
+  - **Hành động:** Chú ý giải ngân (tận dụng rung lắc).
+- **Mã:** **PVD, PVS**
+  - **Động lực (FA):** Giá dầu tăng mạnh do căng thẳng địa chính trị.
+  - **Nhận định dòng tiền:** Độ nhạy với giá dầu cao, dòng tiền có thể chuyển dịch nhanh sang nhóm này trong ngắn hạn.
+  - **Hành động:** Chú ý giải ngân (theo sát diễn biến giá dầu thế giới).
+
+🔄 **3. Cảnh báo Tái cơ cấu (BSR):**
+- Với các thông tin mới về tháo gỡ quy hoạch và tái đầu tư lợi nhuận, vị thế **BSR** hiện tại được củng cố. Dữ liệu này **đủ mạnh để tiếp tục giữ** và gia tăng tỷ trọng khi có nhịp điều chỉnh kỹ thuật, thay vì cần tái cơ cấu thoát vị thế.
