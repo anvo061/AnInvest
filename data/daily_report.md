@@ -1,20 +1,21 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 10:58:55 (18/12/2026)
+⏱ Thời gian: 17:15
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Lãi suất huy động tăng mạnh (đến 8,9%) đối nghịch với chính sách chứng khoán hóa nợ BĐS:** -> [Tác động: Trái chiều] -> Lãi suất huy động cao gây áp lực rút vốn khỏi thị trường chứng khoán (tiêu cực nhóm Chứng khoán), trong khi chủ trương chứng khoán hóa nợ BĐS là "cứu cánh" thanh khoản (tích cực nhóm Ngân hàng/BĐS).
-- **Giá dầu thế giới tăng mạnh:** -> [Tác động: Tích cực] -> Dòng tiền ngắn hạn sẽ ưu tiên tìm đến nhóm thượng nguồn (Dầu khí).
+- **Tín dụng tăng tốc dự báo vượt 16%**: -> [Tích cực] -> Dòng tiền hướng vào nhóm **Ngân hàng (VCB, TCB, MBB)** do cải thiện NIM và doanh thu lãi thuần cuối năm.
+- **Cước vận tải biển đi châu Âu tăng 1.000 USD**: -> [Tích cực cho nhóm Vận tải, Tiêu cực cho nhóm Xuất khẩu] -> Dòng tiền hướng vào nhóm **Vận tải biển (GMD, HAH, PVT, PVP)**; áp lực bán lên nhóm **Xuất khẩu (VHC, TNG)**.
+- **Thách thức thu hút vốn ngoại năm 2027**: -> [Tiêu cực] -> Áp lực bán ròng lên nhóm vốn hóa lớn (**VHM, VCB, HPG**).
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã:** PVD
-  - **Động lực (FA):** Giá dầu thế giới tăng mạnh (tác động trực tiếp đến đơn giá cho thuê giàn khoan).
-  - **Nhận định dòng tiền:** Hưởng lợi từ cả tâm lý thị trường lẫn giá hàng hóa cơ bản, kỳ vọng dòng tiền đẩy giá ngắn hạn.
-  - **Hành động:** Chú ý giải ngân (vào lệnh khi có xác nhận vol tăng tại nền hỗ trợ).
-- **Mã:** TCB
-  - **Động lực (FA):** Áp lực chi phí vốn tăng (lãi suất huy động 8,9%) nhưng được đối trọng bởi chủ trương chứng khoán hóa nợ BĐS.
-  - **Nhận định dòng tiền:** Dòng tiền sẽ giằng co; tiêu cực từ chi phí vốn có thể gây áp lực chốt lời, nhưng tin chứng khoán hóa nợ tạo kỳ vọng giảm nợ xấu.
-  - **Hành động:** Tiếp tục quan sát (chờ phản ứng tại ngưỡng hỗ trợ kỹ thuật gần nhất).
-- **Mã:** VPB
-  - **Động lực (FA):** Nới hạn mức vay tiêu dùng (FE Credit) và kỳ vọng giảm nợ xấu từ chứng khoán hóa.
-  - **Nhận định dòng tiền:** Tin tức hỗ trợ tốt cho tăng trưởng tín dụng, dòng tiền có khả năng giữ nhịp tích cực hơn nhóm ngân hàng thuần.
-  - **Hành động:** Chú ý giải ngân (tỷ trọng vừa phải).
+- **Mã: PVT, PVP**
+    - Động lực (FA): Hưởng lợi từ sự tăng giá cước vận tải biển quốc tế và sự lan tỏa dòng tiền nhóm vận tải dầu khí.
+    - Nhận định dòng tiền: Dòng tiền cực kỳ mạnh, xác nhận xu hướng tăng ngắn hạn bất chấp thị trường chung điều chỉnh.
+    - Hành động: **Chú ý giải ngân** theo đà tăng giá (Trend-following).
+- **Mã: HUT**
+    - Động lực (FA): Thông tin thâu tóm Cốc Cốc mở rộng hệ sinh thái công nghệ số.
+    - Nhận định dòng tiền: Tích cực do thay đổi cấu trúc doanh nghiệp, tạo kỳ vọng tăng trưởng dài hạn.
+    - Hành động: **Tiếp tục quan sát** phản ứng của dòng tiền tại các vùng kháng cự kỹ thuật.
+- **Mã: VCB, TCB, MBB**
+    - Động lực (FA): Tin tăng trưởng tín dụng vượt 16%.
+    - Nhận định dòng tiền: Hỗ trợ tích cực cho nhóm ngân hàng, cần theo dõi lực đối ứng từ khối ngoại (đang có tâm lý thận trọng).
+    - Hành động: **Chú ý giải ngân** từng phần nếu dòng tiền khối ngoại không bán tháo quá mức.
