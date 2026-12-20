@@ -1,23 +1,26 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 05:05
+⏱ Thời gian: 07:30 - 20/12/2026
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- Thanh khoản thị trường chứng khoán duy trì mức cao trong khi sức mua suy giảm, báo hiệu áp lực bán chủ động gia tăng -> [Đánh giá: Tiêu cực] -> [Dòng tiền nhóm Chứng khoán (SSI, VND) chịu áp lực điều chỉnh ngắn hạn].
-- Nhu cầu xuất khẩu trái cây (đặc biệt là sầu riêng) sang Trung Quốc tăng mạnh dịp Tết -> [Đánh giá: Tích cực] -> [Dòng tiền hướng vào nhóm Nông nghiệp có vùng trồng lớn].
-- Dữ liệu suy giảm sản xuất tại Mỹ gây lo ngại về cầu xuất khẩu -> [Đánh giá: Tiêu cực] -> [Nhóm xuất khẩu chủ lực (VHC, TNG, GMD) cần theo dõi chặt chẽ rủi ro từ cầu tiêu dùng ngoại].
+- Áp lực bán chủ động gia tăng trong bối cảnh thanh khoản lớn tại vùng giá thấp -> Đánh giá: **Tiêu cực** -> Dòng tiền có xu hướng rút khỏi nhóm ngành chứng khoán (SSI, VND) do rủi ro điều chỉnh ngắn hạn.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- Mã: HAG
-- Động lực (FA): Nhu cầu xuất khẩu sầu riêng sang Trung Quốc tăng mạnh giúp cải thiện biên lợi nhuận.
-- Nhận định dòng tiền: Hưởng lợi từ câu chuyện vĩ mô xuất khẩu, kỳ vọng dòng tiền đầu cơ nhóm Nông nghiệp sẽ tìm đến.
-- Hành động: Chú ý giải ngân nếu dòng tiền xác nhận vượt vùng kháng cự ngắn hạn với thanh khoản gia tăng.
+- Mã: **ITD**
+  - Động lực (FA): Được đưa ra khỏi danh sách chứng khoán không đủ điều kiện giao dịch ký quỹ (cấp lại margin).
+  - Nhận định dòng tiền: Tín hiệu cải thiện tâm lý nhà đầu tư cá nhân, khả năng thu hút lực cầu đầu cơ ngắn hạn.
+  - Hành động: **Chú ý giải ngân** (theo dõi chặt khối lượng giao dịch tại vùng hỗ trợ).
 
-- Mã: GEX
-- Động lực (FA): Xuất hiện giao dịch thỏa thuận nghìn tỷ, tín hiệu tái cơ cấu cổ đông lớn hoặc sự tham gia của đối tác chiến lược.
-- Nhận định dòng tiền: Tạo thanh khoản đột biến, thu hút dòng tiền trading ngắn hạn.
-- Hành động: Tiếp tục quan sát diễn biến giá sau phiên thỏa thuận, không đua lệnh nếu giá vượt quá 3-5% nền cũ.
+- Mã: **PVI**
+  - Động lực (FA): Công bố doanh thu kỷ lục.
+  - Nhận định dòng tiền: Củng cố đà tăng giá, dòng tiền đầu tư giá trị có thể gia tăng tỷ trọng.
+  - Hành động: **Tiếp tục quan sát** (cân nhắc gia tăng nếu thanh khoản xác nhận vượt đỉnh).
 
-- Mã: SSI, VND
-- Động lực (FA): Áp lực bán gia tăng theo xu hướng thanh khoản "đổi chủ" vùng thấp.
-- Nhận định dòng tiền: Tiêu cực, rủi ro điều chỉnh kỹ thuật khi tâm lý thị trường thận trọng.
-- Hành động: Rủi ro vi phạm kịch bản, ưu tiên quản trị rủi ro, chưa vội bắt đáy.
+- Mã: **SAM**
+  - Động lực (FA): Xuất hiện cổ đông lớn mới.
+  - Nhận định dòng tiền: Kỳ vọng thay đổi quản trị/tái cấu trúc giúp cải thiện thanh khoản ngắn hạn.
+  - Hành động: **Tiếp tục quan sát** (chờ xác nhận xu hướng giá từ cổ đông lớn).
+
+- Mã: **BCM**
+  - Động lực (FA): Chốt quyền phát hành cổ phiếu trả cổ tức.
+  - Nhận định dòng tiền: Trung lập; tác động pha loãng EPS là yếu tố đã được phản ánh vào kỳ vọng thị trường.
+  - Hành động: **Tiếp tục quan sát**.
