@@ -1,21 +1,27 @@
-﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 12:15 - 20/12/2026
+﻿🚨 **FLASH NOTE - CẬP NHẬT 15 PHÚT**
+⏱ **Thời gian:** 17:50 - 20/12/2026
 
-⚡ 1. Xung lực Vĩ mô & Ngành:
-- Châu Âu cắt nguồn cung LNG từ Nga đẩy giá khí thế giới tăng mạnh -> Tích cực cho nhóm Năng lượng/Dầu khí -> Dòng tiền sẽ hướng vào: GAS, PVS, PVD.
-- Nâng trần thu nhập mua nhà ở xã hội (lên 54 triệu đồng) -> Tích cực cho nhóm BĐS dân dụng -> Dòng tiền sẽ hướng vào: NLG (doanh nghiệp có định hướng phân khúc nhà ở giá rẻ/NOXH).
-- POM bị chủ nợ nộp đơn phá sản -> Tiêu cực cho nhóm Thép nhỏ -> Rủi ro tâm lý lan tỏa tiêu cực lên nhóm thép quy mô nhỏ và ngân hàng có dư nợ xấu liên quan.
+⚡ **1. Xung lực Vĩ mô & Ngành:**
+- **Dự báo thị trường giảm 40 điểm:** Tâm lý tiêu cực lan rộng, rủi ro kích hoạt áp lực bán giải chấp (margin call) tại các mã có Beta cao -> **Tiêu cực** -> Dòng tiền sẽ chủ động rút lui khỏi nhóm đầu cơ, hướng về các mã có nền tảng cơ bản và năng lực tăng trưởng thực tế.
+- **Châu Âu cắt nguồn cung LNG từ Nga:** Thắt chặt nguồn cung năng lượng toàn cầu, đẩy giá khí đốt tăng cao -> **Tích cực** -> Nhóm Dầu khí (GAS, PVS, PVD) hưởng lợi nhờ biên lợi nhuận và nhu cầu thăm dò tăng.
 
-🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- Mã: GAS, PVS, PVD
-  - Động lực (FA): Giá khí toàn cầu tăng do thiếu hụt nguồn cung từ Nga.
-  - Nhận định dòng tiền: Kỳ vọng dòng tiền đầu cơ sẽ dịch chuyển mạnh vào nhóm dầu khí hạ nguồn và dịch vụ kỹ thuật ngay trong phiên.
-  - Hành động: Theo dõi sát lực cầu, ưu tiên nắm giữ/gia tăng tỷ trọng nếu giá bứt thoát khỏi vùng tích lũy ngắn hạn.
-- Mã: NLG
-  - Động lực (FA): Nới lỏng điều kiện mua nhà ở xã hội mở rộng tệp khách hàng tiềm năng cho dự án EHome.
-  - Nhận định dòng tiền: Tin tức hỗ trợ tâm lý tích cực, kỳ vọng cải thiện thanh khoản cho mã.
-  - Hành động: Chú ý giải ngân nếu có nhịp rung lắc kỹ thuật.
-- Mã: POM
-  - Động lực (FA): Đơn yêu cầu mở thủ tục phá sản.
-  - Nhận định dòng tiền: Rủi ro thanh khoản cao, áp lực bán tháo diện rộng.
-  - Hành động: Rủi ro vi phạm kịch bản, khuyến nghị đứng ngoài hoặc thoát vị thế ngay khi có thể.
+🎯 **2. Hợp lưu Tín hiệu Cổ phiếu:**
+- **Mã: POM**
+  - **Động lực (FA):** Bị Thép Nam Sơn nộp đơn yêu cầu mở thủ tục phá sản.
+  - **Nhận định dòng tiền:** Rủi ro hủy niêm yết và mất thanh khoản cực cao; dòng tiền thông minh sẽ thoát vị thế ngay lập tức.
+  - **Hành động:** **Rủi ro vi phạm kịch bản (Cắt lỗ/Thoát hàng ngay).**
+
+- **Mã: VJC**
+  - **Động lực (FA):** Tiếp nhận 14 tàu bay mới trong 2 tuần, tăng mạnh năng lực vận chuyển đón sóng cao điểm.
+  - **Nhận định dòng tiền:** Cải thiện kỳ vọng tăng trưởng doanh thu quý tới, hỗ trợ lực cầu ổn định.
+  - **Hành động:** **Chú ý giải ngân (Canh điểm mua trong các phiên điều chỉnh theo thị trường chung).**
+
+- **Mã: PVD**
+  - **Động lực (FA):** Hưởng lợi từ sự thiếu hụt năng lượng toàn cầu (LNG), giá dầu/khí duy trì mức cao.
+  - **Nhận định dòng tiền:** Có cơ sở hỗ trợ về FA để chống đỡ áp lực bán chung của thị trường.
+  - **Hành động:** **Tiếp tục quan sát (Nắm giữ nếu chưa vi phạm ngưỡng hỗ trợ kỹ thuật).**
+
+- **Mã: KDH, NLG**
+  - **Động lực (FA):** Chính sách hỗ trợ phát triển nhà ở cho thuê tại TP.HCM.
+  - **Nhận định dòng tiền:** Kỳ vọng dài hạn tích cực nhưng ngắn hạn vẫn chịu áp lực chung của nhóm BĐS theo diễn biến chỉ số.
+  - **Hành động:** **Tiếp tục quan sát.**
