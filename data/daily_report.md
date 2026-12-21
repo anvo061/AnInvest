@@ -1,19 +1,19 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 05:55
+⏱ Thời gian: 08:50 - 21/12/2026
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- Khởi công dự án cao tốc 29.000 tỷ đồng và VietJet nhận bàn giao 14 máy bay mới -> Đánh giá: Tích cực -> Dòng tiền dự kiến hướng vào nhóm **Đầu tư công (Hạ tầng)** và **Hàng không (Vận tải)**.
+- Giá dầu thế giới tăng và lãi suất huy động hạ nhiệt: -> [Đánh giá: Tích cực] -> Dòng tiền tập trung nhóm **Dầu khí (PVD, PVS, BSR)** hưởng lợi biên lợi nhuận, và **Ngân hàng (VCB, TCB, MBB)** nhờ tối ưu chi phí vốn.
+- Khởi công các dự án năng lượng tái tạo và cao tốc trọng điểm: -> [Đánh giá: Tích cực] -> Dòng tiền luân chuyển mạnh vào nhóm **Đầu tư công & Xây lắp hạ tầng (VCG, HHV, LCG, PC1)**.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
+- Mã: **PVD**
+  - Động lực (FA): Giá dầu thế giới tăng.
+  - Nhận định dòng tiền: Hỗ trợ tích cực cho xu hướng giá ngắn hạn nhờ cải thiện giá thuê giàn khoan.
+  - Hành động: Tiếp tục quan sát để tối ưu hóa điểm vào lệnh theo kịch bản kỹ thuật.
 - Mã: **VJC**
-  - Động lực (FA): Chốt hạ tranh chấp pháp lý, nhận bàn giao 14 tàu bay mới.
-  - Nhận định dòng tiền: Kỳ vọng đột biến về năng lực vận chuyển và thị phần trong mùa cao điểm, kích hoạt tâm lý tích cực ngắn hạn.
-  - Hành động: **Chú ý giải ngân** (theo dõi điểm break-out trên đồ thị kỹ thuật).
-- Mã: **VCG, HHV, LCG**
-  - Động lực (FA): Dự án cao tốc 29.000 tỷ đồng khởi công (Đông Bắc).
-  - Nhận định dòng tiền: Hợp lưu khối lượng công việc dài hạn, duy trì dòng tiền mạnh vào nhóm thầu hạ tầng.
-  - Hành động: **Tiếp tục quan sát** (tìm điểm mua gia tăng khi giá điều chỉnh trong phiên).
-- Mã: **SSI, VND, TCB, VPB, MBB, STB**
-  - Động lực (FA): Áp lực trích lập dự phòng từ rủi ro trái phiếu và tài sản đảm bảo BĐS (tổng 4,5 triệu tỷ).
-  - Nhận định dòng tiền: Áp lực bán tiềm ẩn do lo ngại rủi ro hệ thống, dòng tiền có thể sẽ rút bớt khỏi các mã này để cơ cấu sang nhóm tăng trưởng.
-  - Hành động: **Rủi ro vi phạm kịch bản** (ưu tiên hạ tỷ trọng/quản trị rủi ro tại các vùng hỗ trợ cứng).
+  - Động lực (FA): Chốt hạ pháp lý và tiếp nhận 14 máy bay mới.
+  - Nhận định dòng tiền: Tin tức mang tính định hình lại năng lực vận tải, kỳ vọng lực cầu mạnh trong các mùa cao điểm sắp tới.
+  - Hành động: Chú ý giải ngân khi có nhịp điều chỉnh kỹ thuật.
+
+🔄 3. Cảnh báo Tái cơ cấu:
+- **BSR**: Tin tức giá dầu tăng giúp cải thiện giá trị tồn kho và biên lợi nhuận. Đối chiếu với kỳ hạn mục tiêu tháng 06/2026, dữ liệu này củng cố luận điểm nắm giữ thay vì cắt lỗ, tận dụng pha phục hồi của giá năng lượng để tối ưu giá xuất khẩu sản phẩm. Tiếp tục quan sát biên độ dao động.
