@@ -1,28 +1,27 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 15:15 - 2026-12-21
+⏱ Thời gian: 00:35
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- Chi phí mua điện đầu vào của EVN tăng 200 đồng/kWh -> **Tiêu cực** đối với biên lợi nhuận nhóm ngành sản xuất thâm dụng năng lượng (Thép, Xi măng, Hóa chất).
-- Nhu cầu Chip AI toàn cầu giữ đà tăng trưởng -> **Tích cực** củng cố xu hướng tăng trưởng dài hạn cho nhóm Công nghệ (FPT, CMG).
-- Yêu cầu giảm giá điện từ Chính phủ -> **Trung lập**, là tín hiệu hỗ trợ kiểm soát lạm phát, tạo dư địa cho doanh nghiệp sản xuất nếu được hiện thực hóa.
+- Giá gạo thế giới chạm đỉnh từ 2008 và tiến triển đàm phán thuế quan với Mỹ ổn định -> [Tích cực] -> Dòng tiền sẽ hướng vào nhóm Xuất khẩu (Gạo, Thủy sản, Dệt may).
+- Chậm tiến độ dự án sân bay Long Thành đến 2027 và áp lực bán ròng khối ngoại tại Bluechips -> [Tiêu cực] -> Tác động trực tiếp đến nhóm Đầu tư công (VCG) và nhóm vốn hóa lớn (VHM).
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- Mã: **HPG**
-- Động lực (FA): Chi phí điện đầu vào tăng làm biên lợi nhuận gộp chịu áp lực.
-- Nhận định dòng tiền: Ngắn hạn có thể xuất hiện áp lực điều chỉnh do tâm lý lo ngại chi phí vận hành tăng cao.
-- Hành động: Quan sát phản ứng tại các vùng hỗ trợ cứng, thận trọng với vị thế mua mới trong ngắn hạn.
+- Mã: **VCG**
+  - Động lực (FA): Việc chậm tiến độ dự án sân bay Long Thành tới tháng 10/2027 làm gián đoạn kế hoạch ghi nhận doanh thu từ các gói thầu lớn.
+  - Nhận định dòng tiền: Kỳ vọng ngắn hạn bị gãy, dòng tiền có xu hướng thoát ra để tránh trễ hạn hạch toán lợi nhuận.
+  - Hành động: Rủi ro vi phạm kịch bản, cần hạ tỷ trọng hoặc quan sát chặt chẽ ngưỡng hỗ trợ kỹ thuật gần nhất.
 
-- Mã: **POM**
-- Động lực (FA): Bị chủ nợ yêu cầu phá sản, rủi ro hủy niêm yết.
-- Nhận định dòng tiền: Rủi ro bán tháo cực cao, mất thanh khoản.
-- Hành động: **Loại bỏ khỏi danh mục theo dõi**, rủi ro vi phạm kịch bản an toàn vốn ở mức cực đại.
+- Mã: **VHM**
+  - Động lực (FA): Áp lực bán ròng hơn 500 tỷ đồng từ khối ngoại trong phiên điều chỉnh mạnh.
+  - Nhận định dòng tiền: Dòng tiền ngắn hạn suy yếu nghiêm trọng do áp lực xả từ khối ngoại tạo tâm lý tiêu cực lan tỏa.
+  - Hành động: Tiếp tục quan sát, chưa giải ngân bắt đáy cho đến khi lực bán từ khối ngoại có dấu hiệu cạn kiệt.
 
-- Mã: **VJC**
-- Động lực (FA): Mở rộng đường bay quốc tế (Osaka, Jakarta).
-- Nhận định dòng tiền: Tích cực, kỳ vọng tăng trưởng doanh thu bổ trợ, dòng tiền có thể phân hóa vào nhóm hàng không du lịch.
-- Hành động: Chú ý giải ngân nếu có nhịp test lại cung.
+- Mã: **VHC, TNG**
+  - Động lực (FA): Đàm phán thuế quan với Mỹ đạt kết quả khả quan, giúp duy trì ưu đãi xuất khẩu và bảo vệ biên lợi nhuận.
+  - Nhận định dòng tiền: Nhóm cổ phiếu xuất khẩu hưởng lợi trực tiếp về mặt chính sách, có khả năng hút dòng tiền phòng thủ trong bối cảnh thị trường chung điều chỉnh.
+  - Hành động: Chú ý giải ngân nếu có điểm test cung thành công trong phiên.
 
-- Mã: **FPT, CMG**
-- Động lực (FA): Hưởng lợi từ làn sóng AI toàn cầu.
-- Nhận định dòng tiền: Dòng tiền thông minh vẫn đang ưu tiên các nhóm có câu chuyện tăng trưởng bền vững (AI/Cloud).
-- Hành động: Tiếp tục giữ vị thế, quan sát điểm gia tăng tỷ trọng khi thị trường chung điều chỉnh.
+- Mã: **NVB**
+  - Động lực (FA): Áp lực pha loãng cực lớn từ kế hoạch tăng vốn 33.000 tỷ đồng.
+  - Nhận định dòng tiền: Dòng tiền tháo chạy mạnh sau nhịp tăng nóng, rủi ro thanh khoản cao.
+  - Hành động: Rủi ro vi phạm kịch bản, ưu tiên thoát vị thế, không bắt đáy.
