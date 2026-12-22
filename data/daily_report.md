@@ -1,24 +1,28 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 11:30 - 22/12/2026
+⏱ Thời gian: 18:45 - 22/12/2026
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Lệnh trừng phạt dầu khí từ Mỹ áp lên Iran:** Giá dầu dự báo tăng do nguồn cung thắt chặt -> **Tích cực** -> Dòng tiền hướng vào nhóm Dầu khí (PVD, BSR).
-- **Đẩy mạnh thoái vốn Nhà nước năm 2027:** Tăng tính minh bạch và sức hấp dẫn cho doanh nghiệp đầu ngành -> **Tích cực** -> Dòng tiền hướng vào nhóm cổ phiếu Nhà nước có kế hoạch thoái vốn (BSR, GAS, PGV).
-- **Xu hướng tăng vốn điều lệ khối Ngân hàng:** Củng cố hệ số an toàn vốn (CAR) và năng lực tín dụng cho 2027 -> **Tích cực** -> Dòng tiền hướng vào nhóm Ngân hàng (TCB, MBB, VPB).
+- **EVN phê duyệt kế hoạch tăng vốn đầu tư hạ tầng điện 5,6 tỷ USD (2027)** -> Tích cực -> Dòng tiền dự kiến dịch chuyển vào nhóm **Xây lắp điện, Thiết bị điện & Hạ tầng năng lượng**.
+- **Doanh nghiệp xăng dầu lớn bị siết nợ nghìn tỷ** -> Tiêu cực -> Rủi ro gia tăng nợ xấu tại nhóm **Ngân hàng (BID, Agribank)** và gây tâm lý thận trọng lên nhóm **Bán lẻ xăng dầu (PLX)**.
+- **FDI đổ mạnh vào Bắc Ninh (5 tỷ USD)** -> Tích cực -> Dòng tiền tập trung vào nhóm **Bất động sản Khu công nghiệp (KBC)**.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã:** PVD
-  - Động lực (FA): Hưởng lợi trực tiếp từ việc giá dầu tăng do lệnh trừng phạt Iran.
-  - Nhận định dòng tiền: Kỳ vọng dòng tiền đầu cơ sẽ sớm phản ứng với thông tin giá dầu, tạo xung lực tăng ngắn hạn.
-  - Hành động: Chú ý giải ngân nếu dòng tiền xác nhận vượt vùng kháng cự gần nhất.
-- **Mã:** PNJ
-  - Động lực (FA): Xáo trộn nhân sự cấp cao và áp lực đổi chủ.
-  - Nhận định dòng tiền: Rủi ro bán tháo ngắn hạn do bất định chiến lược; dòng tiền có xu hướng rút lui để tìm nơi trú ẩn an toàn.
-  - Hành động: Rủi ro vi phạm kịch bản, ưu tiên hạ tỷ trọng.
-- **Mã:** VCB
-  - Động lực (FA): EPS suy giảm do pha loãng vốn.
-  - Nhận định dòng tiền: Áp lực tâm lý tiêu cực lên định giá, đè nặng lên chỉ số chung.
-  - Hành động: Tiếp tục quan sát, chưa nên bắt đáy.
+- **Mã: POW, REE, GEX**
+    - Động lực (FA): Hưởng lợi trực tiếp từ gói đầu tư hạ tầng điện 5,6 tỷ USD của EVN.
+    - Nhận định dòng tiền: Kỳ vọng dòng tiền đầu cơ sẽ sớm tìm đến nhóm này để đón đầu tin tức vĩ mô.
+    - Hành động: Chú ý giải ngân vùng giá tích lũy.
+- **Mã: KBC**
+    - Động lực (FA): Hưởng lợi từ dòng vốn FDI lớn vào Bắc Ninh.
+    - Nhận định dòng tiền: Dòng tiền kỳ vọng quay lại nhóm BĐS KCN sau tin tức hỗ trợ.
+    - Hành động: Tiếp tục quan sát đà tăng khối lượng.
+- **Mã: BID**
+    - Động lực (FA): Rủi ro trích lập dự phòng nợ xấu từ vụ siết nợ doanh nghiệp xăng dầu.
+    - Nhận định dòng tiền: Áp lực bán ngắn hạn có thể gia tăng.
+    - Hành động: Rủi ro vi phạm kịch bản, thận trọng nắm giữ.
+- **Mã: BAB, CAR**
+    - Động lực (FA): Áp lực bán nội bộ và rủi ro pha loãng/thao túng.
+    - Nhận định dòng tiền: Dòng tiền thoát ra quyết liệt sau chuỗi tăng nóng.
+    - Hành động: Tuyệt đối tránh xa, ưu tiên quản trị rủi ro.
 
-🔄 3. Cảnh báo Tái cơ cấu (BSR):
-- **Nhận định:** Dữ liệu mới (thoái vốn Nhà nước + hưởng lợi giá dầu) củng cố luận điểm nắm giữ BSR vượt qua khung thời gian dự kiến ban đầu. Việc thoái vốn là catalyst (chất xúc tác) mạnh mẽ để định giá lại doanh nghiệp. Khuyến nghị: Tiếp tục nắm giữ, theo dõi sát tiến độ thoái vốn để gia tăng vị thế.
+🔄 3. Cảnh báo Tái cơ cấu:
+- Không có dữ liệu mới liên quan đến EIB, BSR trong chu kỳ này. Giữ nguyên trạng thái theo dõi.
