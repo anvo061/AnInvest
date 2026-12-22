@@ -1,21 +1,24 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 06:45
+⏱ Thời gian: 11:30 - 22/12/2026
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- Căng thẳng thương mại công nghệ Mỹ-Trung leo thang (Silicon Curtain) -> **Tiêu cực** -> Rủi ro gián đoạn chuỗi cung ứng ảnh hưởng đến nhóm công nghệ và xuất khẩu linh kiện.
-- Ngân hàng tăng lãi suất huy động cuối năm -> **Tích cực** -> Dòng tiền ưu tiên nhóm ngân hàng có nền tảng CASA mạnh (VCB, TCB).
-- Dự án sân bay Long Thành đề xuất lùi tiến độ đến tháng 10/2027 -> **Tiêu cực** -> Áp lực lên nhóm xây dựng hạ tầng (VCG).
+- **Lệnh trừng phạt dầu khí từ Mỹ áp lên Iran:** Giá dầu dự báo tăng do nguồn cung thắt chặt -> **Tích cực** -> Dòng tiền hướng vào nhóm Dầu khí (PVD, BSR).
+- **Đẩy mạnh thoái vốn Nhà nước năm 2027:** Tăng tính minh bạch và sức hấp dẫn cho doanh nghiệp đầu ngành -> **Tích cực** -> Dòng tiền hướng vào nhóm cổ phiếu Nhà nước có kế hoạch thoái vốn (BSR, GAS, PGV).
+- **Xu hướng tăng vốn điều lệ khối Ngân hàng:** Củng cố hệ số an toàn vốn (CAR) và năng lực tín dụng cho 2027 -> **Tích cực** -> Dòng tiền hướng vào nhóm Ngân hàng (TCB, MBB, VPB).
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- Mã: **VCB**
-  - Động lực (FA): Lợi thế chi phí vốn thấp trong bối cảnh lãi suất huy động toàn ngành tăng.
-  - Nhận định dòng tiền: Hút dòng tiền trú ẩn do lợi thế cạnh tranh về NIM.
-  - Hành động: Chú ý giải ngân nếu có nhịp điều chỉnh theo chỉ số chung.
-- Mã: **TCB**
-  - Động lực (FA): Tỷ lệ CASA cao giúp giảm áp lực chi phí lãi trong môi trường lãi suất huy động tăng.
-  - Nhận định dòng tiền: Dòng tiền thông minh có xu hướng xoay chuyển vào các ngân hàng có cấu trúc vốn hiệu quả.
-  - Hành động: Tiếp tục quan sát tín hiệu dòng tiền tại vùng hỗ trợ.
-- Mã: **VCG**
-  - Động lực (FA): Thông tin lùi tiến độ dự án sân bay Long Thành.
-  - Nhận định dòng tiền: Suy giảm kỳ vọng ghi nhận doanh thu ngắn hạn, tạo áp lực cung lên cổ phiếu.
-  - Hành động: Rủi ro vi phạm kịch bản kỹ thuật, cần quan sát lực đỡ tại các vùng hỗ trợ cứng.
+- **Mã:** PVD
+  - Động lực (FA): Hưởng lợi trực tiếp từ việc giá dầu tăng do lệnh trừng phạt Iran.
+  - Nhận định dòng tiền: Kỳ vọng dòng tiền đầu cơ sẽ sớm phản ứng với thông tin giá dầu, tạo xung lực tăng ngắn hạn.
+  - Hành động: Chú ý giải ngân nếu dòng tiền xác nhận vượt vùng kháng cự gần nhất.
+- **Mã:** PNJ
+  - Động lực (FA): Xáo trộn nhân sự cấp cao và áp lực đổi chủ.
+  - Nhận định dòng tiền: Rủi ro bán tháo ngắn hạn do bất định chiến lược; dòng tiền có xu hướng rút lui để tìm nơi trú ẩn an toàn.
+  - Hành động: Rủi ro vi phạm kịch bản, ưu tiên hạ tỷ trọng.
+- **Mã:** VCB
+  - Động lực (FA): EPS suy giảm do pha loãng vốn.
+  - Nhận định dòng tiền: Áp lực tâm lý tiêu cực lên định giá, đè nặng lên chỉ số chung.
+  - Hành động: Tiếp tục quan sát, chưa nên bắt đáy.
+
+🔄 3. Cảnh báo Tái cơ cấu (BSR):
+- **Nhận định:** Dữ liệu mới (thoái vốn Nhà nước + hưởng lợi giá dầu) củng cố luận điểm nắm giữ BSR vượt qua khung thời gian dự kiến ban đầu. Việc thoái vốn là catalyst (chất xúc tác) mạnh mẽ để định giá lại doanh nghiệp. Khuyến nghị: Tiếp tục nắm giữ, theo dõi sát tiến độ thoái vốn để gia tăng vị thế.
