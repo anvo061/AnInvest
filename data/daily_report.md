@@ -1,25 +1,26 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 01:30 - 23/12/2026
+⏱ Thời gian: 06:15 - 23/12/2026
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Đầu tư hạ tầng điện:** EVN tăng vốn đầu tư 5,6 tỷ USD cho năm 2027 để đáp ứng nhu cầu điện năng tăng cao -> **Tích cực** -> Dòng tiền sẽ hướng vào nhóm Xây lắp điện, thiết bị điện và năng lượng.
-- **Thúc đẩy Chuyển đổi số:** TP.HCM hoàn tất chuyển đổi hệ thống lên Cloud -> **Tích cực** -> Dòng tiền tập trung nhóm CNTT và hạ tầng số.
-- **Rủi ro tín dụng:** Một doanh nghiệp xăng dầu lớn bị siết nợ nghìn tỷ tại BIDV/Agribank -> **Tiêu cực** -> Gây áp lực tâm lý lên nhóm Ngân hàng (quản trị nợ xấu) và nhóm bán lẻ xăng dầu.
+- Áp lực nợ vay toàn cầu (2.1 nghìn tỷ USD) đe dọa các doanh nghiệp đòn bẩy cao -> **Tiêu cực** -> Dòng tiền có xu hướng rút khỏi nhóm Bất động sản dân cư và Tài chính tiêu dùng (NVL, DXG, VPB), chuyển dịch sang nhóm phòng thủ và tăng trưởng ổn định.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã: FPT, CMG**
-    - **Động lực (FA):** Đẩy mạnh chuyển đổi số và hạ tầng điện toán đám mây tại TP.HCM.
-    - **Nhận định dòng tiền:** Hưởng lợi từ làn sóng đầu tư công vào hạ tầng số, duy trì đà tăng trưởng ổn định.
-    - **Hành động:** Chú ý giải ngân (tích lũy quanh vùng hỗ trợ).
-- **Mã: POW, REE, GEX**
-    - **Động lực (FA):** Hưởng lợi trực tiếp từ gói đầu tư 5,6 tỷ USD hạ tầng điện.
-    - **Nhận định dòng tiền:** Dòng tiền đầu cơ và đầu tư trung hạn sẽ xoay trục vào nhóm năng lượng/xây lắp điện sau tin vĩ mô.
-    - **Hành động:** Chú ý giải ngân theo sóng hạ tầng.
-- **Mã: BID**
-    - **Động lực (FA):** Rủi ro trích lập dự phòng nợ xấu từ khoản vay lớn của doanh nghiệp xăng dầu.
-    - **Nhận định dòng tiền:** Áp lực bán ngắn hạn gia tăng do lo ngại chất lượng tài sản.
-    - **Hành động:** Rủi ro vi phạm kịch bản (theo dõi sát hỗ trợ kỹ thuật gần nhất).
+- **Mã: FPT**
+  - Động lực (FA): TP.HCM hoàn tất chuyển đổi 100% hệ thống sang điện toán đám mây, củng cố vị thế dẫn đầu trong các dự án Chính phủ số.
+  - Nhận định dòng tiền: Hưởng lợi từ làn sóng đầu tư hạ tầng số, duy trì cấu trúc tài chính lành mạnh, ngược dòng với áp lực nợ vay thị trường chung.
+  - Hành động: Chú ý giải ngân khi có nhịp điều chỉnh theo thị trường chung.
+
+- **Mã: HVN, ACV**
+  - Động lực (FA): Tăng giá vé máy bay dịp cao điểm Tết Đinh Mùi 2027.
+  - Nhận định dòng tiền: Dòng tiền kỳ vọng đổ vào nhóm dịch vụ du lịch/hàng không trong mùa cao điểm cuối năm.
+  - Hành động: Tiếp tục quan sát; theo dõi khối lượng giao dịch vùng cản cứng.
+
 - **Mã: MWG, MSN**
-    - **Động lực (FA):** Đối nghịch giữa kỳ vọng doanh số Tết (tích cực) và áp lực xói mòn biên lợi nhuận do khuyến mãi (tiêu cực).
-    - **Nhận định dòng tiền:** Dòng tiền phân hóa, biến động mạnh quanh biên độ giá.
-    - **Hành động:** Tiếp tục quan sát.
+  - Động lực (FA): Kế hoạch tăng 2-3 lần lượng hàng dự trữ phục vụ Tết tại TP.HCM.
+  - Nhận định dòng tiền: Hưởng lợi trực tiếp từ doanh thu bán lẻ mùa cao điểm, tạo nền tảng FA vững chắc cho Q1/2027.
+  - Hành động: Chú ý giải ngân theo chiến lược mua gom tại nền tích lũy.
+
+- **Mã: NVL, DXG, VPB**
+  - Động lực (FA): Cảnh báo rủi ro thanh khoản toàn cầu đối với các doanh nghiệp nợ vay lớn.
+  - Nhận định dòng tiền: Áp lực bán tiềm ẩn do lo ngại chi phí vốn tăng cao; rủi ro biến động mạnh.
+  - Hành động: Rủi ro vi phạm kịch bản, hạn chế bắt đáy.
