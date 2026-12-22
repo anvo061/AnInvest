@@ -1,28 +1,25 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 18:45 - 22/12/2026
+⏱ Thời gian: 01:30 - 23/12/2026
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **EVN phê duyệt kế hoạch tăng vốn đầu tư hạ tầng điện 5,6 tỷ USD (2027)** -> Tích cực -> Dòng tiền dự kiến dịch chuyển vào nhóm **Xây lắp điện, Thiết bị điện & Hạ tầng năng lượng**.
-- **Doanh nghiệp xăng dầu lớn bị siết nợ nghìn tỷ** -> Tiêu cực -> Rủi ro gia tăng nợ xấu tại nhóm **Ngân hàng (BID, Agribank)** và gây tâm lý thận trọng lên nhóm **Bán lẻ xăng dầu (PLX)**.
-- **FDI đổ mạnh vào Bắc Ninh (5 tỷ USD)** -> Tích cực -> Dòng tiền tập trung vào nhóm **Bất động sản Khu công nghiệp (KBC)**.
+- **Đầu tư hạ tầng điện:** EVN tăng vốn đầu tư 5,6 tỷ USD cho năm 2027 để đáp ứng nhu cầu điện năng tăng cao -> **Tích cực** -> Dòng tiền sẽ hướng vào nhóm Xây lắp điện, thiết bị điện và năng lượng.
+- **Thúc đẩy Chuyển đổi số:** TP.HCM hoàn tất chuyển đổi hệ thống lên Cloud -> **Tích cực** -> Dòng tiền tập trung nhóm CNTT và hạ tầng số.
+- **Rủi ro tín dụng:** Một doanh nghiệp xăng dầu lớn bị siết nợ nghìn tỷ tại BIDV/Agribank -> **Tiêu cực** -> Gây áp lực tâm lý lên nhóm Ngân hàng (quản trị nợ xấu) và nhóm bán lẻ xăng dầu.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
+- **Mã: FPT, CMG**
+    - **Động lực (FA):** Đẩy mạnh chuyển đổi số và hạ tầng điện toán đám mây tại TP.HCM.
+    - **Nhận định dòng tiền:** Hưởng lợi từ làn sóng đầu tư công vào hạ tầng số, duy trì đà tăng trưởng ổn định.
+    - **Hành động:** Chú ý giải ngân (tích lũy quanh vùng hỗ trợ).
 - **Mã: POW, REE, GEX**
-    - Động lực (FA): Hưởng lợi trực tiếp từ gói đầu tư hạ tầng điện 5,6 tỷ USD của EVN.
-    - Nhận định dòng tiền: Kỳ vọng dòng tiền đầu cơ sẽ sớm tìm đến nhóm này để đón đầu tin tức vĩ mô.
-    - Hành động: Chú ý giải ngân vùng giá tích lũy.
-- **Mã: KBC**
-    - Động lực (FA): Hưởng lợi từ dòng vốn FDI lớn vào Bắc Ninh.
-    - Nhận định dòng tiền: Dòng tiền kỳ vọng quay lại nhóm BĐS KCN sau tin tức hỗ trợ.
-    - Hành động: Tiếp tục quan sát đà tăng khối lượng.
+    - **Động lực (FA):** Hưởng lợi trực tiếp từ gói đầu tư 5,6 tỷ USD hạ tầng điện.
+    - **Nhận định dòng tiền:** Dòng tiền đầu cơ và đầu tư trung hạn sẽ xoay trục vào nhóm năng lượng/xây lắp điện sau tin vĩ mô.
+    - **Hành động:** Chú ý giải ngân theo sóng hạ tầng.
 - **Mã: BID**
-    - Động lực (FA): Rủi ro trích lập dự phòng nợ xấu từ vụ siết nợ doanh nghiệp xăng dầu.
-    - Nhận định dòng tiền: Áp lực bán ngắn hạn có thể gia tăng.
-    - Hành động: Rủi ro vi phạm kịch bản, thận trọng nắm giữ.
-- **Mã: BAB, CAR**
-    - Động lực (FA): Áp lực bán nội bộ và rủi ro pha loãng/thao túng.
-    - Nhận định dòng tiền: Dòng tiền thoát ra quyết liệt sau chuỗi tăng nóng.
-    - Hành động: Tuyệt đối tránh xa, ưu tiên quản trị rủi ro.
-
-🔄 3. Cảnh báo Tái cơ cấu:
-- Không có dữ liệu mới liên quan đến EIB, BSR trong chu kỳ này. Giữ nguyên trạng thái theo dõi.
+    - **Động lực (FA):** Rủi ro trích lập dự phòng nợ xấu từ khoản vay lớn của doanh nghiệp xăng dầu.
+    - **Nhận định dòng tiền:** Áp lực bán ngắn hạn gia tăng do lo ngại chất lượng tài sản.
+    - **Hành động:** Rủi ro vi phạm kịch bản (theo dõi sát hỗ trợ kỹ thuật gần nhất).
+- **Mã: MWG, MSN**
+    - **Động lực (FA):** Đối nghịch giữa kỳ vọng doanh số Tết (tích cực) và áp lực xói mòn biên lợi nhuận do khuyến mãi (tiêu cực).
+    - **Nhận định dòng tiền:** Dòng tiền phân hóa, biến động mạnh quanh biên độ giá.
+    - **Hành động:** Tiếp tục quan sát.
