@@ -1,25 +1,23 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 23:45 - 24/12/2026
+⏱ Thời gian: 04:45 - 25/12/2026
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Chỉ đạo đẩy mạnh tín dụng & tăng trưởng hạ tầng:** Thủ tướng yêu cầu ngân hàng đẩy mạnh tín dụng (thay vì ép hạ lãi suất) kết hợp với vận hành thử nghiệm sân bay Long Thành -> **Tích cực** -> Dòng tiền sẽ hướng vào nhóm Ngân hàng (VCB, TCB, MBB) và Hạ tầng/Xây dựng (VCG, ACV).
-- **Áp lực bán ròng khối ngoại:** Xu hướng rút vốn khỏi thị trường cận biên để tìm kiếm lợi nhuận từ AI toàn cầu -> **Tiêu cực** -> Gây áp lực giảm giá ngắn hạn lên nhóm Bluechips (VHM, VCB, HPG, MSN, VIC).
-- **Giá nhiên liệu thế giới neo cao:** Đỉnh điểm từ năm 2000 -> **Tích cực** -> Dòng tiền tập trung vào nhóm dầu khí thượng nguồn (PVD, GAS).
+- **Căng thẳng nguồn cung lương thực toàn cầu:** Diện tích gieo trồng lúa mì tại Ấn Độ giảm mạnh nhất trong 26 năm -> **Tích cực** -> Nhóm cổ phiếu xuất khẩu gạo (Lộc Trời, các doanh nghiệp nông nghiệp xuất khẩu).
+- **Đẩy mạnh hạ tầng truyền tải điện:** Thủ tướng yêu cầu ưu tiên lưới truyền tải để tăng nhập điện cho miền Bắc -> **Tích cực** -> Nhóm xây lắp điện, thiết bị điện (tâm điểm: PC1).
+- **Mở rộng thị trường quốc tế:** Vietjet (VJC) dự kiến mở đường bay sang Úc vào H1/2027 -> **Tích cực** -> Nhóm hàng không/Logistics.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã: TCB**
-  - Động lực (FA): Được cấp phép thành lập Ngân hàng Quốc tế tại Trung tâm Tài chính Việt Nam + Chính sách đẩy mạnh tín dụng.
-  - Nhận định dòng tiền: Tin tức bổ trợ cực mạnh cho triển vọng tăng trưởng dài hạn, có thể hấp thụ áp lực bán ròng từ khối ngoại.
-  - Hành động: **Chú ý giải ngân** nếu thị trường kiểm định lại vùng hỗ trợ.
-- **Mã: PVD**
-  - Động lực (FA): Giá nhiên liệu toàn cầu tăng cao thúc đẩy nhu cầu thăm dò và khoan dầu khí.
-  - Nhận định dòng tiền: Hợp lưu giữa thông tin vĩ mô và tính chất nhạy sóng của mã, khả năng thu hút dòng tiền đầu cơ ngắn hạn.
-  - Hành động: **Chú ý giải ngân** theo đà tăng.
-- **Mã: VCG, ACV**
-  - Động lực (FA): Cột mốc vận hành thử nghiệm sân bay Long Thành.
-  - Nhận định dòng tiền: Kỳ vọng vào tiến độ giải ngân đầu tư công, tạo tâm lý tích cực bất chấp thị trường chung rung lắc.
-  - Hành động: **Tiếp tục quan sát** vùng giá kỹ thuật.
-- **Mã: SSI, VND**
-  - Động lực (FA): Áp lực giải chấp margin sau nhịp giảm 34 điểm.
-  - Nhận định dòng tiền: Rủi ro điều chỉnh kỹ thuật vẫn hiện hữu, dòng tiền thông minh sẽ đứng ngoài chờ nhịp quét thanh khoản (force sell) kết thúc.
-  - Hành động: **Rủi ro vi phạm kịch bản**, chưa nên bắt đáy.
+- Mã: **PC1**
+- Động lực (FA): Hưởng lợi trực tiếp từ chủ trương đẩy mạnh đầu tư lưới truyền tải điện quốc gia để giải tỏa công suất miền Bắc.
+- Nhận định dòng tiền: Tin tức bổ trợ cho vị thế dẫn đầu của PC1 trong mảng xây lắp điện. Dòng tiền có xu hướng luân chuyển từ nhóm tài chính sang nhóm hạ tầng/tiện ích khi thị trường biến động.
+- Hành động: **Chú ý giải ngân** nếu giá test lại vùng hỗ trợ kỹ thuật, tận dụng nhịp rung lắc của chỉ số chung để tích lũy.
+
+- Mã: **SSI**
+- Động lực (FA): Thị trường giảm điểm mạnh, áp lực call margin và sụt giảm thanh khoản toàn thị trường.
+- Nhận định dòng tiền: Tiêu cực trong ngắn hạn. Doanh thu phí môi giới và lãi vay margin dự kiến sụt giảm theo thanh khoản.
+- Hành động: **Tiếp tục quan sát**, không bắt đáy khi chưa có tín hiệu cân bằng của VN-Index.
+
+- Mã: **PVD**
+- Động lực (FA): Giá nhiên liệu tại Mỹ neo ở mức cao kỷ lục, hỗ trợ giá thuê giàn khoan quốc tế.
+- Nhận định dòng tiền: Cổ phiếu có độ trễ phản ứng tích cực với giá dầu. Giữ xu hướng ổn định trong bối cảnh thị trường chung đang chịu áp lực tâm lý.
+- Hành động: **Tiếp tục quan sát** vị thế nắm giữ, theo dõi vùng hỗ trợ.
