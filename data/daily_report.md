@@ -1,23 +1,21 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 04:45 - 25/12/2026
+⏱ Thời gian: 08:50 - 25/12/2026
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Căng thẳng nguồn cung lương thực toàn cầu:** Diện tích gieo trồng lúa mì tại Ấn Độ giảm mạnh nhất trong 26 năm -> **Tích cực** -> Nhóm cổ phiếu xuất khẩu gạo (Lộc Trời, các doanh nghiệp nông nghiệp xuất khẩu).
-- **Đẩy mạnh hạ tầng truyền tải điện:** Thủ tướng yêu cầu ưu tiên lưới truyền tải để tăng nhập điện cho miền Bắc -> **Tích cực** -> Nhóm xây lắp điện, thiết bị điện (tâm điểm: PC1).
-- **Mở rộng thị trường quốc tế:** Vietjet (VJC) dự kiến mở đường bay sang Úc vào H1/2027 -> **Tích cực** -> Nhóm hàng không/Logistics.
+- **Thị trường chung:** VN-Index thủng mốc 1.600 điểm, kích hoạt làn sóng bán tháo và force sell trên diện rộng -> **Tiêu cực** -> Dòng tiền rút mạnh khỏi nhóm cổ phiếu thị trường (Chứng khoán, Bất động sản vốn hóa lớn).
+- **Căng thẳng thương mại Mỹ-Trung:** Leo thang đe dọa chuỗi cung ứng -> **Tiêu cực** -> Áp lực lên nhóm xuất khẩu (VHC, TNG) và Logistics (GMD, HAH).
+- **Áp lực Lãi suất:** Dự báo lãi suất 2027 có xu hướng tăng -> **Tiêu cực** -> Gia tăng chi phí vốn cho nhóm BĐS đòn bẩy cao (PDR, VHM) và giảm sức hút của thị trường chứng khoán (SSI, VND).
+- **Năng lượng:** Giá xăng dầu tăng -> **Tích cực** -> Hỗ trợ biên lợi nhuận nhóm khai thác & phân phối (PLX, BSR).
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- Mã: **PC1**
-- Động lực (FA): Hưởng lợi trực tiếp từ chủ trương đẩy mạnh đầu tư lưới truyền tải điện quốc gia để giải tỏa công suất miền Bắc.
-- Nhận định dòng tiền: Tin tức bổ trợ cho vị thế dẫn đầu của PC1 trong mảng xây lắp điện. Dòng tiền có xu hướng luân chuyển từ nhóm tài chính sang nhóm hạ tầng/tiện ích khi thị trường biến động.
-- Hành động: **Chú ý giải ngân** nếu giá test lại vùng hỗ trợ kỹ thuật, tận dụng nhịp rung lắc của chỉ số chung để tích lũy.
+- **Mã:** SSI, VND
+  - **Động lực (FA):** Thanh khoản thị trường sụt giảm sâu, áp lực margin call gia tăng, lãi suất dự báo tăng.
+  - **Nhận định dòng tiền:** Dòng tiền đầu cơ tháo chạy mạnh mẽ; rủi ro nợ xấu từ cho vay ký quỹ hiện hữu.
+  - **Hành động:** Rủi ro vi phạm kịch bản quản trị rủi ro; ưu tiên quản trị tỷ trọng, không bắt đáy trong nhịp rơi hoảng loạn.
+- **Mã:** BSR
+  - **Động lực (FA):** Giá dầu tăng và giá xăng E5RON92 điều chỉnh tăng.
+  - **Nhận định dòng tiền:** Hưởng lợi từ định giá hàng tồn kho và cải thiện biên lợi nhuận lọc dầu.
+  - **Hành động:** Tiếp tục quan sát giữ vị thế, chú ý ngưỡng hỗ trợ kỹ thuật gần nhất.
 
-- Mã: **SSI**
-- Động lực (FA): Thị trường giảm điểm mạnh, áp lực call margin và sụt giảm thanh khoản toàn thị trường.
-- Nhận định dòng tiền: Tiêu cực trong ngắn hạn. Doanh thu phí môi giới và lãi vay margin dự kiến sụt giảm theo thanh khoản.
-- Hành động: **Tiếp tục quan sát**, không bắt đáy khi chưa có tín hiệu cân bằng của VN-Index.
-
-- Mã: **PVD**
-- Động lực (FA): Giá nhiên liệu tại Mỹ neo ở mức cao kỷ lục, hỗ trợ giá thuê giàn khoan quốc tế.
-- Nhận định dòng tiền: Cổ phiếu có độ trễ phản ứng tích cực với giá dầu. Giữ xu hướng ổn định trong bối cảnh thị trường chung đang chịu áp lực tâm lý.
-- Hành động: **Tiếp tục quan sát** vị thế nắm giữ, theo dõi vùng hỗ trợ.
+🔄 3. Cảnh báo Tái cơ cấu:
+- **Đối với BSR:** Dữ liệu giá dầu tăng là tín hiệu hỗ trợ ngắn hạn tốt cho biên lợi nhuận. Tuy nhiên, trong bối cảnh thị trường đang trong nhịp hoảng loạn (thủng 1.600), cần đối chiếu với trạng thái dòng tiền khối ngoại. Nếu áp lực bán trụ lan rộng, nên cân nhắc chốt lời một phần để bảo toàn lợi nhuận kỳ hạn tháng 6/2026, tránh rủi ro điều chỉnh chung của thị trường.
