@@ -1,21 +1,24 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 08:50 - 25/12/2026
+⏱ Thời gian: 15:15 - 25/12/2026
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Thị trường chung:** VN-Index thủng mốc 1.600 điểm, kích hoạt làn sóng bán tháo và force sell trên diện rộng -> **Tiêu cực** -> Dòng tiền rút mạnh khỏi nhóm cổ phiếu thị trường (Chứng khoán, Bất động sản vốn hóa lớn).
-- **Căng thẳng thương mại Mỹ-Trung:** Leo thang đe dọa chuỗi cung ứng -> **Tiêu cực** -> Áp lực lên nhóm xuất khẩu (VHC, TNG) và Logistics (GMD, HAH).
-- **Áp lực Lãi suất:** Dự báo lãi suất 2027 có xu hướng tăng -> **Tiêu cực** -> Gia tăng chi phí vốn cho nhóm BĐS đòn bẩy cao (PDR, VHM) và giảm sức hút của thị trường chứng khoán (SSI, VND).
-- **Năng lượng:** Giá xăng dầu tăng -> **Tích cực** -> Hỗ trợ biên lợi nhuận nhóm khai thác & phân phối (PLX, BSR).
+- Tỷ giá USD/VND giảm 5 phiên liên tiếp -> [Tích cực] -> Dòng tiền sẽ tập trung vào nhóm doanh nghiệp có nợ vay ngoại tệ lớn và nhập khẩu nguyên liệu (Bất động sản, Thép, Điện, Hàng không).
+- Tiến độ kiểm chứng tại sân bay Long Thành thành công -> [Tích cực] -> Nhóm hạ tầng xây dựng, dịch vụ hàng không hưởng lợi trực tiếp từ kỳ vọng vận hành sớm.
+- Căng thẳng Mỹ-Trung leo thang (siết bán chip) -> [Tiêu cực] -> Rủi ro điều chỉnh nhóm Xuất khẩu (VHC, TNG) và Logistics (GMD, HAH) do lo ngại đứt gãy chuỗi cung ứng.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã:** SSI, VND
-  - **Động lực (FA):** Thanh khoản thị trường sụt giảm sâu, áp lực margin call gia tăng, lãi suất dự báo tăng.
-  - **Nhận định dòng tiền:** Dòng tiền đầu cơ tháo chạy mạnh mẽ; rủi ro nợ xấu từ cho vay ký quỹ hiện hữu.
-  - **Hành động:** Rủi ro vi phạm kịch bản quản trị rủi ro; ưu tiên quản trị tỷ trọng, không bắt đáy trong nhịp rơi hoảng loạn.
-- **Mã:** BSR
-  - **Động lực (FA):** Giá dầu tăng và giá xăng E5RON92 điều chỉnh tăng.
-  - **Nhận định dòng tiền:** Hưởng lợi từ định giá hàng tồn kho và cải thiện biên lợi nhuận lọc dầu.
-  - **Hành động:** Tiếp tục quan sát giữ vị thế, chú ý ngưỡng hỗ trợ kỹ thuật gần nhất.
+- Mã: **ACV**
+  - Động lực (FA): Hưởng lợi kép từ việc sân bay Long Thành kiểm chứng thành công và áp lực chi phí nợ vay ngoại tệ giảm mạnh nhờ tỷ giá hạ nhiệt.
+  - Nhận định dòng tiền: Dòng tiền thông minh có xu hướng tìm đến các cổ phiếu hạ tầng có câu chuyện tăng trưởng thực tế trong bối cảnh thị trường biến động.
+  - Hành động: Chú ý giải ngân khi có nhịp rung lắc kỹ thuật.
+- Mã: **MBB**
+  - Động lực (FA): Được cấp phép thành lập ngân hàng thành viên tại VIFC, củng cố chiến lược mở rộng quy mô quốc tế.
+  - Nhận định dòng tiền: Tin tức mang tính bổ trợ dài hạn, giúp cải thiện tâm lý nhà đầu tư đối với cổ phiếu nhóm ngân hàng quốc doanh/tư nhân quy mô lớn.
+  - Hành động: Tiếp tục quan sát.
+- Mã: **NLG**
+  - Động lực (FA): Vốn hóa giảm sâu dưới áp lực bán tháo diện rộng.
+  - Nhận định dòng tiền: Áp lực margin vẫn đang rất căng thẳng; tín hiệu dòng tiền hiện tại đang tiêu cực.
+  - Hành động: Rủi ro vi phạm kịch bản, ưu tiên quản trị rủi ro, chưa vội bắt đáy.
 
-🔄 3. Cảnh báo Tái cơ cấu:
-- **Đối với BSR:** Dữ liệu giá dầu tăng là tín hiệu hỗ trợ ngắn hạn tốt cho biên lợi nhuận. Tuy nhiên, trong bối cảnh thị trường đang trong nhịp hoảng loạn (thủng 1.600), cần đối chiếu với trạng thái dòng tiền khối ngoại. Nếu áp lực bán trụ lan rộng, nên cân nhắc chốt lời một phần để bảo toàn lợi nhuận kỳ hạn tháng 6/2026, tránh rủi ro điều chỉnh chung của thị trường.
+🔄 3. Cảnh báo Tái cơ cấu (EIB, BSR):
+- Hiện tại chưa có dữ liệu biến động đột biến liên quan trực tiếp đến EIB và BSR trong chu kỳ tin tức này. Tiếp tục duy trì vị thế quan sát theo kế hoạch quản trị rủi ro đã thiết lập trước đó.
