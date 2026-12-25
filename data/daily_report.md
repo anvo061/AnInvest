@@ -1,24 +1,22 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 15:15 - 25/12/2026
+⏱ Thời gian: 22:45 (25/12/2026)
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- Tỷ giá USD/VND giảm 5 phiên liên tiếp -> [Tích cực] -> Dòng tiền sẽ tập trung vào nhóm doanh nghiệp có nợ vay ngoại tệ lớn và nhập khẩu nguyên liệu (Bất động sản, Thép, Điện, Hàng không).
-- Tiến độ kiểm chứng tại sân bay Long Thành thành công -> [Tích cực] -> Nhóm hạ tầng xây dựng, dịch vụ hàng không hưởng lợi trực tiếp từ kỳ vọng vận hành sớm.
-- Căng thẳng Mỹ-Trung leo thang (siết bán chip) -> [Tiêu cực] -> Rủi ro điều chỉnh nhóm Xuất khẩu (VHC, TNG) và Logistics (GMD, HAH) do lo ngại đứt gãy chuỗi cung ứng.
+- **Ngân hàng Nhà nước dự kiến bơm 24.500 tỷ đồng:** Động thái cung ứng thanh khoản quy mô lớn cuối năm giúp hạ nhiệt lãi suất liên ngân hàng -> **Tích cực** -> Dòng tiền hướng vào nhóm **Ngân hàng (VCB, TCB, MBB)** và **Chứng khoán (SSI)** nhờ giảm chi phí vốn và margin.
+- **Thuế VAT trở lại mức 10% từ 01/01/2027:** Áp lực tăng giá thành sản phẩm và giảm sức cầu tiêu dùng -> **Tiêu cực** -> Tác động trực tiếp lên nhóm **Bán lẻ và Tiêu dùng (MWG, MSN, PNJ, DGW)**.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- Mã: **ACV**
-  - Động lực (FA): Hưởng lợi kép từ việc sân bay Long Thành kiểm chứng thành công và áp lực chi phí nợ vay ngoại tệ giảm mạnh nhờ tỷ giá hạ nhiệt.
-  - Nhận định dòng tiền: Dòng tiền thông minh có xu hướng tìm đến các cổ phiếu hạ tầng có câu chuyện tăng trưởng thực tế trong bối cảnh thị trường biến động.
-  - Hành động: Chú ý giải ngân khi có nhịp rung lắc kỹ thuật.
-- Mã: **MBB**
-  - Động lực (FA): Được cấp phép thành lập ngân hàng thành viên tại VIFC, củng cố chiến lược mở rộng quy mô quốc tế.
-  - Nhận định dòng tiền: Tin tức mang tính bổ trợ dài hạn, giúp cải thiện tâm lý nhà đầu tư đối với cổ phiếu nhóm ngân hàng quốc doanh/tư nhân quy mô lớn.
-  - Hành động: Tiếp tục quan sát.
-- Mã: **NLG**
-  - Động lực (FA): Vốn hóa giảm sâu dưới áp lực bán tháo diện rộng.
-  - Nhận định dòng tiền: Áp lực margin vẫn đang rất căng thẳng; tín hiệu dòng tiền hiện tại đang tiêu cực.
-  - Hành động: Rủi ro vi phạm kịch bản, ưu tiên quản trị rủi ro, chưa vội bắt đáy.
+- **Mã:** SHB
+- **Động lực (FA):** Cổ phiếu phát hành thêm chính thức được giao dịch từ 30/12 và cổ tức tiền mặt chi trả sau đó 1 tuần.
+- **Nhận định dòng tiền:** Gia tăng tính thanh khoản và củng cố tâm lý cổ đông, hỗ trợ xu hướng hồi phục ngắn hạn.
+- **Hành động:** Chú ý giải ngân nếu có nhịp rung lắc kỹ thuật trong phiên.
 
-🔄 3. Cảnh báo Tái cơ cấu (EIB, BSR):
-- Hiện tại chưa có dữ liệu biến động đột biến liên quan trực tiếp đến EIB và BSR trong chu kỳ tin tức này. Tiếp tục duy trì vị thế quan sát theo kế hoạch quản trị rủi ro đã thiết lập trước đó.
+- **Mã:** NVL
+- **Động lực (FA):** Công ty liên quan đến ông Bùi Thành Nhơn tiếp tục bị bán giải chấp.
+- **Nhận định dòng tiền:** Áp lực cung kỹ thuật lớn, tạo tâm lý hoang mang, dòng tiền thông minh sẽ đứng ngoài quan sát vùng đáy này.
+- **Hành động:** Rủi ro vi phạm kịch bản, hạn chế bắt đáy.
+
+- **Mã:** AGG
+- **Động lực (FA):** Chuỗi 19 phiên giảm điểm liên tiếp.
+- **Nhận định dòng tiền:** Trạng thái "quá bán" nhưng thiếu dòng tiền nâng đỡ, áp lực bán tháo vẫn duy trì.
+- **Hành động:** Rủi ro vi phạm kịch bản, cần chờ đợi tín hiệu đảo chiều khối lượng trước khi xem xét.
