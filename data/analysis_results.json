@@ -1,5 +1,202 @@
 ﻿[
   {
+    "Title": "Anti-Graft Crackdown Pushes Vietnam’s Fearful Bureaucrats to 'Do Nothing’ - Bloomberg.com",
+    "Source": "Reuters/Bloomberg Vĩ mô",
+    "Link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWmdDUnlrYXFXLUNJQW93bzZLVWJXNGp6RXZWeThhcnlVRFRpNGRwSGMtcVhFaUI4b0o4b01EZHRuUU9qZXdSM0hPWERYZ0hMM192OWFYWk9nV0x6TlVoZzZuZzR4d0Q3WFNGSGdLWGtXV1NtLWhEWGQ3Q3pWWG1wUVR1Mk04ZFRvU1d4YS1JVnNoM2NSV3VfUjdqZWJ6aFdYRnk0TGxuMkVzUWtxWkVJcHJoNA?oc=5",
+    "PubDate": "Tue, 21 Feb 2023 08:00:00 GMT",
+    "Sentiment": "Tiêu cực",
+    "ImpactScore": -6,
+    "MarketImpact": "Tâm lý sợ sai khiến thủ tục hành chính bị đình trệ, làm chậm tiến độ cấp phép dự án BĐS và giải ngân đầu tư công, gây áp lực lên tăng trưởng doanh nghiệp.",
+    "TapeReaderNote": "Tín hiệu: Tiêu cực. Tâm lý 'sợ sai' làm đình trệ thủ tục hành chính, gây tắc nghẽn giải ngân đầu tư công và pháp lý dự án BĐS. Dòng tiền cần thận trọng với các mã có đòn bẩy cao.",
+    "Relevance": "Cao",
+    "AffectedTickers": [
+      {
+        "Ticker": "NVL",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Tiến độ pháp lý dự án bị đình trệ làm trầm trọng thêm áp lực thanh khoản."
+      },
+      {
+        "Ticker": "PDR",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Khó khăn trong việc hoàn thiện thủ tục pháp lý dự án ảnh hưởng đến tiến độ bán hàng."
+      },
+      {
+        "Ticker": "VCG",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Tiến độ giải ngân đầu tư công chậm lại do tâm lý e ngại của các cơ quan quản lý."
+      },
+      {
+        "Ticker": "HHV",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Tương tự VCG, các dự án hạ tầng chịu rủi ro chậm tiến độ do thủ tục hành chính."
+      },
+      {
+        "Ticker": "DIG",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Rủi ro pháp lý dự án kéo dài làm giảm kỳ vọng tăng trưởng ngắn hạn."
+      }
+    ],
+    "AnalyzedAt": "2026-12-27 05:12:37"
+  },
+  {
+    "Title": "Vietnam Trade Surplus Shrinks as Imports, Exports Miss Estimates - Bloomberg.com",
+    "Source": "Reuters/Bloomberg Vĩ mô",
+    "Link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObUpKSWQ3WS1fTlppTkpCM0xrMjRqRGxENldZNWJRMElaT3dHNk5wbkJ6U1RYSXFjNXpJNUF2Z0xSbkdyd2huUURoaEZGZWZ1RnQ1UFY4VGlMM3JfU1p3UG5UMUlOMUlmaFhvN1dwNnVRLXp2a2o2bl9JM3JiX3FDa2NvakdQcWxLVW9nNXdCSUN3c0RDaUM5b2FscF84UzUtaExfV2Q0eGlObjVwZ1pvNnhnMVI?oc=5",
+    "PubDate": "Wed, 05 Nov 2025 08:00:00 GMT",
+    "Sentiment": "Tiêu cực",
+    "ImpactScore": -2,
+    "MarketImpact": "Xuất nhập khẩu tăng trưởng chậm lại phản ánh nhu cầu toàn cầu suy yếu, gây áp lực lên nhóm vận tải biển và các doanh nghiệp sản xuất định hướng xuất khẩu.",
+    "TapeReaderNote": "Tín hiệu: Tiêu cực - Nhóm Xuất khẩu & Logistics. Kim ngạch suy giảm gây áp lực lên sản lượng vận tải và đơn hàng sản xuất. Dòng tiền ngắn hạn thận trọng với GMD, HAH, VHC, TNG.",
+    "Relevance": "Trung bình",
+    "AffectedTickers": [
+      {
+        "Ticker": "GMD",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Sản lượng hàng hóa qua cảng chịu áp lực trực tiếp từ đà suy giảm của kim ngạch xuất nhập khẩu."
+      },
+      {
+        "Ticker": "HAH",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Nhu cầu vận tải biển suy yếu làm giảm giá cước và khối lượng vận chuyển hàng hóa xuất khẩu."
+      },
+      {
+        "Ticker": "VHC",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Xuất khẩu chậm lại ảnh hưởng trực tiếp đến doanh thu và biên lợi nhuận của các doanh nghiệp thủy sản."
+      },
+      {
+        "Ticker": "TNG",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Đơn hàng xuất khẩu dệt may đối mặt với rủi ro tăng trưởng thấp khi nhu cầu thị trường quốc tế suy giảm."
+      }
+    ],
+    "AnalyzedAt": "2026-12-27 05:12:22"
+  },
+  {
+    "Title": "Vietnam Party Chief Vows Renewed Push on Economic Growth - Bloomberg.com",
+    "Source": "Reuters/Bloomberg Vĩ mô",
+    "Link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXlQbURhQTNQYjZlcXNlcVJmV3Zfck1JWEw4dDkzVEhabFFBb01FeHRjcmhxeXVNWFc4WUxEQjMtcGFfUXZEV0luYklmY0xSYnY0RjdvWEpCNmJEcml6UDJnMWVteXgxbEJ6VUsxRVB4R0ExV1FyZWZWcUV5TW5GTWNzRHd2cndMM3JGeEV6U0wycF9NdEtlYTVSQlluVkY2ejVyVTNUcmtzYTY5VUpkTUF1YmtTQQ?oc=5",
+    "PubDate": "Sun, 31 Jan 2021 08:00:00 GMT",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 3,
+    "MarketImpact": "Cam kết thúc đẩy tăng trưởng kinh tế tạo tâm lý lạc quan cho thị trường, thúc đẩy giải ngân đầu tư công và thu hút dòng vốn FDI, hỗ trợ nhóm cổ phiếu hạ tầng và khu công nghiệp.",
+    "TapeReaderNote": "Tín hiệu: Trung lập. Tin tức mang tính định hướng chính trị vĩ mô, thiếu lộ trình cụ thể. Dòng tiền chưa phản ứng ngay. Cần quan sát thêm giải ngân thực tế.",
+    "Relevance": "Cao",
+    "AffectedTickers": [
+      {
+        "Ticker": "KBC",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Hưởng lợi trực tiếp từ chính sách thúc đẩy tăng trưởng kinh tế và thu hút FDI."
+      },
+      {
+        "Ticker": "GVR",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Quỹ đất lớn sẵn sàng cho phát triển khu công nghiệp theo định hướng tăng trưởng kinh tế."
+      },
+      {
+        "Ticker": "VCG",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Đầu tàu trong các dự án đầu tư công trọng điểm quốc gia."
+      }
+    ],
+    "AnalyzedAt": "2026-12-27 05:12:07"
+  },
+  {
+    "Title": "Dữ liệu giao dịch Cổ đông lớn & Nội bộ - BID123004 - CafeF",
+    "Source": "CafeF qua Google News",
+    "Link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5iVURlNW5WRTZYZXFpY0MzSk1UV05QNHkzbDJqSGtwQ0RTZ3ZnME5YU0o1VWh2LUMya0Nmd2ZBY0NXUUFWdzRmcmpRUEtnLWNXa05kVUZCUmxZQnR4aEx6YVB4S19FWERiODBrUXRsdFhqS0k?oc=5",
+    "PubDate": "Sat, 26 Dec 2026 21:56:15 GMT",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Đây là thông tin tổng hợp dữ liệu giao dịch định kỳ, không phải là tin tức sự kiện có tác động trực tiếp đến hoạt động kinh doanh hay thay đổi xu hướng dòng tiền của doanh nghiệp.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - Không có mã hưởng lợi. Dữ liệu giao dịch định kỳ không mang tính chất đột biến, không tác động đến cung cầu ngắn hạn trên thị trường.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-27 05:11:55"
+  },
+  {
+    "Title": "Masan đón nhận Huân chương Lao động hạng Nhất nhân dịp 30 năm thành lập",
+    "Source": "Tuổi Trẻ Kinh Doanh",
+    "Link": "https://tuoitre.vn/masan-don-nhan-huan-chuong-lao-dong-hang-nhat-nhan-dip-30-nam-thanh-lap-100261226153748803.htm",
+    "PubDate": "12/26/2026 5:30:00 PM",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Đây là thông tin mang tính chất vinh danh, kỷ niệm thành lập doanh nghiệp, không tác động trực tiếp đến kết quả kinh doanh hay dòng tiền của cổ phiếu.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - MSN. Tin tức mang tính chất sự kiện kỷ niệm, không thay đổi cấu trúc tài chính hay kỳ vọng lợi nhuận. Dòng tiền thông minh sẽ không phản ứng với thông tin này.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-27 05:11:46"
+  },
+  {
+    "Title": "Đừng để hạt cà phê Việt mãi làm giàu cho thương hiệu ngoại",
+    "Source": "Tuổi Trẻ Kinh Doanh",
+    "Link": "https://tuoitre.vn/dung-de-hat-ca-phe-viet-mai-lam-giau-cho-thuong-hieu-ngoai-100261226152104801.htm",
+    "PubDate": "12/26/2026 5:31:00 PM",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Bài viết mang tính chất định hướng chính sách và quan điểm kinh tế vĩ mô về chuỗi giá trị nông sản, không có tác động trực tiếp đến kết quả kinh doanh của các doanh nghiệp niêm yết trên sàn chứng khoán.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - Nhóm Nông nghiệp. Bài viết mang tính định hướng vĩ mô, thiếu thông tin cụ thể về thay đổi biên lợi nhuận doanh nghiệp. Không tác động đến dòng tiền ngắn hạn.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-27 05:11:37"
+  },
+  {
+    "Title": "Nhiều áp lực tài chính quanh hệ sinh thái Novaland",
+    "Source": "Tuổi Trẻ Kinh Doanh",
+    "Link": "https://tuoitre.vn/nhieu-ap-luc-tai-chinh-quanh-he-sinh-thai-novaland-100261226161620747.htm",
+    "PubDate": "12/26/2026 5:40:00 PM",
+    "Sentiment": "Tiêu cực",
+    "ImpactScore": -8,
+    "MarketImpact": "Áp lực tài chính kéo dài tại hệ sinh thái Novaland làm gia tăng rủi ro nợ xấu, ảnh hưởng tiêu cực đến tâm lý nhà đầu tư đối với nhóm cổ phiếu bất động sản có đòn bẩy cao.",
+    "TapeReaderNote": "Tín hiệu: Tiêu cực - Nhóm BĐS. Áp lực nợ tại NVL gây rủi ro hệ thống, làm suy yếu dòng tiền đầu cơ. Cần thận trọng với các mã có đòn bẩy tài chính cao.",
+    "Relevance": "Cao",
+    "AffectedTickers": [
+      {
+        "Ticker": "NVL",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Áp lực tài chính trực tiếp làm giảm niềm tin của nhà đầu tư và gây khó khăn cho việc tái cấu trúc nợ."
+      }
+    ],
+    "AnalyzedAt": "2026-12-27 05:11:23"
+  },
+  {
+    "Title": "Thuế Hà Nội lưu ý hạn chót nộp hồ sơ đề nghị tính lại tiền sử dụng đất",
+    "Source": "VietnamNet Kinh Doanh",
+    "Link": "https://vietnamnet.vn/thue-ha-noi-luu-y-han-chot-de-nghi-tinh-lai-tien-su-dung-dat-2588626.html",
+    "PubDate": "Sat, 26 Dec 2026 08:33:37 +0700",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Đây là thông tin hành chính về thủ tục hành chính thuế, không thay đổi bản chất chi phí sử dụng đất hay biên lợi nhuận của các doanh nghiệp bất động sản niêm yết.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - Nhóm BĐS. Đây là thủ tục hành chính định kỳ, không tác động đến dòng tiền hay định giá doanh nghiệp. Không có phản ứng giá trên thị trường.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-27 05:11:12"
+  },
+  {
+    "Title": "Giá xăng dầu hôm nay 26/12: Thế giới đứng yên, dầu diesel vượt 22.000 đồng/lít",
+    "Source": "VietnamNet Kinh Doanh",
+    "Link": "https://vietnamnet.vn/gia-xang-dau-hom-nay-26-12-dau-diesel-vuot-22-000-dong-lit-2588650.html",
+    "PubDate": "Sat, 26 Dec 2026 08:52:52 +0700",
+    "Sentiment": "Tiêu cực",
+    "ImpactScore": -3,
+    "MarketImpact": "Giá dầu diesel tăng cao làm tăng chi phí vận hành, logistics và nguyên liệu đầu vào cho các doanh nghiệp vận tải, sản xuất, gây áp lực lên biên lợi nhuận.",
+    "TapeReaderNote": "Tín hiệu: Tiêu cực. Giá dầu diesel tăng gây áp lực trực tiếp lên chi phí vận hành nhóm Logistics và Vận tải. Dòng tiền có xu hướng thận trọng với biên lợi nhuận ngắn hạn.",
+    "Relevance": "Cao",
+    "AffectedTickers": [
+      {
+        "Ticker": "GMD",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Chi phí vận hành đội tàu và xe vận tải tăng, ảnh hưởng trực tiếp đến biên lợi nhuận gộp."
+      },
+      {
+        "Ticker": "HAH",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Chi phí nhiên liệu chiếm tỷ trọng lớn trong giá vốn, giá dầu tăng gây áp lực lên lợi nhuận."
+      }
+    ],
+    "AnalyzedAt": "2026-12-27 05:10:59"
+  },
+  {
     "Title": "Tangled Vietnam Supply Chain Highlights Threat to Global Economy - Bloomberg.com",
     "Source": "Reuters/Bloomberg Vĩ mô",
     "Link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd0tlTkllWFh0eVdCYVBUamxSTm9Kc09PcXl5SWZIbmFUdkdyRXY5X0oyTW0xelJUSlBEQklwLTRhNi0xdkhSQ0h1RkVMY2JMT1ZQYzhZeHpFdkY0SUk2S251SUZpZ25rUHE2cGxQRzZJckgzeFcxSk1ZVU9zcmF6aEJmdFFsQ1NEYWNEZzdWY3Fzb3dtaHQ4UnJEZUNkT0tYbzZjM3ByOEFkMHJ0a3RoUlc0bERkQQ?oc=5",
@@ -17827,167 +18024,5 @@
     "Relevance": "Cao",
     "AffectedTickers": [],
     "AnalyzedAt": "2026-11-29 03:32:37"
-  },
-  {
-    "Title": "Five takeaways from Trump's new tariffs - Reuters",
-    "Source": "Reuters/Bloomberg Vĩ mô",
-    "Link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdVdRWHdFWmhsVnBsWXd0RE5sdWtTTDlJN2lXSkxLTnhWVk5nR0RRSkN6cHVZV0pKZ2ozcWM3dUxCNVZUWDdENUpBOENveTROOUxudGpHNlk1Ny1jeTZSLTdINmdlWTJLVm9HWXZ2UU9RbGFaLV90UkFBZl9TLTByblUtMVQ0UTlO?oc=5",
-    "PubDate": "Thu, 26 Nov 2026 13:04:00 GMT",
-    "Sentiment": "Tiêu cực",
-    "ImpactScore": -5,
-    "MarketImpact": "Chính sách thuế quan mới của Mỹ gây áp lực lên chuỗi cung ứng toàn cầu, làm tăng rủi ro cho các doanh nghiệp xuất khẩu Việt Nam sang thị trường Mỹ do hàng rào thương mại và chi phí logistics tăng cao.",
-    "TapeReaderNote": "Tín hiệu: Tiêu cực - Nhóm Xuất khẩu (Dệt may, Thủy sản). Thuế quan mới làm tăng rủi ro biên lợi nhuận và chi phí vận chuyển. Dòng tiền sẽ thận trọng với các mã xuất khẩu chủ lực sang Mỹ.",
-    "Relevance": "Cao",
-    "AffectedTickers": [
-      {
-        "Ticker": "TNG",
-        "ImpactType": "Tiêu cực",
-        "Reasoning": "Doanh nghiệp dệt may xuất khẩu lớn sang Mỹ chịu rủi ro trực tiếp từ hàng rào thuế quan mới."
-      },
-      {
-        "Ticker": "VHC",
-        "ImpactType": "Tiêu cực",
-        "Reasoning": "Thị trường Mỹ chiếm tỷ trọng lớn, thuế quan mới có thể làm giảm sức cạnh tranh của sản phẩm thủy sản."
-      },
-      {
-        "Ticker": "GMD",
-        "ImpactType": "Tiêu cực",
-        "Reasoning": "Rủi ro sụt giảm sản lượng hàng hóa xuất khẩu qua cảng do các biện pháp bảo hộ thương mại."
-      }
-    ],
-    "AnalyzedAt": "2026-11-28 19:40:26"
-  },
-  {
-    "Title": "Chứng khoán tuần qua: Thị trường rung lắc mạnh, cổ phiếu DCL “lao dốc” thẳng đứng - CafeF",
-    "Source": "CafeF qua Google News",
-    "Link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ1UwQkM0a24zbUEta2VoUlZfZ1hLNHFGSGg2RFZzRHBxLTVkUXhZS05NMVAzaHh5RmJlWVFzZ3p2UENRV0IwVGVUM01NQkNJWHg5VUdqb1ltTF9NTkF6TTNqeXcxaUlPREs4RjA1LXhHb3E2WGx1T2lwcmtwUFh1YkJ1V25MNnM4NTBDLWs2S0lIUFBsc3A3MjZrOTlXUHUxbVNVellidFlSUkdLdFg2MDJsVldKUHhP?oc=5",
-    "PubDate": "Sat, 28 Nov 2026 10:56:00 GMT",
-    "Sentiment": "Tiêu cực",
-    "ImpactScore": -2,
-    "MarketImpact": "Tin tức phản ánh biến động giá của một mã cổ phiếu cụ thể (DCL) và tâm lý thị trường chung đang rung lắc, không mang tính chất thay đổi vĩ mô hay ngành.",
-    "TapeReaderNote": "Tín hiệu: Tiêu cực - DCL. Cổ phiếu DCL lao dốc phản ánh áp lực bán kỹ thuật hoặc tin tức nội bộ. Dòng tiền thông minh sẽ tránh xa các mã có biến động giá bất thường và thanh khoản kém.",
-    "Relevance": "Trung bình",
-    "AffectedTickers": [
-      {
-        "Ticker": "DCL",
-        "ImpactType": "Tiêu cực",
-        "Reasoning": "Giá cổ phiếu lao dốc mạnh cho thấy áp lực bán tháo hoặc phản ứng tiêu cực từ thị trường đối với mã này."
-      }
-    ],
-    "AnalyzedAt": "2026-11-28 19:35:58"
-  },
-  {
-    "Title": "Cổ đông lớn nắm 54,06% vốn Chứng khoán Thành Công muốn bán ra cổ phiếu - CafeF",
-    "Source": "CafeF qua Google News",
-    "Link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ2FpLUZyN2NsN1lBdnJZamRTY3hfTTU1NWdXYW5qVW5LeXM3WlNVSVJ6dkdySFBTSEpJRXJmV09URUxKVDZ6QTN4dEtlRlp2N1RGNkpaY0FtNTY1TFlrQ25QYlgwQThpS0RWUnRfSmVRUzVoVDk5NXBVTk9OV0x1dEVNX0tDM0tlcnZ0bnNHX0RFdjlqUUdJb1R4UUVIbUpYWXhPOWdxOHpJWkdI?oc=5",
-    "PubDate": "Sat, 28 Nov 2026 10:56:00 GMT",
-    "Sentiment": "Tiêu cực",
-    "ImpactScore": -7,
-    "MarketImpact": "Việc cổ đông lớn thoái vốn quy mô lớn tạo áp lực cung đột biến trên thị trường, gây tâm lý lo ngại về sự thay đổi cơ cấu cổ đông và định hướng chiến lược của doanh nghiệp.",
-    "TapeReaderNote": "Tín hiệu: Tiêu cực - TCI. Cổ đông chi phối thoái vốn gây áp lực cung đột biến. Rủi ro thay đổi cấu trúc quản trị, dòng tiền cần tránh bắt đáy cho đến khi có bên mua lại khối lượng lớn.",
-    "Relevance": "Cao",
-    "AffectedTickers": [
-      {
-        "Ticker": "TCI",
-        "ImpactType": "Tiêu cực",
-        "Reasoning": "Áp lực bán từ cổ đông lớn nắm giữ tỷ lệ chi phối gây rủi ro giảm giá ngắn hạn do dư cung."
-      }
-    ],
-    "AnalyzedAt": "2026-11-28 19:35:43"
-  },
-  {
-    "Title": "Cổ phiếu lao dốc mạnh, Chủ tịch DIC Corp xoay xở 'hãm phanh' - CafeF",
-    "Source": "CafeF qua Google News",
-    "Link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN0pGcklOcGh6QThGbTloYVZJZUhWQkJmVW1rcUlacENlSnRESGVQMEZ6OVhHQzQ2dFItcS1DOS12aW9nRkRRSHhyXzVpeDNZcVZjbWIwbjJfMzFjR1hadE5kUHdyTTVRMW4xYmszdk5VVDNrNVZqZ0h4cl9wZmRqYjM2SFRXbmJFWlZCUzhKc0s2NGdaMEZ3WWVtbUJhUQ?oc=5",
-    "PubDate": "Sat, 28 Nov 2026 03:38:00 GMT",
-    "Sentiment": "Tiêu cực",
-    "ImpactScore": -5,
-    "MarketImpact": "Việc lãnh đạo phải can thiệp mua vào hoặc trấn an cổ đông khi giá cổ phiếu lao dốc cho thấy áp lực bán giải chấp hoặc thiếu hụt niềm tin từ dòng tiền lớn, gây rủi ro tâm lý tiêu cực lan tỏa trong nhóm BĐS đầu cơ.",
-    "TapeReaderNote": "Tín hiệu: Tiêu cực - DIG. Áp lực bán giải chấp và tâm lý yếu khiến dòng tiền thông minh rút lui. Cần quan sát vùng hỗ trợ cứng, tránh bắt dao rơi khi chưa có tín hiệu cân bằng.",
-    "Relevance": "Cao",
-    "AffectedTickers": [
-      {
-        "Ticker": "DIG",
-        "ImpactType": "Tiêu cực",
-        "Reasoning": "Áp lực bán tháo và rủi ro giải chấp margin đè nặng lên giá cổ phiếu, gây tâm lý tiêu cực cho nhà đầu tư ngắn hạn."
-      }
-    ],
-    "AnalyzedAt": "2026-11-28 19:35:26"
-  },
-  {
-    "Title": "Quét VNPAY-QR, săn ưu đãi đến 1 triệu đồng dịp cuối năm",
-    "Source": "Tuổi Trẻ Kinh Doanh",
-    "Link": "https://tuoitre.vn/quet-vnpay-qr-san-uu-dai-den-1-trieu-dong-dip-cuoi-nam-100261128160834609.htm",
-    "PubDate": "11/28/2026 5:00:00 PM",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 0,
-    "MarketImpact": "Đây là chương trình khuyến mãi kích cầu tiêu dùng thông thường của đơn vị trung gian thanh toán, không tác động trực tiếp đến kết quả kinh doanh của các doanh nghiệp niêm yết trên sàn chứng khoán.",
-    "TapeReaderNote": "Tín hiệu: Trung lập - Nhóm Bán lẻ. Chương trình khuyến mãi thanh toán không tạo đột biến doanh thu cho các mã bán lẻ niêm yết. Dòng tiền không phản ứng với tin tức này.",
-    "Relevance": "Thấp",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-11-28 19:35:16"
-  },
-  {
-    "Title": "Tái định vị cà phê Robusta từ gốc",
-    "Source": "Tuổi Trẻ Kinh Doanh",
-    "Link": "https://tuoitre.vn/tai-dinh-vi-ca-phe-robusta-tu-goc-100261126143833923.htm",
-    "PubDate": "11/28/2026 5:04:00 PM",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 1,
-    "MarketImpact": "Việc nâng cao giá trị thương hiệu và chất lượng cà phê Robusta giúp cải thiện biên lợi nhuận xuất khẩu, tăng vị thế cạnh tranh của nông sản Việt Nam trên thị trường quốc tế.",
-    "TapeReaderNote": "Tín hiệu: Trung lập. Tin tức mang tính định hướng vĩ mô, thiếu tác động trực tiếp đến dòng tiền ngắn hạn. Cần theo dõi thêm các báo cáo tài chính cụ thể từ doanh nghiệp.",
-    "Relevance": "Trung bình",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-11-28 19:34:42"
-  },
-  {
-    "Title": "Thưởng Tết ở 'thủ phủ' công nghiệp phía Bắc: cao nhất hơn 560 triệu đồng",
-    "Source": "Tuổi Trẻ Kinh Doanh",
-    "Link": "https://tuoitre.vn/thuong-tet-o-thu-phu-cong-nghiep-phia-bac-cao-nhat-hon-560-trieu-dong-100261128150032552.htm",
-    "PubDate": "11/28/2026 5:24:00 PM",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 0,
-    "MarketImpact": "Thông tin về mức thưởng Tết mang tính chất an sinh xã hội và tình hình nhân sự tại các khu công nghiệp, không tác động trực tiếp đến biên lợi nhuận hay hoạt động kinh doanh của các doanh nghiệp niêm yết.",
-    "TapeReaderNote": "Tín hiệu: Trung lập - Không tác động ngành. Đây là thông tin phúc lợi xã hội, không ảnh hưởng đến dòng tiền hay định giá doanh nghiệp trên sàn chứng khoán. Bỏ qua.",
-    "Relevance": "Thấp",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-11-28 19:34:33"
-  },
-  {
-    "Title": "Đưa nông sản vùng cao xuống núi bằng thiết bị bay không người lái",
-    "Source": "VietnamNet Kinh Doanh",
-    "Link": "https://vietnamnet.vn/dua-nong-san-vung-cao-xuong-nui-bang-thiet-bi-bay-khong-nguoi-lai-2578484.html",
-    "PubDate": "Sat, 28 Nov 2026 19:00:00 +0700",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 0,
-    "MarketImpact": "Đây là thông tin về ứng dụng công nghệ trong logistics nông nghiệp quy mô nhỏ, chưa có tác động đáng kể đến doanh thu hay biên lợi nhuận của các doanh nghiệp niêm yết trên sàn chứng khoán.",
-    "TapeReaderNote": "Tín hiệu: Trung lập - Nhóm Logistics/Nông nghiệp. Ứng dụng công nghệ quy mô nhỏ, chưa tạo ra thay đổi đột biến về dòng tiền hay biên lợi nhuận cho các doanh nghiệp niêm yết. Bỏ qua tác động ngắn hạn.",
-    "Relevance": "Thấp",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-11-28 19:33:35"
-  },
-  {
-    "Title": "Người Mỹ chật vật săn giảm giá Black Friday",
-    "Source": "VnExpress Kinh Doanh",
-    "Link": "https://vnexpress.net/nguoi-my-chat-vat-san-giam-gia-black-friday-5149928.html",
-    "PubDate": "Sat, 28 Nov 2026 11:23:29 +0700",
-    "Sentiment": "Tiêu cực",
-    "ImpactScore": -3,
-    "MarketImpact": "Sức mua tại Mỹ suy yếu trong mùa mua sắm cao điểm phản ánh rủi ro suy thoái tiêu dùng, gây áp lực lên các doanh nghiệp xuất khẩu Việt Nam sang thị trường này.",
-    "TapeReaderNote": "Tín hiệu: Tiêu cực - Nhóm Dệt may, Thủy sản. Sức mua Mỹ yếu làm giảm đơn hàng xuất khẩu cuối năm. Dòng tiền sẽ thận trọng với các mã phụ thuộc thị trường Mỹ như TNG, VHC.",
-    "Relevance": "Trung bình",
-    "AffectedTickers": [
-      {
-        "Ticker": "TNG",
-        "ImpactType": "Tiêu cực",
-        "Reasoning": "Sức mua tại Mỹ yếu trực tiếp ảnh hưởng đến đơn hàng dệt may xuất khẩu của doanh nghiệp."
-      },
-      {
-        "Ticker": "VHC",
-        "ImpactType": "Tiêu cực",
-        "Reasoning": "Thị trường Mỹ là trọng điểm xuất khẩu, nhu cầu tiêu dùng giảm gây áp lực lên sản lượng tiêu thụ."
-      }
-    ],
-    "AnalyzedAt": "2026-11-28 19:33:20"
   }
 ]
