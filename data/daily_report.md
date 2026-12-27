@@ -1,23 +1,29 @@
-﻿🚨 **FLASH NOTE - CẬP NHẬT 15 PHÚT**
-⏱ **Thời gian:** 27/12/2026 - 08:45
+﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
+⏱ Thời gian: 14:45
 
-⚡ **1. Xung lực Vĩ mô & Ngành:**
-- **Nghịch lý tăng trưởng:** Trong khi cam kết chính trị về thúc đẩy tăng trưởng kinh tế tạo kỳ vọng cho nhóm Khu công nghiệp và Hạ tầng, báo cáo từ Bloomberg chỉ ra rủi ro "tâm lý sợ sai" làm đình trệ thủ tục hành chính và số liệu xuất nhập khẩu suy yếu -> **Đánh giá: Trung lập (Xung đột giữa kỳ vọng chính sách và thực thi)** -> Dòng tiền sẽ phân hóa mạnh, ưu tiên các doanh nghiệp có dự án "sạch" pháp lý thay vì nhóm phụ thuộc vào tiến độ cấp phép mới.
+⚡ 1. Xung lực Vĩ mô & Ngành:
+- Hai ngân hàng đầu tiên được cấp phép hoạt động tại trung tâm tài chính quốc tế -> **Tích cực** -> Dòng tiền dự kiến sẽ tập trung vào nhóm **Ngân hàng (Top-tier, vốn hóa lớn)**.
+- Đề xuất lộ trình tăng tỷ lệ tái chế bắt buộc -> **Tích cực** -> Dòng tiền hướng vào nhóm **Sản xuất bao bì/Nhựa (AAA)**.
+- Kiến nghị thúc đẩy dự án APEC 2027 và sân bay Long Thành -> **Tích cực** -> Dòng tiền hướng vào nhóm **Hạ tầng giao thông, Hàng không (HHV, VJC)**.
 
-🎯 **2. Hợp lưu Tín hiệu Cổ phiếu:**
+🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
+- **Mã: VCB, TCB**
+    - Động lực (FA): Được cấp phép hoạt động tại trung tâm tài chính, mở rộng dịch vụ tài chính cao cấp.
+    - Nhận định dòng tiền: Kỳ vọng thu hút dòng vốn ngoại và cải thiện định giá P/B khi vị thế dẫn đầu được củng cố.
+    - Hành động: Chú ý giải ngân tại các nhịp rung lắc.
+- **Mã: AAA**
+    - Động lực (FA): Lộ trình tăng tỷ lệ tái chế bắt buộc tạo "rào cản gia nhập" có lợi cho doanh nghiệp có công nghệ xử lý sẵn có.
+    - Nhận định dòng tiền: Có khả năng dẫn dắt nhóm ngành nhờ câu chuyện tăng trưởng bền vững (ESG).
+    - Hành động: Chú ý giải ngân.
+- **Mã: HHV, VJC**
+    - Động lực (FA): Đẩy nhanh tiến độ dự án trọng điểm quốc gia (Long Thành, APEC 2027).
+    - Nhận định dòng tiền: Hợp lưu tin tức tích cực với kỳ vọng backlog giai đoạn 2027.
+    - Hành động: Tiếp tục quan sát chờ điểm bùng nổ khối lượng.
 - **Mã: NVL**
-    - **Động lực (FA):** Doanh nghiệp mua lại 11.000 tỷ đồng trái phiếu trước hạn, đối nghịch với rủi ro pháp lý dự án kéo dài do tâm lý "sợ sai" của cán bộ.
-    - **Nhận định dòng tiền:** Hành động mua lại trái phiếu giúp giảm áp lực tài chính ngắn hạn, nhưng rủi ro pháp lý vẫn là rào cản lớn đối với đà tăng trưởng bền vững.
-    - **Hành động:** Quan sát vùng hỗ trợ kỹ thuật; thận trọng với các nhịp tăng giá không đi kèm thanh khoản xác nhận từ khối ngoại.
-- **Mã: VJC**
-    - **Động lực (FA):** Kiến nghị đẩy nhanh tiến độ dự án APEC 2027 và sân bay Long Thành.
-    - **Nhận định dòng tiền:** Hưởng lợi trực tiếp từ kỳ vọng gia tăng lưu lượng hành khách. Dòng tiền có xu hướng tích lũy theo tin tức đầu tư công.
-    - **Hành động:** Chú ý giải ngân khi có nhịp điều chỉnh trong phiên.
-- **Mã: HHV**
-    - **Động lực (FA):** Hợp lưu tích cực từ dự án hạ tầng quốc gia (APEC 2027) nhưng chịu áp lực tiêu cực từ rủi ro chậm giải ngân chung của ngành.
-    - **Nhận định dòng tiền:** Cổ phiếu nhạy sóng, dòng tiền sẽ biến động mạnh theo tiến độ thực tế của các gói thầu.
-    - **Hành động:** Tiếp tục quan sát, rủi ro vi phạm kịch bản nếu giải ngân đầu tư công toàn ngành tiếp tục đi ngang.
+    - Động lực (FA): Mua lại 11.000 tỷ đồng trái phiếu trước hạn.
+    - Nhận định dòng tiền: Giảm rủi ro hệ thống, cải thiện tâm lý thị trường ngắn hạn.
+    - Hành động: Tiếp tục quan sát mức độ phản ứng với ngưỡng kháng cự gần nhất.
 
-🔄 **3. Cảnh báo Tái cơ cấu (Mã mục tiêu trung hạn):**
+🔄 3. Cảnh báo Tái cơ cấu:
 - **Mã: BSR**
-    - **Nhận định:** Dữ liệu cho thấy giá xăng dầu trong nước tăng giúp cải thiện biên lợi nhuận và giá trị tồn kho. Mặc dù đã đi qua điểm rơi kỳ vọng tháng 3/2026, nhưng với bối cảnh giá dầu hiện tại, vị thế này cần được **duy trì nhưng nâng mức chặn lãi (trailing stop)**. Đánh giá lại vào cuối quý I/2027 dựa trên báo cáo tài chính kiểm toán năm.
+    - Nhận định: Giá xăng dầu tăng giúp cải thiện biên lợi nhuận lọc dầu trong ngắn hạn. Tuy nhiên, do đã qua thời điểm rơi kỳ vọng (tháng 3/2026), dữ liệu này là cơ hội để tối ưu hóa giá vốn hoặc thực hiện chốt lời kỹ thuật để dịch chuyển dòng tiền sang nhóm Hạ tầng/Ngân hàng đang có kỳ vọng chính sách mới rõ rệt hơn.

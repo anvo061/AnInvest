@@ -1,5 +1,119 @@
 ﻿[
   {
+    "Title": "Chương Dương Corp dự kiến huy động gần 739 tỷ đồng từ trái phiếu chuyển đổi - CafeF",
+    "Source": "CafeF qua Google News",
+    "Link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0RoZEVyT29Ja0h3V1psY1RWMHBCSE1kT2JXSkVhYkotZUJtLURjSHlKZnNwZ1JaMW14NkpWUE52NWFfaVVYajdVZ2Fta0dNb21PSG1CUXlJUDVScVpZS3JfMXBkNHFVOGtfUTh0RVNYMzBTYUtjLXB5YnA5bS1TR01mckcwanFTSGdIMUVQb2dTQWh3M2tMMlUzNl9LUjlBTFZoak9vd2JuMDM4bC1OTFZyV1J2UQ?oc=5",
+    "PubDate": "Sun, 27 Dec 2026 03:40:00 GMT",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Việc phát hành trái phiếu chuyển đổi giúp doanh nghiệp bổ sung vốn lưu động nhưng gây áp lực pha loãng cổ phiếu trong tương lai. Tác động chủ yếu mang tính nội tại doanh nghiệp, không ảnh hưởng đến toàn ngành xây dựng.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - CDC. Huy động vốn giúp cải thiện thanh khoản ngắn hạn nhưng rủi ro pha loãng cổ phiếu hiện hữu. Dòng tiền sẽ phản ứng thận trọng, không tạo sóng ngành.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [
+      {
+        "Ticker": "CDC",
+        "ImpactType": "Trung lập",
+        "Reasoning": "Huy động vốn giúp giảm áp lực tài chính nhưng tiềm ẩn rủi ro pha loãng cổ phiếu cho cổ đông hiện hữu."
+      }
+    ],
+    "AnalyzedAt": "2026-12-27 14:32:06"
+  },
+  {
+    "Title": "Lưu ý việc cổ phiếu 'chuyển nhà' - CafeF",
+    "Source": "CafeF qua Google News",
+    "Link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UR0s3ZXZVRmlNXzBqZ0hXOGhRcXdPblZpTnpPdmNXNV9OUFM2aWFncXBwVjJXaXk1UDBMdEE3M0Y4WWRuc0Ewd1N2eGJ3Ml9aR0FBZUxiRXBZakw5OXEyMVhyTFMwM091Yzh0X1JjczZxV2lTbTkzVVhR?oc=5",
+    "PubDate": "Sun, 27 Dec 2026 02:29:00 GMT",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Thông tin về thủ tục hành chính khi cổ phiếu chuyển sàn niêm yết, không tác động trực tiếp đến kết quả kinh doanh hay dòng tiền của doanh nghiệp.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - Không nhóm ngành. Đây là thông tin thủ tục hành chính, không làm thay đổi giá trị nội tại hay xu hướng dòng tiền của bất kỳ cổ phiếu nào.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-27 14:31:57"
+  },
+  {
+    "Title": "Đề xuất lộ trình tăng tỉ lệ tái chế bắt buộc đối với nhiều nhóm sản phẩm, bao bì",
+    "Source": "Tuổi Trẻ Kinh Doanh",
+    "Link": "https://tuoitre.vn/de-xuat-lo-trinh-tang-ti-le-tai-che-bat-buoc-doi-voi-nhieu-nhom-san-pham-bao-bi-100261226142036729.htm",
+    "PubDate": "12/26/2026 3:23:00 PM",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 2,
+    "MarketImpact": "Quy định bắt buộc về tái chế thúc đẩy nhu cầu đầu tư công nghệ xử lý rác thải và bao bì thân thiện môi trường, tạo lợi thế cho các doanh nghiệp có hạ tầng tái chế và sản xuất bao bì xanh.",
+    "TapeReaderNote": "Tín hiệu: Trung lập. Quy định tái chế tăng chi phí vận hành ngắn hạn cho nhóm bao bì. Lợi ích dài hạn phụ thuộc vào năng lực chuyển đổi công nghệ của từng doanh nghiệp.",
+    "Relevance": "Cao",
+    "AffectedTickers": [
+      {
+        "Ticker": "AAA",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Doanh nghiệp đầu ngành bao bì nhựa, có lợi thế cạnh tranh nhờ sản phẩm bao bì tự hủy và công nghệ tái chế."
+      }
+    ],
+    "AnalyzedAt": "2026-12-27 14:31:43"
+  },
+  {
+    "Title": "Hành trình 10 năm hoàn thành dự án ngăn triều 10.000 tỉ đồng",
+    "Source": "Tuổi Trẻ Kinh Doanh",
+    "Link": "https://tuoitre.vn/hanh-trinh-10-nam-hoan-thanh-du-an-ngan-trieu-10000-ti-dong-100261226174936508.htm",
+    "PubDate": "12/27/2026 9:58:00 AM",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 2,
+    "MarketImpact": "Việc hoàn thành dự án giúp tháo gỡ nút thắt hạ tầng tại TP.HCM, tạo tiền đề cho các dự án bất động sản khu vực lân cận và cải thiện năng lực thi công của các nhà thầu hạ tầng.",
+    "TapeReaderNote": "Tín hiệu: Trung lập. Dự án ngăn triều 10.000 tỷ đã kéo dài nhiều năm, việc hoàn thành mang tính giải quyết tồn đọng hơn là tạo ra động lực tăng trưởng mới cho các nhà thầu.",
+    "Relevance": "Trung bình",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-27 14:31:28"
+  },
+  {
+    "Title": "Heineken Việt Nam triển khai mô hình ‘Điểm hẹn Chuẩn sao’ tại Hà Nội, TP.HCM",
+    "Source": "VietnamNet Kinh Doanh",
+    "Link": "https://vietnamnet.vn/heineken-viet-nam-trien-khai-mo-hinh-diem-hen-chuan-sao-tai-ha-noi-tp-hcm-2588908.html",
+    "PubDate": "Sun, 27 Dec 2026 08:30:00 +0700",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Đây là hoạt động marketing và quản lý kênh phân phối của doanh nghiệp tư nhân nước ngoài, không tác động trực tiếp đến kết quả kinh doanh của các doanh nghiệp niêm yết trên sàn chứng khoán Việt Nam.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - Không ảnh hưởng. Đây là chiến lược marketing thương hiệu của doanh nghiệp FDI, không tác động đến dòng tiền của các mã ngành đồ uống niêm yết như SAB hay VNM.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-27 14:31:18"
+  },
+  {
+    "Title": "Green SM tích hợp dịch vụ gọi xe trên VNeID",
+    "Source": "VnExpress Kinh Doanh",
+    "Link": "https://vnexpress.net/green-sm-tich-hop-dich-vu-goi-xe-tren-vneid-5160628.html",
+    "PubDate": "Sun, 27 Dec 2026 09:00:00 +0700",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 1,
+    "MarketImpact": "Việc tích hợp vào VNeID giúp Green SM (thuộc hệ sinh thái Vingroup) mở rộng tệp khách hàng tiềm năng, tăng độ phủ dịch vụ và củng cố vị thế trong mảng vận tải công nghệ.",
+    "TapeReaderNote": "Tín hiệu: Trung lập. Việc tích hợp VNeID là bước chuyển đổi số hành chính, không tác động trực tiếp đến biên lợi nhuận hay dòng tiền cốt lõi của VIC trong ngắn hạn. Tin tức mang tính PR hệ sinh thái.",
+    "Relevance": "Trung bình",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-27 14:31:02"
+  },
+  {
+    "Title": "Hai ngân hàng đầu tiên được cấp phép ở trung tâm tài chính",
+    "Source": "VnExpress Kinh Doanh",
+    "Link": "https://vnexpress.net/hai-ngan-hang-dau-tien-duoc-cap-phep-o-trung-tam-tai-chinh-5160651.html",
+    "PubDate": "Sun, 27 Dec 2026 11:07:31 +0700",
+    "Sentiment": "Tích cực",
+    "ImpactScore": 4,
+    "MarketImpact": "Việc cấp phép hoạt động tại trung tâm tài chính quốc tế giúp các ngân hàng mở rộng quy mô dịch vụ tài chính cao cấp, tăng khả năng cạnh tranh và thu hút dòng vốn ngoại.",
+    "TapeReaderNote": "Tín hiệu: Tích cực - Nhóm Ngân hàng. Việc cấp phép tại trung tâm tài chính tạo lợi thế cạnh tranh dài hạn về dịch vụ cao cấp. Cần theo dõi dòng tiền vào các mã đầu ngành có giấy phép.",
+    "Relevance": "Cao",
+    "AffectedTickers": [
+      {
+        "Ticker": "VCB",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Ngân hàng quốc doanh dẫn đầu, hưởng lợi trực tiếp từ các chính sách ưu tiên tại trung tâm tài chính."
+      },
+      {
+        "Ticker": "TCB",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Ngân hàng có thế mạnh về dịch vụ tài chính cao cấp và quản lý tài sản, phù hợp với định hướng trung tâm tài chính."
+      }
+    ],
+    "AnalyzedAt": "2026-12-27 14:30:43"
+  },
+  {
     "Title": "Lịch chốt quyền cổ tức tuần 28-31/12: Cổ tức tiền mặt cao nhất 60%, ngân hàng sắp chi gần 3.200 tỷ đồng - CafeF",
     "Source": "CafeF qua Google News",
     "Link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaEhSbkFNN2c1bHJyZ2hNa3E2MkdLS251WVc3bndfVlA2aDlYUW5fNm9kVDhNWWlwdGRoU1Z4Sl9RVWd3NUNHTkRtbTVXX1A5cVpZM1VpaUdvZWpXcjBwbmxTSTZKVXI2c0tHTTJjUEc5SERyZVpYM19YaURTdjJZNGx1VG1GTTZSY2kxTWUzZGFzTHE3SUZ0MnZ5SmNJT2FZT1ZZQ00yUmF3ZDhyaFFzb1J1QXdXNl9XVkJqXzdiZXhxLWlwVE9ab0JhMlpGQm15RGRTdUF3?oc=5",
@@ -17878,141 +17992,5 @@
     "Relevance": "Thấp",
     "AffectedTickers": [],
     "AnalyzedAt": "2026-11-29 08:39:35"
-  },
-  {
-    "Title": "‘Master Anh Đức’ bị khởi tố; thêm 3 thành viên HĐQT độc lập của PNJ xin từ nhiệm",
-    "Source": "VietnamNet Kinh Doanh",
-    "Link": "https://vietnamnet.vn/master-anh-duc-bi-khoi-to-3-thanh-vien-hdqt-pnj-xin-tu-nhiem-2579882.html",
-    "PubDate": "Sun, 29 Nov 2026 07:55:52 +0700",
-    "Sentiment": "Tiêu cực",
-    "ImpactScore": -7,
-    "MarketImpact": "Việc nhân sự cấp cao từ nhiệm hàng loạt và các vấn đề pháp lý liên quan đến cổ đông lớn gây bất ổn tâm lý nhà đầu tư, tạo áp lực bán tháo cổ phiếu PNJ trong ngắn hạn.",
-    "TapeReaderNote": "Tín hiệu: Tiêu cực - PNJ. Biến động nhân sự cấp cao và rủi ro pháp lý gây hoang mang tâm lý. Dòng tiền thông minh sẽ thoát vị thế để tránh rủi ro quản trị doanh nghiệp.",
-    "Relevance": "Cao",
-    "AffectedTickers": [
-      {
-        "Ticker": "PNJ",
-        "ImpactType": "Tiêu cực",
-        "Reasoning": "Rủi ro quản trị doanh nghiệp và sự bất ổn trong cơ cấu HĐQT gây áp lực bán mạnh lên cổ phiếu."
-      }
-    ],
-    "AnalyzedAt": "2026-11-29 08:39:19"
-  },
-  {
-    "Title": "Giá xăng dầu hôm nay 29/11: Thế giới có tuần biến động trái chiều, trong nước hạ",
-    "Source": "VietnamNet Kinh Doanh",
-    "Link": "https://vietnamnet.vn/gia-xang-dau-hom-nay-29-11-the-gioi-trai-chieu-trong-nuoc-giam-2579877.html",
-    "PubDate": "Sun, 29 Nov 2026 07:56:07 +0700",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 2,
-    "MarketImpact": "Giá xăng dầu trong nước giảm giúp giảm chi phí vận tải và logistics, hỗ trợ biên lợi nhuận cho các doanh nghiệp sản xuất và tiêu dùng, đồng thời giảm áp lực lạm phát chi phí đẩy.",
-    "TapeReaderNote": "Tín hiệu: Trung lập. Giá xăng dầu giảm là yếu tố vĩ mô tích cực nhưng tác động biên lợi nhuận doanh nghiệp là gián tiếp và độ trễ cao. Dòng tiền khó phản ứng tức thời.",
-    "Relevance": "Cao",
-    "AffectedTickers": [
-      {
-        "Ticker": "GMD",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Chi phí vận hành đội tàu và logistics giảm giúp cải thiện biên lợi nhuận gộp."
-      },
-      {
-        "Ticker": "HAH",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Giá nhiên liệu giảm trực tiếp làm giảm chi phí biến đổi trong hoạt động vận tải biển."
-      }
-    ],
-    "AnalyzedAt": "2026-11-29 08:39:04"
-  },
-  {
-    "Title": "Giá xăng dầu giảm mạnh, chuyển phát nhanh, vận tải bắt đầu giảm cước",
-    "Source": "VietnamNet Kinh Doanh",
-    "Link": "https://vietnamnet.vn/gia-xang-dau-giam-manh-chuyen-phat-nhanh-van-tai-bat-dau-giam-cuoc-2579388.html",
-    "PubDate": "Sun, 29 Nov 2026 08:00:00 +0700",
-    "Sentiment": "Tích cực",
-    "ImpactScore": 5,
-    "MarketImpact": "Chi phí nhiên liệu giảm trực tiếp cải thiện biên lợi nhuận gộp cho các doanh nghiệp vận tải, logistics và chuyển phát nhanh, đồng thời giảm áp lực chi phí đầu vào cho sản xuất.",
-    "TapeReaderNote": "Tín hiệu: Tích cực - Nhóm Vận tải. Chi phí nhiên liệu giảm trực tiếp cải thiện biên lợi nhuận gộp. Dòng tiền tập trung vào các doanh nghiệp có tỷ trọng chi phí vận hành cao như VTP, HAH.",
-    "Relevance": "Cao",
-    "AffectedTickers": [
-      {
-        "Ticker": "VTP",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Chi phí xăng dầu chiếm tỷ trọng lớn trong giá vốn, việc giảm cước giúp tối ưu hóa lợi nhuận vận chuyển."
-      },
-      {
-        "Ticker": "HAH",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Chi phí nhiên liệu tàu biển giảm trực tiếp làm tăng biên lợi nhuận gộp của doanh nghiệp vận tải biển."
-      }
-    ],
-    "AnalyzedAt": "2026-11-29 08:38:49"
-  },
-  {
-    "Title": "Loạt nhà đầu tư điện rác kiến nghị giữ giá FIT trong 20 năm",
-    "Source": "VnExpress Kinh Doanh",
-    "Link": "https://vnexpress.net/loat-nha-dau-tu-dien-rac-kien-nghi-giu-gia-fit-trong-20-nam-5150050.html",
-    "PubDate": "Sun, 29 Nov 2026 06:00:00 +0700",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 2,
-    "MarketImpact": "Việc duy trì giá FIT ổn định trong 20 năm giúp đảm bảo dòng tiền ổn định và khả năng hoàn vốn cho các dự án điện rác, giảm rủi ro tài chính cho các doanh nghiệp năng lượng tái tạo.",
-    "TapeReaderNote": "Tín hiệu: Trung lập. Kiến nghị chỉ mới dừng ở mức đề xuất, chưa có văn bản pháp lý cụ thể. Tác động thực tế lên biên lợi nhuận doanh nghiệp hiện tại là không đáng kể.",
-    "Relevance": "Cao",
-    "AffectedTickers": [
-      {
-        "Ticker": "GEG",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Doanh nghiệp tập trung mạnh vào năng lượng tái tạo, chính sách giá FIT giúp đảm bảo dòng tiền dự án."
-      }
-    ],
-    "AnalyzedAt": "2026-11-29 08:37:49"
-  },
-  {
-    "Title": "Người Mỹ chi kỷ lục mua sắm online dịp Black Friday",
-    "Source": "VnExpress Kinh Doanh",
-    "Link": "https://vnexpress.net/nguoi-my-chi-ky-luc-mua-sam-online-dip-black-friday-5150125.html",
-    "PubDate": "Sun, 29 Nov 2026 07:15:00 +0700",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 2,
-    "MarketImpact": "Sức mua online tại Mỹ tăng mạnh là tín hiệu tích cực cho các doanh nghiệp xuất khẩu hàng tiêu dùng, dệt may và gỗ của Việt Nam sang thị trường Mỹ trong quý cuối năm.",
-    "TapeReaderNote": "Tín hiệu: Trung lập. Sức mua Mỹ tăng là tin cũ đã phản ánh vào giá. Cần theo dõi biên lợi nhuận thực tế thay vì kỳ vọng đơn hàng ngắn hạn.",
-    "Relevance": "Cao",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-11-29 08:37:35"
-  },
-  {
-    "Title": "Chuyên gia dự báo giá vàng tăng trở lại vào tuần tới",
-    "Source": "VnExpress Kinh Doanh",
-    "Link": "https://vnexpress.net/chuyen-gia-du-bao-gia-vang-tang-tro-lai-vao-tuan-toi-5149847.html",
-    "PubDate": "Sun, 29 Nov 2026 08:00:00 +0700",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 0,
-    "MarketImpact": "Giá vàng biến động là thông tin vĩ mô phổ thông, không tác động trực tiếp đến doanh thu hay lợi nhuận của các doanh nghiệp niêm yết trên sàn chứng khoán Việt Nam.",
-    "TapeReaderNote": "Tín hiệu: Trung lập - Không ngành. Biến động giá vàng là yếu tố vĩ mô độc lập, không tạo ra dòng tiền dịch chuyển vào các mã cổ phiếu niêm yết. Bỏ qua tác động ngắn hạn.",
-    "Relevance": "Thấp",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-11-29 08:37:25"
-  },
-  {
-    "Title": "Mexico urges Asian trade partners to crack down on tariff dodging - Reuters",
-    "Source": "Reuters/Bloomberg Vĩ mô",
-    "Link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaHhmUFduZ0tRbWFBQ2xIRmtIZDU0S012anU5bEx3SGVzOXVmV1JkNGxIZkNXV0RYTWJlNEVqUTFoS0tnQ1QtcXI0bVlJT25XQ1Y4TFZvczVTbTFPWTc3eUF6MzF6M0swR3JYTGR0ZjNwZVhhb2dWUjNBSjBod1ZfWU4zajFXMnBYUU1YY3pNQXNDWlRQa2VILWVJc25tcnJpV3ljRW95RjViUXM?oc=5",
-    "PubDate": "Thu, 26 Nov 2026 17:09:43 GMT",
-    "Sentiment": "Tiêu cực",
-    "ImpactScore": -2,
-    "MarketImpact": "Việc Mexico siết chặt quy định lẩn tránh thuế quan gây rủi ro cho các doanh nghiệp Việt Nam xuất khẩu sang thị trường này, đặc biệt là nhóm thép và linh kiện điện tử, do nguy cơ bị áp thuế phòng vệ thương mại.",
-    "TapeReaderNote": "Tín hiệu: Tiêu cực - Nhóm Thép xuất khẩu. Mexico siết quy định lẩn tránh thuế gây rủi ro phòng vệ thương mại, đe dọa biên lợi nhuận các doanh nghiệp xuất khẩu tôn mạ sang khu vực Bắc Mỹ.",
-    "Relevance": "Trung bình",
-    "AffectedTickers": [
-      {
-        "Ticker": "NKG",
-        "ImpactType": "Tiêu cực",
-        "Reasoning": "Doanh nghiệp có tỷ trọng xuất khẩu tôn mạ sang thị trường Mỹ và Mexico lớn, chịu rủi ro cao từ các biện pháp phòng vệ thương mại."
-      },
-      {
-        "Ticker": "HSG",
-        "ImpactType": "Tiêu cực",
-        "Reasoning": "Tương tự NKG, rủi ro bị kiểm soát nguồn gốc xuất xứ và áp thuế lẩn tránh làm giảm lợi thế cạnh tranh tại thị trường Bắc Mỹ."
-      }
-    ],
-    "AnalyzedAt": "2026-11-29 03:35:31"
   }
 ]
