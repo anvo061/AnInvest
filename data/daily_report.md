@@ -1,28 +1,24 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 03:55
+⏱ Thời gian: 10:35
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- Khởi công dự án LNG 1.1 tỷ USD & Định hướng phát triển hóa chất bán dẫn -> [Tích cực] -> Dòng tiền sẽ hướng vào nhóm Năng lượng (GAS, PVS) và Hóa chất cơ bản/Hóa chất tinh khiết (CSV, DGC).
-- Cảnh báo thiếu hụt điện 2027 & Rủi ro thuế quan Mỹ -> [Tiêu cực] -> Nhóm xuất khẩu (VHC, TNG) chịu áp lực rung lắc mạnh do rủi ro chính sách, cần sàng lọc kỹ.
-- Áp lực bán tháo cuối phiên & Biến động tỷ giá do địa chính trị -> [Tiêu cực] -> Nhóm vốn hóa lớn (Ngân hàng, BĐS, Chứng khoán) đang bị rút ròng, rủi ro Margin Call ngắn hạn tăng cao.
+- **Tồn kho Bất động sản đạt ngưỡng 70.609 căn:** Áp lực thanh khoản kéo dài gây rủi ro cao cho dòng tiền các doanh nghiệp BĐS trong ngắn hạn -> **Tiêu cực** -> Dòng tiền có xu hướng rút khỏi nhóm BĐS, tìm kiếm sự trú ẩn vào nhóm tiện ích/năng lượng có nền tảng cơ bản.
+- **Rủi ro địa chính trị (Mỹ - Cuba) và cảnh báo thiếu điện năm 2027:** Tâm lý thận trọng bao trùm thị trường, áp lực rút vốn ngoại gia tăng, đồng thời thúc đẩy kỳ vọng vào nhóm hạ tầng năng lượng -> **Trung lập/Tiêu cực** -> Dòng tiền ưu tiên cổ phiếu năng lượng/điện (hưởng lợi từ đầu tư công hạ tầng điện).
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- Mã: **GAS**
-- Động lực (FA): Khởi công dự án LNG 1.1 tỷ USD.
-- Nhận định dòng tiền: Tin tức hỗ trợ nền tảng dài hạn, giảm thiểu tác động tiêu cực từ đà bán tháo chung của thị trường.
-- Hành động: Chú ý giải ngân vùng giá nền (tránh đuổi theo nhịp hưng phấn đầu phiên).
-
-- Mã: **MBB**
-- Động lực (FA): Được cấp phép mở rộng quy mô tại trung tâm tài chính (VIFC).
-- Nhận định dòng tiền: Điểm sáng trong nhóm Ngân hàng, tiềm năng thu hút dòng tiền trung hạn bất chấp áp lực bán tháo ngành.
-- Hành động: Tiếp tục quan sát phản ứng tại hỗ trợ gần nhất.
-
-- Mã: **CSV, DGC**
-- Động lực (FA): Định hướng phát triển hóa chất cho bán dẫn/xe điện.
-- Nhận định dòng tiền: Hưởng lợi từ chủ trương chiến lược, có thể là nhóm phòng thủ/tăng trưởng khi thị trường rung lắc.
-- Hành động: Chú ý giải ngân nếu dòng tiền có dấu hiệu đỡ giá khi VN-Index điều chỉnh.
-
-- Mã: **HNG**
-- Động lực (FA): Biến động nhân sự cấp cao.
-- Nhận định dòng tiền: Rủi ro bán tháo tiếp diễn, thiếu động lực hỗ trợ.
-- Hành động: Rủi ro vi phạm kịch bản, ưu tiên thoát vị thế nếu còn nắm giữ.
+- **Mã: VHM, NVL, DXG, DIG, PDR**
+    - Động lực (FA): Áp lực tồn kho lớn, thanh khoản thị trường BĐS vẫn duy trì ở mức thấp.
+    - Nhận định dòng tiền: Áp lực cung ngắn hạn cao, rủi ro điều chỉnh kỹ thuật để chiết khấu lại rủi ro tài chính.
+    - Hành động: **Rủi ro vi phạm kịch bản**, yêu cầu siết chặt tỷ trọng, không bắt đáy khi chưa có tín hiệu đảo chiều dòng tiền hoặc chính sách gỡ vướng mới.
+- **Mã: CNG**
+    - Động lực (FA): Vượt kế hoạch kinh doanh 2026 và định hướng chiến lược Hydrogen 2027.
+    - Nhận định dòng tiền: Hỗ trợ tích cực cho định giá, là điểm sáng trong bối cảnh thị trường nhiều biến động.
+    - Hành động: **Tiếp tục quan sát** để gia tăng vị thế khi có nhịp rung lắc.
+- **Mã: GAS, PVS**
+    - Động lực (FA): Khởi công dự án LNG 1.1 tỷ USD (Petrovietnam Gas).
+    - Nhận định dòng tiền: Hợp lưu tích cực về dài hạn, dòng tiền sẽ ưu tiên các mã đầu ngành có dự án thực tế.
+    - Hành động: **Chú ý giải ngân** theo các nhịp điều chỉnh thị trường chung.
+- **Mã: KLB**
+    - Động lực (FA): Xáo trộn nhân sự cấp cao (3 sếp từ nhiệm).
+    - Nhận định dòng tiền: Rủi ro quản trị làm yếu tâm lý nhà đầu tư.
+    - Hành động: **Rủi ro vi phạm kịch bản**, ưu tiên hạ tỷ trọng.
