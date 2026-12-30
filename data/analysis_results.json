@@ -1,5 +1,227 @@
 ﻿[
   {
+    "Title": "Khối ngoại \"xuống tiền\" mua mạnh trong ngày VN-Index hồi phục, tâm điểm bộ đôi cổ phiếu ngân hàng - CafeF",
+    "Source": "CafeF qua Google News",
+    "Link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbVlyaEFGa0NhNGlfdDNSQkhnZUtIb2ZWWGYzNVRZX1NkSmg1eW8zQ1FzbjBfem9mR25oaHZkZWpyNGpuRmFzVnczenVHQWhtT0dkYnJIbzNCQTRQcTRuMDJVTDNtZi1VZWRiX0FRbGR4VXZ5LUNNN3NMcDN1RnlYakhvVFFMU0xjMVVpRUpibXBFUmFWUExoR2NZNnFFSVNxMUlOekZlLTQ0SDB5YnNibWxTRE90aHRPVE80UmdLd2hGM3F3dGgyR2s1WS1tSVE?oc=5",
+    "PubDate": "Tue, 29 Dec 2026 08:45:00 GMT",
+    "Sentiment": "Tích cực",
+    "ImpactScore": 5,
+    "MarketImpact": "Dòng vốn ngoại quay lại mua ròng nhóm ngân hàng giúp cải thiện tâm lý thị trường và củng cố vùng hỗ trợ kỹ thuật của VN-Index.",
+    "TapeReaderNote": "Tín hiệu: Tích cực - Nhóm Ngân hàng. Dòng vốn ngoại quay lại mua ròng tạo lực đỡ chỉ số. Cần theo dõi sát thanh khoản thực tế để xác nhận xu hướng bền vững.",
+    "Relevance": "Cao",
+    "AffectedTickers": [
+      {
+        "Ticker": "VCB",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Cổ phiếu vốn hóa lớn thường là tâm điểm thu hút dòng vốn ngoại khi thị trường hồi phục."
+      },
+      {
+        "Ticker": "TCB",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Được khối ngoại ưu tiên giải ngân nhờ nền tảng cơ bản tốt và thanh khoản cao."
+      },
+      {
+        "Ticker": "CTG",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Hưởng lợi từ xu hướng mua ròng của khối ngoại đối với nhóm ngân hàng quốc doanh."
+      }
+    ],
+    "AnalyzedAt": "2026-12-30 13:10:13"
+  },
+  {
+    "Title": "Chợ cua biển ở vùng U Minh Thượng nhộn nhịp dịp Tết dương lịch",
+    "Source": "Tuổi Trẻ Kinh Doanh",
+    "Link": "https://tuoitre.vn/cho-cua-bien-o-vung-u-minh-thuong-nhon-nhip-dip-tet-duong-lich-100261228171530254.htm",
+    "PubDate": "12/30/2026 11:48:00 AM",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Thông tin về hoạt động thương mại nông sản quy mô nhỏ tại địa phương, không có tác động trọng yếu đến kết quả kinh doanh của các doanh nghiệp niêm yết trên sàn chứng khoán.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - Không ảnh hưởng. Tin tức mang tính chất thời vụ địa phương, không tác động đến dòng tiền của các doanh nghiệp thủy sản niêm yết. Bỏ qua.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-30 13:10:04"
+  },
+  {
+    "Title": "Bà Nguyễn Mai Chi: Từ vị trí quản lý ở Amazon đến cuộc 'thay áo' Vinamilk",
+    "Source": "Tuổi Trẻ Kinh Doanh",
+    "Link": "https://tuoitre.vn/ba-nguyen-mai-chi-tu-vi-tri-quan-ly-o-amazon-den-cuoc-thay-ao-vinamilk-100261230102605396.htm",
+    "PubDate": "12/30/2026 11:57:00 AM",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 1,
+    "MarketImpact": "Việc bổ nhiệm nhân sự cấp cao có kinh nghiệm từ các tập đoàn công nghệ toàn cầu như Amazon cho thấy chiến lược chuyển đổi số và hiện đại hóa kênh phân phối của Vinamilk, kỳ vọng cải thiện hiệu quả vận hành.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - VNM. Bổ nhiệm nhân sự cấp cao là tin tức quản trị định kỳ, chưa tác động trực tiếp đến biên lợi nhuận hay dòng tiền ngắn hạn. Cần theo dõi lộ trình thực thi.",
+    "Relevance": "Trung bình",
+    "AffectedTickers": [
+      {
+        "Ticker": "VNM",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Kỳ vọng cải thiện hiệu quả quản trị và chiến lược kinh doanh thông qua nhân sự cấp cao mới."
+      }
+    ],
+    "AnalyzedAt": "2026-12-30 13:09:50"
+  },
+  {
+    "Title": "Hiến kế phát triển TP.HCM: Tạo cơ chế để chuyên gia đồng hành cùng doanh nghiệp",
+    "Source": "Tuổi Trẻ Kinh Doanh",
+    "Link": "https://tuoitre.vn/hien-ke-phat-trien-tphcm-tao-co-che-de-chuyen-gia-dong-hanh-cung-doanh-nghiep-100261230115122573.htm",
+    "PubDate": "12/30/2026 12:00:00 PM",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Đây là thông tin về định hướng chính sách và cơ chế tư vấn hành chính, không có tác động trực tiếp đến kết quả kinh doanh hay dòng tiền của các doanh nghiệp niêm yết trên sàn chứng khoán.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - Không nhóm ngành. Thông tin mang tính định hướng chính sách vĩ mô, thiếu tính cụ thể để tạo biến động dòng tiền ngắn hạn. Bỏ qua.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-30 13:09:40"
+  },
+  {
+    "Title": "Quỹ mở - một lựa chọn bổ sung cho kế hoạch tài chính",
+    "Source": "VietnamNet Kinh Doanh",
+    "Link": "https://vietnamnet.vn/quy-mo-mot-lua-chon-bo-sung-cho-ke-hoach-tai-chinh-2589850.html",
+    "PubDate": "Wed, 30 Dec 2026 11:30:00 +0700",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Đây là bài viết mang tính chất giáo dục tài chính cá nhân, không chứa thông tin tác động trực tiếp đến hoạt động kinh doanh hay dòng tiền của các doanh nghiệp niêm yết trên sàn chứng khoán.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - Không tác động. Bài viết mang tính chất phổ cập kiến thức tài chính, không tạo ra sự thay đổi trong dòng tiền thông minh hay xu hướng ngành trên thị trường.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-30 13:09:31"
+  },
+  {
+    "Title": "Agribank nhận danh hiệu Top 10 Sao Vàng đất Việt 2026",
+    "Source": "VietnamNet Kinh Doanh",
+    "Link": "https://vietnamnet.vn/agribank-nhan-danh-hieu-top-10-sao-vang-dat-viet-2026-2589840.html",
+    "PubDate": "Wed, 30 Dec 2026 11:30:00 +0700",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Đây là thông tin về giải thưởng thương hiệu, không tác động trực tiếp đến hoạt động kinh doanh, biên lợi nhuận hay dòng tiền của các doanh nghiệp niêm yết trên sàn chứng khoán.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - Không tác động. Giải thưởng thương hiệu mang tính chất truyền thông, không thay đổi cấu trúc tài chính hay dòng tiền của các mã ngân hàng niêm yết. Bỏ qua.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-30 13:09:22"
+  },
+  {
+    "Title": "Lãi suất ngân hàng sẽ quyết định dòng tiền đầu tư năm 2027?",
+    "Source": "VnBusiness Ngân Hàng",
+    "Link": "https://vnbusiness.vn//lai-suat-ngan-hang-se-quyet-dinh-dong-tien-dau-tu-nam-2027.html",
+    "PubDate": "Wed, 30 Dec 2026 00:59:44 GMT",
+    "Sentiment": "Trung lập",
+    "ImpactScore": -2,
+    "MarketImpact": "Việc duy trì lãi suất cao làm giảm sức hấp dẫn của các kênh tài sản rủi ro như chứng khoán và bất động sản, đồng thời củng cố biên lãi thuần (NIM) cho nhóm ngân hàng.",
+    "TapeReaderNote": "Tín hiệu: Trung lập. Lãi suất neo cao hỗ trợ NIM nhóm ngân hàng nhưng gây áp lực thanh khoản lên nhóm tài chính và bất động sản. Dòng tiền sẽ phân hóa, ưu tiên cổ phiếu có nền tảng vốn rẻ.",
+    "Relevance": "Cao",
+    "AffectedTickers": [
+      {
+        "Ticker": "VCB",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Lãi suất duy trì cao giúp bảo vệ biên lãi thuần (NIM) của các ngân hàng có lợi thế vốn rẻ."
+      },
+      {
+        "Ticker": "TCB",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Khả năng duy trì CASA tốt giúp ngân hàng hưởng lợi khi lãi suất huy động neo cao."
+      },
+      {
+        "Ticker": "SSI",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Lãi suất cao làm giảm dòng tiền nhàn rỗi đổ vào thị trường chứng khoán, ảnh hưởng thanh khoản."
+      },
+      {
+        "Ticker": "VHM",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Chi phí vốn cao gây áp lực lên khả năng hấp thụ sản phẩm bất động sản của người mua nhà."
+      }
+    ],
+    "AnalyzedAt": "2026-12-30 13:09:07"
+  },
+  {
+    "Title": "Agribank vinh dự đón nhận danh hiệu Top 10 Sao Vàng đất Việt 2026",
+    "Source": "VnBusiness Ngân Hàng",
+    "Link": "https://vnbusiness.vn//agribank-vinh-du-don-nhan-danh-hieu-top-10-sao-vang-dat-viet-2026.html",
+    "PubDate": "Wed, 30 Dec 2026 01:23:15 GMT",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 0,
+    "MarketImpact": "Đây là giải thưởng mang tính chất vinh danh thương hiệu, không tác động trực tiếp đến kết quả kinh doanh, biên lợi nhuận hay dòng tiền của các ngân hàng niêm yết trên sàn chứng khoán.",
+    "TapeReaderNote": "Tín hiệu: Trung lập - Ngành Ngân hàng. Giải thưởng thương hiệu không làm thay đổi cấu trúc tài chính hay dòng tiền của các mã ngân hàng niêm yết. Không có tác động đến hành động giá.",
+    "Relevance": "Thấp",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-30 13:08:57"
+  },
+  {
+    "Title": "Lợi nhuận tăng, cổ phiếu bán lẻ vẫn… hụt hơi",
+    "Source": "VnBusiness Chứng Khoán",
+    "Link": "https://vnbusiness.vn//loi-nhuan-tang-co-phieu-ban-le-van-hut-hoi.html",
+    "PubDate": "Wed, 30 Dec 2026 00:58:54 GMT",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 2,
+    "MarketImpact": "Kết quả kinh doanh cải thiện tạo nền tảng định giá lại cho nhóm bán lẻ, dù dòng tiền ngắn hạn đang thận trọng chờ đợi sự bứt phá về tăng trưởng thực chất trong năm 2027.",
+    "TapeReaderNote": "Tín hiệu: Trung lập. Nhóm bán lẻ phân hóa mạnh. Dòng tiền chỉ ưu tiên doanh nghiệp có tăng trưởng thực chất, tránh các mã kỳ vọng ảo. Cần quan sát biên lợi nhuận thực tế.",
+    "Relevance": "Cao",
+    "AffectedTickers": [
+      {
+        "Ticker": "MWG",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Hưởng lợi từ sự phục hồi sức mua và tối ưu hóa chi phí vận hành trong năm 2027."
+      },
+      {
+        "Ticker": "FRT",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Động lực tăng trưởng từ chuỗi nhà thuốc giúp cải thiện biên lợi nhuận chung của doanh nghiệp."
+      }
+    ],
+    "AnalyzedAt": "2026-12-30 13:08:43"
+  },
+  {
+    "Title": "Sau Diamond Properties, đến lượt Chủ tịch Novaland bị bán giải chấp",
+    "Source": "VnBusiness Chứng Khoán",
+    "Link": "https://vnbusiness.vn//sau-diamond-properties-den-luot-chu-tich-novaland-bi-ban-giai-chap.html",
+    "PubDate": "Wed, 30 Dec 2026 04:58:21 GMT",
+    "Sentiment": "Tiêu cực",
+    "ImpactScore": -8,
+    "MarketImpact": "Việc bán giải chấp cổ phiếu của cổ đông lớn và lãnh đạo gây áp lực cung lớn, làm suy giảm niềm tin nhà đầu tư và tạo hiệu ứng tâm lý tiêu cực lên thanh khoản cổ phiếu NVL.",
+    "TapeReaderNote": "Tín hiệu: Tiêu cực - NVL. Áp lực bán giải chấp từ lãnh đạo tạo tâm lý hoảng loạn, dòng tiền thông minh sẽ né tránh NVL cho đến khi áp lực cung margin được giải tỏa hoàn toàn.",
+    "Relevance": "Cao",
+    "AffectedTickers": [
+      {
+        "Ticker": "NVL",
+        "ImpactType": "Tiêu cực",
+        "Reasoning": "Áp lực bán giải chấp từ lãnh đạo gây suy giảm thị giá và làm mất niềm tin của nhà đầu tư cá nhân."
+      }
+    ],
+    "AnalyzedAt": "2026-12-30 13:08:29"
+  },
+  {
+    "Title": "Đà Nẵng tăng trưởng 11,29% năm 2026",
+    "Source": "VnExpress Kinh Doanh",
+    "Link": "https://vnexpress.net/da-nang-tang-truong-11-29-nam-2026-5161719.html",
+    "PubDate": "Wed, 30 Dec 2026 11:32:57 +0700",
+    "Sentiment": "Trung lập",
+    "ImpactScore": 2,
+    "MarketImpact": "Tăng trưởng kinh tế ấn tượng tại Đà Nẵng thúc đẩy nhu cầu hạ tầng, bất động sản du lịch và logistics, tạo động lực cho các doanh nghiệp có dự án trọng điểm tại khu vực miền Trung.",
+    "TapeReaderNote": "Tín hiệu: Trung lập. Tăng trưởng GDP địa phương là chỉ số trễ, không tác động trực tiếp đến biên lợi nhuận doanh nghiệp niêm yết trong ngắn hạn. Cần theo dõi giải ngân đầu tư công thực tế.",
+    "Relevance": "Trung bình",
+    "AffectedTickers": [],
+    "AnalyzedAt": "2026-12-30 13:08:14"
+  },
+  {
+    "Title": "Viettel mang hơn nửa tỷ USD từ quốc tế về Việt Nam",
+    "Source": "VnExpress Kinh Doanh",
+    "Link": "https://vnexpress.net/viettel-mang-hon-nua-ty-usd-tu-quoc-te-ve-viet-nam-5161765.html",
+    "PubDate": "Wed, 30 Dec 2026 12:25:25 +0700",
+    "Sentiment": "Tích cực",
+    "ImpactScore": 4,
+    "MarketImpact": "Việc chuyển lợi nhuận lớn về nước củng cố dòng tiền ngoại tệ, cải thiện sức khỏe tài chính cho tập đoàn mẹ và các đơn vị liên quan, đồng thời củng cố vị thế của các doanh nghiệp công nghệ viễn thông Việt Nam trên thị trường quốc tế.",
+    "TapeReaderNote": "Tín hiệu: Tích cực - Nhóm Viễn thông. Dòng tiền ngoại tệ lớn củng cố thanh khoản tập đoàn. VGI hưởng lợi trực tiếp từ hiệu quả đầu tư quốc tế.",
+    "Relevance": "Cao",
+    "AffectedTickers": [
+      {
+        "Ticker": "VGI",
+        "ImpactType": "Tích cực",
+        "Reasoning": "Viettel Global là đơn vị chủ chốt trong hoạt động đầu tư quốc tế, hưởng lợi trực tiếp từ hiệu quả kinh doanh tại các thị trường nước ngoài."
+      }
+    ],
+    "AnalyzedAt": "2026-12-30 13:08:00"
+  },
+  {
     "Title": "VIETNAM PRESS-Vietnam's 2013 seafood exports seen up 5 pct - Vietnam Economic Times - Reuters",
     "Source": "Reuters/Bloomberg Vĩ mô",
     "Link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVUMxX203SlhuUFJpOGNyaHpvT1lvWmdjZVM4c0NxdTZtY2JTbkIxTF9kbFdtMjdTcE1paVNqOGxfQkZJZV8tVlV4RksxZC1EQl81Q1NneUEyQWZpUVc2QzVEdTBsUEFKbkpLbU0tVzh6NVRhcTJ5bXozVWFNbnN5ZGtNdnFkWnpxSTFaS0ZtNG5TR1RmZmpqOXBkMTFOSk9jUzE2NUJDZ2lENkZqWFdoZWFzN3lBXzFSZG81anR5YTJhTWxoejhUbFZEc3liZw?oc=5",
@@ -17785,199 +18007,5 @@
     "Relevance": "Trung bình",
     "AffectedTickers": [],
     "AnalyzedAt": "2026-12-04 22:54:12"
-  },
-  {
-    "Title": "Hợp nhất 2 sàn giao dịch HoSE và HNX sẽ ra sao? - CafeF",
-    "Source": "CafeF qua Google News",
-    "Link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0Z0ejFXdjd2R2hBTktBUGo4N19yTXJyc3lTVzlEU1oxUDlseEJ3X2FzeFpNSWFqUWViaXRyTGhnMnhoSGJMNFUtRVgtcWgxQ01aRV9LLXl1X0xzcU1XZlFrbFE0QkV1Q2gzbVlBUjN1Mzk3eTVSdEJQS0FDd3BvVHQxWGFLakJ5ellWSm1tWQ?oc=5",
-    "PubDate": "Fri, 04 Dec 2026 10:02:00 GMT",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 2,
-    "MarketImpact": "Việc hợp nhất sàn giúp tăng tính minh bạch, chuẩn hóa quy trình giao dịch và thu hút dòng vốn ngoại, tạo điều kiện thuận lợi cho các công ty chứng khoán nâng cao thị phần và doanh thu môi giới.",
-    "TapeReaderNote": "Tín hiệu: Trung lập. Tin tức mang tính hành chính, chưa có lộ trình thực thi cụ thể. Tác động đến thanh khoản và thị phần CTCK là dài hạn, không tạo đột biến dòng tiền ngắn hạn.",
-    "Relevance": "Cao",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-12-04 22:53:04"
-  },
-  {
-    "Title": "Đà Nẵng muốn đưa kinh tế Halal vào bản đồ tăng trưởng",
-    "Source": "Tuổi Trẻ Kinh Doanh",
-    "Link": "https://tuoitre.vn/da-nang-muon-dua-kinh-te-halal-vao-ban-do-tang-truong-10026120420225245.htm",
-    "PubDate": "12/4/2026 8:56:00 PM",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 1,
-    "MarketImpact": "Việc phát triển kinh tế Halal mở ra cơ hội xuất khẩu mới cho nhóm ngành thực phẩm, thủy sản và dịch vụ du lịch tại Đà Nẵng, giúp đa dạng hóa thị trường tiêu thụ.",
-    "TapeReaderNote": "Tín hiệu: Trung lập. Tin tức mang tính định hướng chính sách dài hạn, chưa có tác động dòng tiền tức thời. Cần theo dõi lộ trình triển khai thực tế tại các doanh nghiệp thủy sản.",
-    "Relevance": "Trung bình",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-12-04 22:52:35"
-  },
-  {
-    "Title": "Vibrant Ho Chi Minh City tặng voucher cho khách mua đặc sản OCOP",
-    "Source": "Tuổi Trẻ Kinh Doanh",
-    "Link": "https://tuoitre.vn/vibrant-ho-chi-minh-city-tang-voucher-cho-khach-mua-dac-san-ocop-10026120420344771.htm",
-    "PubDate": "12/4/2026 9:06:00 PM",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 0,
-    "MarketImpact": "Đây là hoạt động xúc tiến thương mại quy mô nhỏ, mang tính chất kích cầu tiêu dùng địa phương, không tạo ra tác động trọng yếu đến doanh thu hay biên lợi nhuận của các doanh nghiệp niêm yết trên sàn chứng khoán.",
-    "TapeReaderNote": "Tín hiệu: Trung lập - Nhóm Bán lẻ. Hoạt động kích cầu quy mô nhỏ không tạo đột biến dòng tiền cho các doanh nghiệp bán lẻ niêm yết. Bỏ qua tác động ngắn hạn.",
-    "Relevance": "Thấp",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-12-04 22:52:12"
-  },
-  {
-    "Title": "TP.HCM phát động Tuần lễ Du lịch 2026, kỳ vọng tăng chi tiêu du khách dịp cao điểm cuối năm",
-    "Source": "Tuổi Trẻ Kinh Doanh",
-    "Link": "https://tuoitre.vn/tphcm-phat-dong-tuan-le-du-lich-2026-ky-vong-tang-chi-tieu-du-khach-dip-cao-diem-cuoi-nam-10026120420255389.htm",
-    "PubDate": "12/4/2026 9:09:00 PM",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 2,
-    "MarketImpact": "Sự kiện kích cầu du lịch tại TP.HCM giúp cải thiện doanh thu cho các doanh nghiệp dịch vụ lưu trú, hàng không và bán lẻ trong quý cuối năm.",
-    "TapeReaderNote": "Tín hiệu: Trung lập. Sự kiện mang tính chất hành chính, tác động biên lợi nhuận không đáng kể. Dòng tiền khó tạo đột biến ngắn hạn.",
-    "Relevance": "Trung bình",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-12-04 22:51:34"
-  },
-  {
-    "Title": "Bức tranh hydrogen toàn cầu 2026: Khi 'cơn sốt' nhường chỗ cho sự tỉnh ngộ",
-    "Source": "VietnamNet Kinh Doanh",
-    "Link": "https://vietnamnet.vn/buc-tranh-hydrogen-toan-cau-2026-2581827.html",
-    "PubDate": "Fri, 04 Dec 2026 20:41:38 +0700",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 0,
-    "MarketImpact": "Thông tin mang tính chất đánh giá xu hướng vĩ mô toàn cầu về năng lượng sạch, chưa có tác động trực tiếp đến hoạt động kinh doanh hay biên lợi nhuận của các doanh nghiệp niêm yết tại Việt Nam.",
-    "TapeReaderNote": "Tín hiệu: Trung lập - Nhóm Năng lượng. Xu hướng hydrogen toàn cầu đang điều chỉnh, chưa tạo sóng dòng tiền cụ thể cho các mã năng lượng tại Việt Nam. Quan sát thêm.",
-    "Relevance": "Thấp",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-12-04 22:51:20"
-  },
-  {
-    "Title": "Xin cấp phép xây dựng online, có dữ liệu đất đai thì không phải nộp bản sao sổ đỏ",
-    "Source": "VietnamNet Kinh Doanh",
-    "Link": "https://vietnamnet.vn/xin-cap-phep-xay-dung-nguoi-dan-khong-phai-nop-ban-sao-so-do-2581987.html",
-    "PubDate": "Fri, 04 Dec 2026 20:41:00 +0700",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 1,
-    "MarketImpact": "Đây là cải cách thủ tục hành chính nhằm số hóa dữ liệu đất đai, giúp giảm thời gian chờ đợi cấp phép xây dựng, không tác động trực tiếp đến doanh thu hay biên lợi nhuận của các doanh nghiệp bất động sản niêm yết.",
-    "TapeReaderNote": "Tín hiệu: Trung lập - Nhóm BĐS. Cải cách thủ tục hành chính mang tính chất hỗ trợ vận hành, không tạo ra đột biến về dòng tiền hay doanh thu cho các chủ đầu tư dự án.",
-    "Relevance": "Thấp",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-12-04 22:50:18"
-  },
-  {
-    "Title": "Nam A Bank cùng hệ sinh thái thúc đẩy hợp tác chiến lược Việt - Nhật, phát triển đa lĩnh vực",
-    "Source": "VnBusiness Ngân Hàng",
-    "Link": "https://vnbusiness.vn//nam-a-bank-cung-he-sinh-thai-thuc-day-hop-tac-chien-luoc-viet-nhat-phat-trien-da-linh-vuc.html",
-    "PubDate": "Fri, 04 Dec 2026 07:55:46 GMT",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 1,
-    "MarketImpact": "Thỏa thuận hợp tác chiến lược giữa Nam A Bank và Asahi Life chủ yếu mang tính chất mở rộng mạng lưới dịch vụ tài chính, chưa tạo ra tác động đột biến về doanh thu hay lợi nhuận ngay lập tức cho các mã cổ phiếu niêm yết trên sàn.",
-    "TapeReaderNote": "Tín hiệu: Trung lập - Nhóm Ngân hàng. Hợp tác chiến lược mang tính dài hạn, chưa đủ lực đẩy dòng tiền ngắn hạn vào cổ phiếu NAB. Nhà đầu tư nên quan sát thêm các chỉ số tài chính quý tới.",
-    "Relevance": "Thấp",
-    "AffectedTickers": [
-      {
-        "Ticker": "NAB",
-        "ImpactType": "Trung lập",
-        "Reasoning": "Hợp tác chiến lược giúp củng cố vị thế nhưng cần thời gian để chuyển hóa thành kết quả kinh doanh thực tế."
-      }
-    ],
-    "AnalyzedAt": "2026-12-04 22:49:55"
-  },
-  {
-    "Title": "Dòng tiền lớn đang định hình cuộc chơi trên thị trường chứng khoán?",
-    "Source": "VnBusiness Chứng Khoán",
-    "Link": "https://vnbusiness.vn//dong-tien-lon-dang-dinh-hinh-cuoc-choi-tren-thi-truong-chung-khoan.html",
-    "PubDate": "Wed, 02 Dec 2026 02:23:53 GMT",
-    "Sentiment": "Tích cực",
-    "ImpactScore": 5,
-    "MarketImpact": "Sự tập trung vốn vào các cổ phiếu vốn hóa lớn và thanh khoản cao củng cố xu hướng tăng bền vững cho nhóm Blue-chip, tạo lực đỡ cho chỉ số chung.",
-    "TapeReaderNote": "Tín hiệu: Tích cực - Nhóm Blue-chip (VN30). Dòng tiền tổ chức tập trung vào các mã thanh khoản cao giúp củng cố xu hướng tăng. Dòng tiền thông minh sẽ ưu tiên VCB, HPG, FPT.",
-    "Relevance": "Cao",
-    "AffectedTickers": [
-      {
-        "Ticker": "VCB",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Cổ phiếu vốn hóa lớn nhất thị trường, là đích đến ưu tiên của dòng vốn tổ chức."
-      },
-      {
-        "Ticker": "HPG",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Thanh khoản cao và nền tảng cơ bản tốt, thu hút dòng tiền lớn ổn định."
-      },
-      {
-        "Ticker": "FPT",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Cổ phiếu tăng trưởng có thanh khoản cao, phù hợp tiêu chuẩn khắt khe của các quỹ đầu tư."
-      },
-      {
-        "Ticker": "VHM",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Vốn hóa lớn, thường xuyên nằm trong danh mục trọng điểm của các quỹ đầu tư."
-      },
-      {
-        "Ticker": "TCB",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Thanh khoản dồi dào, là mã ngân hàng ưa thích của dòng vốn tổ chức."
-      }
-    ],
-    "AnalyzedAt": "2026-12-04 22:48:52"
-  },
-  {
-    "Title": "HoSE gỡ hạn chế giao dịch, cổ phiếu Hóa chất Đức Giang dư mua trần hơn 1,5 triệu đơn vị",
-    "Source": "VnBusiness Chứng Khoán",
-    "Link": "https://vnbusiness.vn//hose-go-han-che-giao-dich-co-phieu-hoa-chat-duc-giang-du-mua-tran-hon-15-trieu-don-vi.html",
-    "PubDate": "Wed, 02 Dec 2026 09:39:55 GMT",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 4,
-    "MarketImpact": "Việc gỡ bỏ hạn chế giao dịch giúp giải tỏa tâm lý nhà đầu tư, khôi phục thanh khoản và tạo đà tăng giá ngắn hạn cho cổ phiếu DGC.",
-    "TapeReaderNote": "Tín hiệu: Trung lập - DGC. Gỡ hạn chế giao dịch giải tỏa thanh khoản, nhưng rủi ro từ ý kiến ngoại trừ BCTC 2025 vẫn hiện hữu. Cần thận trọng với nhịp tăng đầu cơ ngắn hạn.",
-    "Relevance": "Cao",
-    "AffectedTickers": [
-      {
-        "Ticker": "DGC",
-        "ImpactType": "Tích cực",
-        "Reasoning": "Gỡ bỏ hạn chế giao dịch giúp khôi phục thanh khoản và thu hút dòng tiền đầu cơ quay trở lại."
-      }
-    ],
-    "AnalyzedAt": "2026-12-04 22:48:13"
-  },
-  {
-    "Title": "Chứng khoán phát tín hiệu từng xuất hiện tại 4 đáy lớn, cơ hội phục hồi đã đến?",
-    "Source": "VnBusiness Chứng Khoán",
-    "Link": "https://vnbusiness.vn//chung-khoan-phat-tin-hieu-tung-xuat-hien-tai-4-day-lon-co-hoi-phuc-hoi-da-den.html",
-    "PubDate": "Thu, 03 Dec 2026 01:30:17 GMT",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 2,
-    "MarketImpact": "Định giá thị trường về vùng hấp dẫn lịch sử tạo cơ hội tích lũy dài hạn, tuy nhiên thanh khoản thấp cho thấy dòng tiền thông minh vẫn đang thận trọng chờ đợi tín hiệu xác nhận từ vĩ mô.",
-    "TapeReaderNote": "Tín hiệu: Trung lập. Định giá thị trường về vùng hỗ trợ lịch sử nhưng thanh khoản yếu. Chưa có dòng tiền xác nhận xu hướng. Cần quan sát thêm áp lực lãi suất và vĩ mô.",
-    "Relevance": "Cao",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-12-04 22:47:50"
-  },
-  {
-    "Title": "Google, Facebook, TikTok áp đảo thị trường quảng cáo số Việt Nam",
-    "Source": "VnExpress Kinh Doanh",
-    "Link": "https://vnexpress.net/google-facebook-tiktok-ap-dao-thi-truong-quang-cao-so-viet-nam-5152466.html",
-    "PubDate": "Fri, 04 Dec 2026 19:20:48 +0700",
-    "Sentiment": "Trung lập",
-    "ImpactScore": -1,
-    "MarketImpact": "Sự thống trị của các nền tảng xuyên biên giới làm suy giảm thị phần và doanh thu quảng cáo của các đơn vị truyền thông, báo chí và quảng cáo trực tuyến nội địa.",
-    "TapeReaderNote": "Tín hiệu: Trung lập. Tin tức vĩ mô về thị phần quảng cáo số không tác động trực tiếp đến dòng tiền ngắn hạn của các mã công nghệ vốn hóa lớn.",
-    "Relevance": "Trung bình",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-12-04 22:43:37"
-  },
-  {
-    "Title": "Vietnam’s VNG Is Said to Tap Banks for $300 Million US Listing - Bloomberg.com",
-    "Source": "Reuters/Bloomberg Vĩ mô",
-    "Link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOEtkSGVwX0NTczc5allhY1BnYVpCQk00X3F3Y0Q2dWRpVGE4MnVSanBVMnQwUHhIbVZWQVdfSGYzY2xUdDVETTRJd1VVZXRjTXh0akFPTUZycm5ZSlRQQjRkVlhCT1d1cmtoREUtemVnT1V3aWktQ0kzVXpzb0dtZld1NWRuOUxCa3lIczExZzRHaTlaMzFaUk9ja1VDaEpIcDRVX1ZMYXowUVBHTXQxZ2FR?oc=5",
-    "PubDate": "Thu, 03 Dec 2026 08:36:46 GMT",
-    "Sentiment": "Trung lập",
-    "ImpactScore": 2,
-    "MarketImpact": "Việc VNG tái khởi động kế hoạch IPO tại Mỹ tạo hiệu ứng lan tỏa tích cực về định giá cho các doanh nghiệp công nghệ và các quỹ đầu tư mạo hiểm đang nắm giữ cổ phần tại Việt Nam.",
-    "TapeReaderNote": "Tín hiệu: Trung lập. IPO tại Mỹ của VNG là tin tức riêng lẻ, chưa có tác động trực tiếp đến dòng tiền hay biên lợi nhuận của các mã công nghệ niêm yết trong nước.",
-    "Relevance": "Trung bình",
-    "AffectedTickers": [],
-    "AnalyzedAt": "2026-12-04 14:03:34"
   }
 ]
