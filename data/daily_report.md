@@ -1,25 +1,15 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 21:30 - 30/12/2026
+⏱ Thời gian: 03:46:11 - 31/12/2026
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Dòng vốn FDI kỷ lục vào TP.HCM (22 tỷ USD):** Đánh giá **Tích cực**. Dòng tiền sẽ tập trung mạnh vào nhóm Bất động sản khu công nghiệp và Logistics.
-- **Chính sách hỗ trợ lắp đặt điện mặt trời mái nhà:** Đánh giá **Tích cực**. Tạo động lực ngắn hạn cho nhóm ngành xây lắp điện và thiết bị năng lượng.
-- **Biến động lãi suất huy động ngắn hạn (9%):** Đánh giá **Tiêu cực**. Áp lực chi phí vốn (COF) tăng lên nhóm ngân hàng, cần theo dõi sát phản ứng của chỉ số VN-Index trước áp lực hút tiền từ kênh tiết kiệm.
+- Thuế VAT chính thức trở lại mức 10% từ 01/01/2027 -> **Tiêu cực** -> Dòng tiền sẽ chịu áp lực bán hoặc thận trọng tại nhóm Bán lẻ (MWG, MSN, PNJ) và Dịch vụ hàng không (HVN) do lo ngại biên lợi nhuận sụt giảm và sức mua suy yếu.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã: KBC, GVR, SZC**
-  - Động lực (FA): Hưởng lợi trực tiếp từ làn sóng FDI kỷ lục tại TP.HCM.
-  - Nhận định dòng tiền: Kỳ vọng dòng tiền lớn sẽ duy trì ở nhóm BĐS KCN do tính chất ổn định của dòng vốn đầu tư ngoại.
-  - Hành động: **Chú ý giải ngân** nếu giá test lại vùng hỗ trợ.
+- **Mã: PNJ**
+    - Động lực (FA): Thay đổi cấu trúc HĐQT (thu gọn còn 5 người) và chịu tác động trực tiếp từ việc tăng thuế VAT lên 10%.
+    - Nhận định dòng tiền: Tin tức kép (quản trị + chi phí) tạo rủi ro điều chỉnh tâm lý ngắn hạn.
+    - Hành động: **Rủi ro vi phạm kịch bản**. Quan sát vùng hỗ trợ cứng, tạm dừng giải ngân mới để đánh giá phản ứng giá với thông tin thuế.
 - **Mã: GEG, REE**
-  - Động lực (FA): Chính sách hỗ trợ lắp điện mặt trời mái nhà kích hoạt "sóng" đầu tư hạ tầng.
-  - Nhận định dòng tiền: Hưởng lợi từ sự thay đổi chính sách, dòng tiền đầu cơ có thể luân chuyển nhanh vào nhóm này.
-  - Hành động: **Tiếp tục quan sát** phản ứng của dòng tiền tại các vùng kháng cự kỹ thuật.
-- **Mã: TNI**
-  - Động lực (FA): Cá nhân thao túng bị xử phạt hành chính.
-  - Nhận định dòng tiền: Rủi ro bán giải chấp và tâm lý tiêu cực bao trùm.
-  - Hành động: **Rủi ro vi phạm kịch bản**, tránh bắt đáy.
-- **Mã: VNM**
-  - Động lực (FA): Thay đổi nhân sự cấp cao và chiến lược tái khởi động mảng cà phê.
-  - Nhận định dòng tiền: Tín hiệu tích cực về dài hạn, kỳ vọng tái định giá.
-  - Hành động: **Chú ý giải ngân** cho mục tiêu trung hạn.
+    - Động lực (FA): Chính sách địa phương hỗ trợ tài chính cho điện mặt trời mái nhà kích hoạt chu kỳ đầu tư mới.
+    - Nhận định dòng tiền: Tin tức mang tính tích cực nội tại ngành, có khả năng giữ nhịp hoặc đi ngược xu hướng thị trường chung nếu dòng tiền bị rút khỏi nhóm bán lẻ.
+    - Hành động: **Chú ý giải ngân** nếu có nhịp test lại cung thành công.
