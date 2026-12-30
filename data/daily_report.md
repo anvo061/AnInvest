@@ -1,20 +1,25 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 13:15, 30/12/2026
+⏱ Thời gian: 21:30 - 30/12/2026
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Khối ngoại mua ròng nhóm Ngân hàng & Triển vọng nâng hạng thị trường:** Dòng vốn ngoại quay lại mua ròng mạnh các mã vốn hóa lớn (VCB, TCB, CTG) kết hợp với thông tin tích cực về nâng hạng thị trường từ Frontier lên Emerging Markets -> **Tích cực** -> Dòng tiền sẽ tập trung vào nhóm **Ngân hàng (VCB, TCB, CTG)** và các mã vốn hóa lớn có thanh khoản cao (**HPG, SSI**).
-- **Áp lực lãi suất duy trì cao:** Môi trường lãi suất neo cao tiếp tục củng cố biên lãi thuần (NIM) cho nhóm ngân hàng nhưng tạo áp lực lên thanh khoản thị trường và nhóm BĐS -> **Trung lập/Phân hóa** -> Ưu tiên chọn lọc ngân hàng có CASA tốt, thận trọng với cổ phiếu BĐS có đòn bẩy cao.
+- **Dòng vốn FDI kỷ lục vào TP.HCM (22 tỷ USD):** Đánh giá **Tích cực**. Dòng tiền sẽ tập trung mạnh vào nhóm Bất động sản khu công nghiệp và Logistics.
+- **Chính sách hỗ trợ lắp đặt điện mặt trời mái nhà:** Đánh giá **Tích cực**. Tạo động lực ngắn hạn cho nhóm ngành xây lắp điện và thiết bị năng lượng.
+- **Biến động lãi suất huy động ngắn hạn (9%):** Đánh giá **Tiêu cực**. Áp lực chi phí vốn (COF) tăng lên nhóm ngân hàng, cần theo dõi sát phản ứng của chỉ số VN-Index trước áp lực hút tiền từ kênh tiết kiệm.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã: VCB, TCB, CTG**
-  - Động lực (FA): Khối ngoại mua ròng mạnh; hưởng lợi trực tiếp từ xu hướng nâng hạng thị trường và môi trường lãi suất cao hỗ trợ NIM.
-  - Nhận định dòng tiền: Dòng tiền thông minh đang dịch chuyển vào nhóm vốn hóa lớn (Bluechips) để đón sóng nâng hạng.
-  - Hành động: **Chú ý giải ngân** theo nhịp điều chỉnh trong phiên, ưu tiên tích lũy vị thế tại vùng hỗ trợ kỹ thuật.
-- **Mã: NVL**
-  - Động lực (FA): Áp lực bán giải chấp (Call margin) liên tục từ lãnh đạo và cổ đông lớn.
-  - Nhận định dòng tiền: Áp lực cung lớn, mất niềm tin nhà đầu tư, rủi ro rơi tự do ngắn hạn.
-  - Hành động: **Rủi ro vi phạm kịch bản**, tuyệt đối không bắt đáy khi chưa có tín hiệu ngưng bán từ phía nội bộ.
-- **Mã: VGI**
-  - Động lực (FA): Viettel chuyển lợi nhuận hơn nửa tỷ USD từ quốc tế về nước.
-  - Nhận định dòng tiền: Dòng tiền kỳ vọng vào sự cải thiện sức khỏe tài chính và sức mạnh thương hiệu của đơn vị đầu tư quốc tế đầu ngành.
-  - Hành động: **Tiếp tục quan sát** phản ứng giá tại vùng đỉnh cũ, nếu dòng tiền duy trì tốt có thể gia tăng tỷ trọng.
+- **Mã: KBC, GVR, SZC**
+  - Động lực (FA): Hưởng lợi trực tiếp từ làn sóng FDI kỷ lục tại TP.HCM.
+  - Nhận định dòng tiền: Kỳ vọng dòng tiền lớn sẽ duy trì ở nhóm BĐS KCN do tính chất ổn định của dòng vốn đầu tư ngoại.
+  - Hành động: **Chú ý giải ngân** nếu giá test lại vùng hỗ trợ.
+- **Mã: GEG, REE**
+  - Động lực (FA): Chính sách hỗ trợ lắp điện mặt trời mái nhà kích hoạt "sóng" đầu tư hạ tầng.
+  - Nhận định dòng tiền: Hưởng lợi từ sự thay đổi chính sách, dòng tiền đầu cơ có thể luân chuyển nhanh vào nhóm này.
+  - Hành động: **Tiếp tục quan sát** phản ứng của dòng tiền tại các vùng kháng cự kỹ thuật.
+- **Mã: TNI**
+  - Động lực (FA): Cá nhân thao túng bị xử phạt hành chính.
+  - Nhận định dòng tiền: Rủi ro bán giải chấp và tâm lý tiêu cực bao trùm.
+  - Hành động: **Rủi ro vi phạm kịch bản**, tránh bắt đáy.
+- **Mã: VNM**
+  - Động lực (FA): Thay đổi nhân sự cấp cao và chiến lược tái khởi động mảng cà phê.
+  - Nhận định dòng tiền: Tín hiệu tích cực về dài hạn, kỳ vọng tái định giá.
+  - Hành động: **Chú ý giải ngân** cho mục tiêu trung hạn.
