@@ -1,25 +1,25 @@
-﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 02:15 - 30/12/2026
+﻿🚨 **FLASH NOTE - CẬP NHẬT 15 PHÚT**
+⏱ **Thời gian:** 07:15
 
-⚡ 1. Xung lực Vĩ mô & Ngành:
-- Xuất khẩu rau quả đạt mốc kỷ lục 10 tỷ USD -> **Tích cực** -> Dòng tiền sẽ hướng vào nhóm **Nông nghiệp, Logistics nông sản.**
-- Hiện tượng cổ phiếu ngân hàng đảo chiều từ trần sang sàn (STB, VPB, MBB) -> **Tiêu cực** -> Dòng tiền ngắn hạn sẽ rút khỏi nhóm **Ngân hàng quốc doanh/thương mại lớn** do áp lực chốt lời.
-- Thay đổi nhân sự cấp cao tại VNM (Bà Mai Kiều Liên từ nhiệm) -> **Tiêu cực** -> Rủi ro bán tháo ngắn hạn tại mã **VNM**.
+⚡ **1. Xung lực Vĩ mô & Ngành:**
+- **Nâng hạng thị trường:** Việt Nam xác nhận lộ trình thoát khỏi nhóm "Frontier Market" -> **Tích cực:** Dòng vốn ngoại dự kiến đổ vào các mã vốn hóa lớn và thanh khoản cao (Blue-chips).
+- **Tăng thuế VAT lên 10%:** Áp lực lên biên lợi nhuận và sức mua -> **Tiêu cực:** Nhóm Bán lẻ (MWG, DGW, PNJ) và Hàng tiêu dùng (MSN) chịu áp lực điều chỉnh ngắn hạn.
+- **Dự báo xuất khẩu thủy sản (+5%):** -> **Tích cực:** Nhóm ngành Thủy sản (VHC, ANV).
 
-🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã: HAG**
-  - Động lực (FA): Hưởng lợi trực tiếp từ ngành rau quả xuất khẩu đạt kỷ lục 10 tỷ USD.
-  - Nhận định dòng tiền: Kỳ vọng dòng tiền đầu cơ sẽ chuyển dịch sang nhóm nông nghiệp khi các nhóm dẫn dắt (Ngân hàng) bị chốt lời.
-  - Hành động: **Chú ý giải ngân** nếu xuất hiện dòng tiền xác nhận trong phiên.
-- **Mã: MSN**
-  - Động lực (FA): Xu hướng chuyển dịch sang chế biến sâu (cà phê hòa tan) giúp cải thiện biên lợi nhuận.
-  - Nhận định dòng tiền: Mã có tính phòng thủ cao trong bối cảnh nhóm tài chính biến động mạnh.
-  - Hành động: **Tiếp tục quan sát** vùng hỗ trợ.
-- **Mã: VNM**
-  - Động lực (FA): Thông tin lãnh đạo chủ chốt từ nhiệm.
-  - Nhận định dòng tiền: Áp lực tâm lý tiêu cực sẽ gây nhiễu cho dòng tiền ngắn hạn, khả năng cao có lực bán mạnh đầu phiên.
-  - Hành động: **Rủi ro vi phạm kịch bản**, ưu tiên bảo toàn vốn.
-- **Mã: STB, VPB, MBB**
-  - Động lực (FA): Áp lực chốt lời sau chuỗi tăng nóng.
-  - Nhận định dòng tiền: Dòng tiền thoát mạnh, khả năng cao sẽ có đợt điều chỉnh kỹ thuật sâu.
-  - Hành động: **Rủi ro vi phạm kịch bản**, quan sát phản ứng tại các vùng hỗ trợ cứng, tránh bắt đáy sớm.
+🎯 **2. Hợp lưu Tín hiệu Cổ phiếu:**
+- **Mã:** NVL
+  - **Động lực (FA):** Lãnh đạo bị call margin hơn 5 triệu cổ phiếu.
+  - **Nhận định dòng tiền:** Áp lực cung tức thời tại vùng giá thấp; gây tâm lý hoảng loạn cho cổ đông nhỏ lẻ.
+  - **Hành động:** **Rủi ro vi phạm kịch bản** – Tuyệt đối không bắt đáy cho đến khi thông tin giải chấp dừng lại và thanh khoản bán tháo hạ nhiệt.
+- **Mã:** VNM
+  - **Động lực (FA):** Tổng giám đốc từ nhiệm.
+  - **Nhận định dòng tiền:** Rủi ro rút vốn của khối ngoại do lo ngại thay đổi chiến lược quản trị.
+  - **Hành động:** **Tiếp tục quan sát** – Chờ đợi thông tin về nhân sự thay thế để xác định lại vị thế.
+- **Mã:** SSI, VCB, HPG
+  - **Động lực (FA):** Tin nâng hạng thị trường.
+  - **Nhận định dòng tiền:** Hưởng lợi từ tâm lý nâng hạng, khả năng có dòng tiền "đón đầu" từ khối ngoại.
+  - **Hành động:** **Chú ý giải ngân** – Canh các nhịp rung lắc kỹ thuật để tích lũy vị thế trung hạn.
+- **Mã:** MSN
+  - **Động lực (FA):** Hưởng lợi từ chuyển dịch sang chế biến sâu cà phê nhưng chịu áp lực thuế VAT 10%.
+  - **Nhận định dòng tiền:** Trạng thái giằng co, áp lực giảm từ nhóm bán lẻ triệt tiêu lợi thế từ mảng cà phê.
+  - **Hành động:** **Tiếp tục quan sát**.
