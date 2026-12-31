@@ -1,25 +1,21 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 08:30 - 31/12/2026
+⏱ Thời gian: 15:10
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Tăng thuế VAT từ 8% lên 10% từ 01/01/2027:** -> [Tác động: Tiêu cực] -> [Dòng tiền nhóm Bán lẻ, Hàng tiêu dùng (MWG, MSN, PNJ) và Dịch vụ (HVN) chịu áp lực giảm biên lợi nhuận và sức cầu].
-- **USD duy trì sức mạnh, gây áp lực lên tỷ giá:** -> [Tác động: Tiêu cực] -> [Dòng tiền thận trọng với các mã có nợ vay USD lớn hoặc nhập khẩu nguyên liệu (POW, PLX)].
-- **Bảo lãnh tín dụng 255.616 tỷ đồng cho Vinhomes:** -> [Tác động: Tích cực] -> [Dòng tiền kỳ vọng xoay trục vào nhóm Bất động sản vốn hóa lớn (VHM) và Ngân hàng đối tác (TCB)].
+- **Chính sách thị trường:** Dự kiến áp dụng T+0 và giao dịch xuyên trưa từ năm 2027 -> **Tích cực** -> Dòng tiền kỳ vọng xoay chuyển mạnh vào nhóm **Chứng khoán (SSI, VND, VCI, HCM)** do gia tăng vòng quay vốn và phí giao dịch.
+- **Tín dụng & Lợi nhuận ngành Bank:** Tăng trưởng tín dụng 15,5% nhưng NIM thu hẹp và áp lực trích lập dự phòng tăng cao -> **Tiêu cực** -> Dòng tiền có khả năng chốt lời hoặc cơ cấu sang nhóm ngành có độ nhạy thanh khoản tốt hơn.
+- **Kiều hối & BĐS:** Lượng kiều hối 10 tỷ USD đổ về TP.HCM -> **Tích cực** -> Hỗ trợ thanh khoản hệ thống Ngân hàng (VCB, STB) và nhóm BĐS dân dụng (KDH, NLG, VHM).
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- **Mã: VHM**
-    - Động lực (FA): Được 7 ngân hàng cấp bảo lãnh tín dụng quy mô kỷ lục >255.6 nghìn tỷ đồng.
-    - Nhận định dòng tiền: Tin tức tháo gỡ nút thắt tâm lý về thanh khoản dự án, tạo lực đỡ mạnh cho VHM trong ngắn hạn.
-    - Hành động: Chú ý giải ngân (theo dõi phản ứng tại vùng hỗ trợ cứng).
-- **Mã: TCB**
-    - Động lực (FA): Hưởng lợi trực tiếp từ các giao dịch bảo lãnh và tín dụng quy mô lớn trong hệ sinh thái Vingroup.
-    - Nhận định dòng tiền: Củng cố vị thế dẫn dắt trong nhóm ngân hàng, tạo kỳ vọng tăng trưởng tín dụng thực chất.
-    - Hành động: Tiếp tục quan sát.
-- **Mã: SMC**
-    - Động lực (FA): Gia hạn chào bán cổ phiếu lần thứ 3 cho thấy áp lực tài chính nghiêm trọng.
-    - Nhận định dòng tiền: Rủi ro pha loãng và thiếu sức hút thị trường, dòng tiền nội tại yếu.
-    - Hành động: Rủi ro vi phạm kịch bản (né tránh giải ngân).
-- **Mã: PNJ, MWG, MSN**
-    - Động lực (FA): Chính sách tăng thuế VAT tác động trực tiếp đến giá bán lẻ.
-    - Nhận định dòng tiền: Áp lực bán tiềm ẩn do lo ngại biên lợi nhuận thu hẹp trong Q1/2027.
-    - Hành động: Rủi ro vi phạm kịch bản (ưu tiên hạ tỷ trọng nếu chạm ngưỡng cắt lỗ).
+- **Mã: SSI, VND, VCI, HCM**
+  - Động lực (FA): Lộ trình T+0 và giao dịch xuyên trưa (2027).
+  - Nhận định dòng tiền: Kỳ vọng tạo sóng tăng trưởng dựa trên kỳ vọng cải thiện thanh khoản thị trường.
+  - Hành động: Chú ý giải ngân theo tín hiệu dòng tiền ngắn hạn (đặc biệt là SSI do thị phần môi giới lớn nhất).
+- **Mã: TCB, VPB, STB, MBB**
+  - Động lực (FA): Áp lực trích lập dự phòng và lợi nhuận suy giảm dù tín dụng tăng.
+  - Nhận định dòng tiền: Dễ chịu áp lực bán ròng khi tin tức về chất lượng tài sản ngân hàng xuất hiện.
+  - Hành động: Rủi ro vi phạm kịch bản, ưu tiên quản trị rủi ro, cân nhắc giảm tỷ trọng.
+
+🔄 3. Cảnh báo Tái cơ cấu:
+- **Mã: BSR**
+  - Nhận định: Thông tin ưu đãi thuế nhập khẩu xăng dầu được kéo dài hỗ trợ ổn định biên lợi nhuận đầu vào. Đối với vị thế trung hạn (đã qua tháng 3/2026), đây là yếu tố giữ nhịp nền tảng cơ bản. Tiếp tục nắm giữ nếu giá không gãy vùng hỗ trợ kỹ thuật, không cần thiết phải đảo dòng tiền ở thời điểm này.
