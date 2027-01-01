@@ -1,26 +1,22 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 09:47 ngày 01/01/2027
+⏱ Thời gian: 17:15 - 01/01/2027
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Tăng giá xăng dầu (E10RON95-III tăng gần 1.900đ/lít) & Áp lực huy động vốn:** -> **Tiêu cực (Ngành Logistics, BĐS, Sản xuất)**; **Tích cực (Phân phối xăng dầu)** -> Dòng tiền sẽ bị rút khỏi các doanh nghiệp có chi phí logistics/lãi vay cao (NVL, PDR, GMD, HAH) và dịch chuyển sang nhóm đầu ngành phân phối xăng dầu (PLX, OIL) hoặc nhóm kỳ vọng hưởng lợi từ nâng hạng (Chứng khoán).
+- **Dòng vốn ngoại quy mô lớn (13.000 tỷ) đổ vào cổ phiếu ngân hàng:** Tích cực -> Củng cố thanh khoản và tạo động lực tăng trưởng cho nhóm Ngân hàng (Bank) trong ngắn hạn.
+- **Căng thẳng thương mại Mỹ - Trung leo thang:** Tiêu cực -> Gây áp lực lên nhóm ngành Logistic/Vận tải biển (GMD, HAH) do rủi ro đứt gãy chuỗi cung ứng toàn cầu.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- Mã: **PLX**
-- Động lực (FA): Giá bán lẻ xăng dầu tăng mạnh (1.900đ/lít) từ ngày 01/01/2027.
-- Nhận định dòng tiền: Hưởng lợi trực tiếp về biên lợi nhuận gộp và giảm rủi ro trích lập hàng tồn kho; dự báo dòng tiền ngắn hạn sẽ tích cực.
-- Hành động: **Chú ý giải ngân** (theo dõi dư mua đầu phiên).
+- **Mã: EVF**
+  - Động lực (FA): Huy động thành công 500 tỷ đồng trái phiếu.
+  - Nhận định dòng tiền: Cải thiện niềm tin về khả năng thanh khoản, có thể tạo lực cầu ngắn hạn cho cổ phiếu.
+  - Hành động: Quan sát phản ứng tại các vùng hỗ trợ kỹ thuật, chú ý giải ngân nếu dòng tiền vào duy trì.
 
-- Mã: **SSI, VCI, HCM**
-- Động lực (FA): Thông tin tích cực về lộ trình nâng hạng và làn sóng IPO 2027, cùng sự kiện chào sàn của HD Securities với thanh khoản kỷ lục.
-- Nhận định dòng tiền: Nhóm chứng khoán được củng cố vị thế dẫn dắt thanh khoản, dòng tiền có xu hướng gia tăng tập trung.
-- Hành động: **Tiếp tục quan sát** (củng cố vị thế nếu nền giá ổn định).
+- **Mã: MWG**
+  - Động lực (FA): Sức mua tiêu dùng dịp Tết tăng mạnh tại các trung tâm thương mại.
+  - Nhận định dòng tiền: Kỳ vọng doanh thu bán lẻ hồi phục, hỗ trợ tâm lý tích cực cho cổ phiếu trong mùa lễ.
+  - Hành động: Chú ý giải ngân theo đà phục hồi của nhóm bán lẻ.
 
-- Mã: **NVL, PDR**
-- Động lực (FA): Áp lực tăng chi phí vốn và huy động ngân hàng đầu năm 2027.
-- Nhận định dòng tiền: Rủi ro chi phí tài chính bào mòn lợi nhuận khiến dòng tiền e dè.
-- Hành động: **Rủi ro vi phạm kịch bản** (cần kiểm tra ngưỡng cắt lỗ nếu áp lực bán tăng mạnh theo tin tức).
-
-- Mã: **GMD, HAH**
-- Động lực (FA): Chi phí nhiên liệu vận tải tăng mạnh.
-- Nhận định dòng tiền: Biên lợi nhuận gộp bị thu hẹp, tạo áp lực điều chỉnh ngắn hạn.
-- Hành động: **Quan sát kỹ** (đánh giá khả năng chuyển chi phí sang khách hàng).
+- **Mã: GMD, HAH**
+  - Động lực (FA): Căng thẳng Mỹ - Trung về xuất khẩu xe tạo rào cản thương mại.
+  - Nhận định dòng tiền: Áp lực tâm lý tiêu cực lên nhóm vận tải biển/cảng biển khi kỳ vọng lưu thông hàng hóa giảm.
+  - Hành động: Rủi ro vi phạm kịch bản, thận trọng với các lệnh mua đuổi; theo dõi sát diễn biến cung cầu để quản trị rủi ro.
