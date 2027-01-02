@@ -1,22 +1,24 @@
 ﻿🚨 FLASH NOTE - CẬP NHẬT 15 PHÚT
-⏱ Thời gian: 06:45 - 02/01/2027
+⏱ Thời gian: 11:00 - 02/01/2027
 
 ⚡ 1. Xung lực Vĩ mô & Ngành:
-- **Dòng vốn ngoại kỳ vọng (2 tỷ USD chờ giải ngân):** -> [Đánh giá: Tích cực] -> Dòng tiền sẽ tập trung vào nhóm Bluechips và VN30 nhờ cải thiện thanh khoản.
-- **Lạm phát chi phí đẩy (Giá thực phẩm/năng lượng nhích tăng):** -> [Đánh giá: Tiêu cực] -> Áp lực lên biên lợi nhuận nhóm Bán lẻ (MSN) và Thực phẩm (VNM).
+- **Căng thẳng địa chính trị Trung Đông leo thang:** Đẩy giá dầu và chi phí vận tải biển tăng cao -> [Tác động: Tiêu cực đến biên lợi nhuận logistics, Tích cực đến giá dầu] -> Dòng tiền ưu tiên nhóm Dầu khí (PVD, PVS) do hưởng lợi từ giá dầu, thận trọng với nhóm Vận tải biển (HAH, GMD).
+- **Trì hoãn nâng hạng thị trường (Emerging Market):** Giảm kỳ vọng dòng vốn ETF ngoại -> [Tác động: Tiêu cực] -> Áp lực bán duy trì lên nhóm vốn hóa lớn (SSI, VHM, VCB).
+- **Áp thuế VAT 10% lên xăng dầu:** Tăng chi phí đầu vào -> [Tác động: Tiêu cực] -> Biên lợi nhuận nhóm Vận tải (HAH, GMD) chịu áp lực giảm.
 
 🎯 2. Hợp lưu Tín hiệu Cổ phiếu:
-- Mã: **HDC**
-- Động lực (FA): Chủ tịch và người thân bị bán giải chấp hơn 4 triệu cổ phiếu.
-- Nhận định dòng tiền: Tạo áp lực cung đột biến ("overhang" nguồn cung) ngắn hạn, gây rủi ro điều chỉnh kỹ thuật sâu. 
-- Hành động: **Rủi ro vi phạm kịch bản**; ưu tiên quản trị rủi ro, tránh bắt đáy trong phiên chịu áp lực giải chấp.
+- **Mã: PVD**
+    - Động lực (FA): Giá dầu neo cao do rủi ro xung đột tại Trung Đông.
+    - Nhận định dòng tiền: Dòng tiền trú ẩn có xu hướng tìm đến nhóm năng lượng khi các nhóm vốn hóa lớn bị khối ngoại bán ròng.
+    - Hành động: Chú ý giải ngân nếu giữ được nền giá hỗ trợ gần nhất.
+- **Mã: HAH**
+    - Động lực (FA): Xung đột Trung Đông đẩy giá cước vận tải biển tăng, NHƯNG chịu áp lực ngược từ thuế VAT xăng dầu 10% mới áp dụng.
+    - Nhận định dòng tiền: Dòng tiền bị phân hóa, áp lực chi phí có thể triệt tiêu lợi nhuận từ tăng giá cước.
+    - Hành động: Tiếp tục quan sát, rủi ro vi phạm kịch bản nếu giá không vượt được kháng cự ngắn hạn.
+- **Mã: VHM**
+    - Động lực (FA): Tâm lý tiêu cực từ việc nâng hạng bị trì hoãn + áp lực bán giải chấp ngành BĐS.
+    - Nhận định dòng tiền: Dòng tiền rút mạnh, trạng thái kỹ thuật suy yếu.
+    - Hành động: Rủi ro vi phạm kịch bản, ưu tiên quản trị rủi ro, không bắt đáy.
 
-- Mã: **HVN, VJC**
-- Động lực (FA): Nhu cầu du lịch dịp Tết Dương lịch tăng cao.
-- Nhận định dòng tiền: Động lực ngắn hạn tích cực cho nhóm hàng không nhờ cải thiện doanh thu dịch vụ.
-- Hành động: **Tiếp tục quan sát** phản ứng của dòng tiền tại các vùng kháng cự kỹ thuật.
-
-- Mã: **HUT**
-- Động lực (FA): Mở rộng hệ sinh thái dịch vụ ô tô (Tasco Auto).
-- Nhận định dòng tiền: Tích cực về mặt chiến lược dài hạn, củng cố vị thế dẫn đầu trong mảng phân phối/hậu mãi.
-- Hành động: **Chú ý giải ngân** nếu có nhịp rung lắc về nền giá hỗ trợ.
+🔄 3. Cảnh báo Tái cơ cấu:
+- [Không có tin tức mới liên quan đến EIB, BSR trong khung giờ này].
